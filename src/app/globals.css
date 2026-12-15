@@ -15,6 +15,8 @@
   --sector-2: #0284c7;
   --sector-3: #9333ea;
   --track-halo: rgba(15, 23, 42, 0.1);
+  --backdrop-veil: linear-gradient(rgba(244, 246, 249, 0.9), rgba(244, 246, 249, 0.9));
+  --backdrop-photo: url("/img/box-telemetria.webp");
 }
 
 .dark {
@@ -30,6 +32,7 @@
   --sector-2: #00d2ff;
   --sector-3: #b366ff;
   --track-halo: rgba(255, 255, 255, 0.08);
+  --backdrop-veil: linear-gradient(rgba(11, 14, 20, 0.76), rgba(11, 14, 20, 0.76));
 }
 
 @layer base {
@@ -38,16 +41,34 @@
     color: var(--text);
   }
 
+  @media (max-width: 640px) {
+    :root {
+      --backdrop-photo: url("/img/box-telemetria-celular.webp");
+    }
+  }
+
+  /* Pseudo-elemento fixo em vez de background-attachment: fixed, que falha no iOS. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 100lvh;
+    z-index: -1;
+    pointer-events: none;
+    background: var(--backdrop-veil), var(--backdrop-photo) center / cover no-repeat;
+  }
+
   body {
-    background-color: var(--bg);
     color: var(--text);
-    font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
 }
 
 .font-display {
-  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  /* A Barlow Condensed já é estreita: anula o tracking-tight dos títulos. */
+  letter-spacing: 0.01em;
 }
 
 .font-mono-telemetry {
