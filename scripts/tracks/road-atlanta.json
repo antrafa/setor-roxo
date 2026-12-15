@@ -1,0 +1,138 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_Atlanta",
+    "https://airaceengineer.com/circuits/road-atlanta"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4088,
+      "corners": 12,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:07.056",
+        "driver": "Christian Klien",
+        "car": "Peugeot 908 HDi FAP",
+        "year": 2008
+      },
+      "startFinish": [
+        -83.8135151,
+        34.1500035
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -83.8103249,
+          "lat": 34.1480351
+        },
+        {
+          "number": 2,
+          "lon": -83.811821,
+          "lat": 34.1458046
+        },
+        {
+          "number": 3,
+          "lon": -83.8121203,
+          "lat": 34.145086
+        },
+        {
+          "number": 4,
+          "lon": -83.8131485,
+          "lat": 34.144611
+        },
+        {
+          "number": 5,
+          "lon": -83.8163188,
+          "lat": 34.1415318
+        },
+        {
+          "number": 6,
+          "lon": -83.8166452,
+          "lat": 34.1364004
+        },
+        {
+          "number": 7,
+          "lon": -83.818303,
+          "lat": 34.1361928
+        },
+        {
+          "number": 8,
+          "lon": -83.8180859,
+          "lat": 34.1382286
+        },
+        {
+          "number": 9,
+          "lon": -83.8188045,
+          "lat": 34.1439751
+        },
+        {
+          "number": 10,
+          "lon": -83.8180268,
+          "lat": 34.1484849
+        },
+        {
+          "number": 11,
+          "lon": -83.8175952,
+          "lat": 34.1499768
+        },
+        {
+          "number": 12,
+          "lon": -83.8153495,
+          "lat": 34.1508004
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:07.056",
+      "driver": "Christian Klien",
+      "car": "Peugeot 908 HDi FAP",
+      "year": 2008
+    },
+    "cornersOverride": {
+      "1": {
+        "name": "Turn 1",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Toque curto firme no fim da reta principal em subida",
+        "kerbAdvice": "Use o banking interno e atenção à caixa de brita à esquerda.",
+        "drivingTip": "Suba usando todo o momento do carro sem matar a velocidade para a subida cega da T2/T3."
+      },
+      "5": {
+        "name": "Turn 5 (Saída dos Esses)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada curta no fim da sequência dos Esses antes da subida",
+        "kerbAdvice": "Cuidado com a zebra alta esquerda.",
+        "drivingTip": "Saída cega que embala até a freada forte da T6."
+      },
+      "10": {
+        "name": "Turn 10A / 10B (Chicane)",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 300 pés no fim da grande reta oposta",
+        "kerbAdvice": "Passe firme nas zebras esquerda-direita sem saltar.",
+        "drivingTip": "Principal ponto de ultrapassagem da pista; saia bem posicionado na T10B para subir forte sob a ponte."
+      },
+      "11": null,
+      "12": {
+        "name": "Turn 12 (Sob a ponte)",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª–7ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Alívio controlado antes da crista sob a ponte",
+        "kerbAdvice": "Não toque na grama interna nem na externa!",
+        "drivingTip": "Assim que passar da crista cega sob a ponte, o carro cai no vale rumo à reta — dê ângulo cedo e segure o pé."
+      },
+      "14": null
+    }
+  },
+  "notes": "Âncoras das curvas (reparo de dez/2026): o track-atlas desenhava 14 pontos (um ponto extra nos Esses e a chicane como 10A e 10B); agora são 12 âncoras na numeração oficial, com a chicane como curva 10 (âncora na transição 10A→10B, o lado desenhado sai como esquerda) e os Esses entre as curvas 4 e 5 sem número. cornersShown removido. Curvas 8 e 9 são dobras leves da reta de trás. Dicas curadas movidas: 'Turn 10A / 10B (Chicane)' 11→10 e 'Turn 12 (Sob a ponte)' 14→12. Largada: ponto start_finish do track-atlas, precisão ~50 m. Recorde: Aitken 1:08.059 (2024) → Klien 1:07.056, Peugeot 908, Petit Le Mans de 2008 (Wikipedia). Não verificados: a 'antiga depressão' que a chicane de 1998 teria substituído e o 'pórtico da Michelin'."
+}

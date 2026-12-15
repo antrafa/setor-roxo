@@ -1,0 +1,169 @@
+{
+  "sources": [
+    "https://www.kyalamigrandprixcircuit.com/grand-prix-circuit/",
+    "https://en.wikipedia.org/wiki/Kyalami",
+    "https://airaceengineer.com/circuits/kyalami?lang=en",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=28.062,-26.004,28.080,-25.990",
+    "https://api.openstreetmap.org/api/0.6/way/1359379877/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        532871442,
+        1359379864,
+        1359379865,
+        1359379866,
+        1359379867,
+        1359379868,
+        1359379869,
+        1359379870,
+        1359379863,
+        1359379871,
+        1359379872,
+        1359379873,
+        1359379874,
+        1359379875,
+        1359379876,
+        1359379877,
+        1359379878,
+        1359379879,
+        1359379880,
+        1359379881,
+        1359379882,
+        1359379883,
+        1359379884,
+        1359379885
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4522,
+      "corners": 16,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:40.120",
+        "driver": "Charl Michael Visser",
+        "car": "Nova Proto NP02",
+        "year": 2025
+      },
+      "startFinish": [
+        28.0700067,
+        -25.998677
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "The Kink",
+          "lon": 28.071725,
+          "lat": -25.996984
+        },
+        {
+          "number": 2,
+          "name": "Crowthorne",
+          "lon": 28.074995,
+          "lat": -25.994909
+        },
+        {
+          "number": 3,
+          "name": "Jukskei Sweep",
+          "lon": 28.073593,
+          "lat": -25.994389
+        },
+        {
+          "number": 4,
+          "lon": 28.073047,
+          "lat": -25.993595
+        },
+        {
+          "number": 5,
+          "name": "Barbeque",
+          "lon": 28.072219,
+          "lat": -25.993198
+        },
+        {
+          "number": 6,
+          "name": "Sunset",
+          "lon": 28.067641,
+          "lat": -25.996857
+        },
+        {
+          "number": 7,
+          "name": "Clubhouse",
+          "lon": 28.066044,
+          "lat": -25.99517
+        },
+        {
+          "number": 8,
+          "lon": 28.064191,
+          "lat": -25.997179
+        },
+        {
+          "number": 9,
+          "name": "The Esses",
+          "lon": 28.064229,
+          "lat": -25.998699
+        },
+        {
+          "number": 10,
+          "name": "Leeukop",
+          "lon": 28.060287,
+          "lat": -26.000017
+        },
+        {
+          "number": 11,
+          "lon": 28.064392,
+          "lat": -25.999217
+        },
+        {
+          "number": 12,
+          "name": "Mineshaft",
+          "lon": 28.064818,
+          "lat": -25.998779
+        },
+        {
+          "number": 13,
+          "name": "The Crocodiles",
+          "lon": 28.065752,
+          "lat": -25.996316
+        },
+        {
+          "number": 14,
+          "lon": 28.066601,
+          "lat": -25.997243
+        },
+        {
+          "number": 15,
+          "name": "Cheetah",
+          "lon": 28.067624,
+          "lat": -25.998088
+        },
+        {
+          "number": 16,
+          "name": "Ingwe",
+          "lon": 28.068062,
+          "lat": -26.000446
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "elevationM": 1532,
+    "summary": "A cerca de 1.530 metros de altitude, ao norte de Joanesburgo: traçado fluido e técnico em relevo forte, percorrido no sentido anti-horário, casa das 9 Horas de Kyalami e um dos circuitos mais viciantes do ACC.",
+    "trivia": [
+      "A cerca de 1.530 m de altitude, o ar rarefeito tira potência dos motores aspirados e reduz o downforce.",
+      "As curvas The Mineshaft e Crocodiles são pontos clássicos de freada difícil e perda de traseira no ACC."
+    ],
+    "lapRecord": {
+      "time": "1:40.120",
+      "driver": "Charl Michael Visser",
+      "car": "Nova Proto NP02",
+      "year": 2025
+    }
+  },
+  "notes": "SENTIDO: o auditor achava horário, mas o site oficial (4,522 km, 16 curvas, 'anti-clockwise', 6 dir/10 esq), o airaceengineer e o oneway dos ways OSM dizem anti-horário — mantive anti-horário. O mapa da Wikimedia (Kyalami.svg, horário, 13 curvas) é do traçado 1989-2014, não serve. Geometria: a bbox antiga cortava o way 1359379877 (Leeukop), que sai da caixa; agora 24 ways listados, medido 4.525 m (+0,1%). Largada: nó OSM 2331688961 raceway=start-finish (precisão ~10 m). Curvas: o site oficial lista na ordem The Kink, Crowthorne, Jukskei Sweep, Turn 4, Barbeque, Sunset, Clubhouse, Turn 8, The Esses, Leeukop, Turn 11, Mineshaft, The Crocodiles, Turn 14, Cheetah, Ingwe (a ordem da página não é linear; montei a sequência casando com a ordem dos ways nomeados no OSM e com 6 dir/10 esq). Incertas: 8/9 (as duas pernas da Esses), 11/12 (uma esquerda longa com dois picos fracos; Mineshaft pode ser a direita logo antes da Crocodiles) e 14 (esquerda suave). Recorde: o editorial tinha 1:40.912 de Kelvin van der Linde (Audi GT3, 2020) sem fonte (não houve 9 Horas em 2020); a Wikipedia dá 1:40.120 de Charl Michael Visser (Nova Proto NP02, protótipo, 2025). Altitude: o site oficial dá 1.532 m (o editorial dizia 1.753 m); tirei o '17% de potência', sem fonte."
+}

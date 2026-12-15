@@ -1,0 +1,119 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 6201,
+      "corners": 17,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:33.365",
+        "driver": "Max Verstappen",
+        "car": "Red Bull RB21",
+        "year": 2025
+      },
+      "startFinish": [
+        -115.1625601,
+        36.1086649
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -115.160427,
+          "lat": 36.110622
+        },
+        {
+          "number": 2,
+          "lon": -115.160814,
+          "lat": 36.111154
+        },
+        {
+          "number": 3,
+          "lon": -115.162378,
+          "lat": 36.110514
+        },
+        {
+          "number": 4,
+          "lon": -115.1639,
+          "lat": 36.11111
+        },
+        {
+          "number": 5,
+          "lon": -115.163995,
+          "lat": 36.119108
+        },
+        {
+          "number": 6,
+          "lon": -115.161126,
+          "lat": 36.119205
+        },
+        {
+          "number": 7,
+          "lon": -115.160112,
+          "lat": 36.120667
+        },
+        {
+          "number": 8,
+          "lon": -115.160701,
+          "lat": 36.120982
+        },
+        {
+          "number": 9,
+          "lon": -115.160406,
+          "lat": 36.122225
+        },
+        {
+          "number": 10,
+          "lon": -115.165793,
+          "lat": 36.1229
+        },
+        {
+          "number": 11,
+          "lon": -115.167195,
+          "lat": 36.124956
+        },
+        {
+          "number": 12,
+          "lon": -115.169252,
+          "lat": 36.125544
+        },
+        {
+          "number": 13,
+          "lon": -115.171833,
+          "lat": 36.121793
+        },
+        {
+          "number": 14,
+          "lon": -115.173151,
+          "lat": 36.108834
+        },
+        {
+          "number": 15,
+          "lon": -115.172664,
+          "lat": 36.108411,
+          "direction": "right"
+        },
+        {
+          "number": 16,
+          "lon": -115.172118,
+          "lat": 36.10803
+        },
+        {
+          "number": 17,
+          "lon": -115.163527,
+          "lat": 36.108085
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:33.365",
+      "driver": "Max Verstappen",
+      "car": "Red Bull RB21",
+      "year": 2025
+    }
+  },
+  "notes": "Recorde atualizado: 1:34.876 de Norris (2024) foi batido por Verstappen, 1:33.365 no GP de 2025. Marcadores do track-atlas fora de ordem: só a Curva 3 (marker 0.9007, entre a T16 0.8576 e a T17 0.9831); a posição dela (-115.1681, 36.1080) fica no trecho sul, perto das T14–T16, longe da T1–T2 — a âncora da T3 no track-atlas está errada e aparece desenhada no lugar errado. A reta de ~1,9 km (1,2 mi) confere. Reparo das curvas (track-atlas): a curva 3 do atlas estava no trecho sul (perto das 14–16); agora todas as 17 seguem o mapa numerado da Wikipedia (2023 Las Vegas street circuit.svg). Largada: o OSM tem duas linhas; usei a de chegada (nó 13016217985, raceway=finish), ~90 m antes da de largada (nó 13016217986, que era a do atlas). Limitação: a linha central do atlas não tem a pequena direita da curva 15 (chicane 14-15-16 esquerda-direita-esquerda); a âncora 15 fica entre a 14 e a 16 e o lado calculado pode sair esquerda. A curva 13 é uma dobra suave à esquerda na Strip; marquei o ponto de maior curvatura, posição aproximada (±150 m)."
+}

@@ -1,0 +1,144 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sebring_International_Raceway",
+    "https://airaceengineer.com/circuits/sebring",
+    "https://commons.wikimedia.org/wiki/File:Sebring_International_Raceway.svg"
+  ],
+  "layouts": {
+    "wec": {
+      "name": "Circuito Internacional (WEC/IMSA)",
+      "lengthM": 6019,
+      "corners": 17,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:41.800",
+        "driver": "Kamui Kobayashi",
+        "car": "Toyota TS050 Hybrid",
+        "year": 2019
+      },
+      "startFinish": [
+        -81.353528,
+        27.4502322
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -81.3488098,
+          "lat": 27.4505486
+        },
+        {
+          "number": 2,
+          "lon": -81.348843,
+          "lat": 27.4531743
+        },
+        {
+          "number": 3,
+          "lon": -81.348991,
+          "lat": 27.4544577
+        },
+        {
+          "number": 4,
+          "lon": -81.3496563,
+          "lat": 27.4545943
+        },
+        {
+          "number": 5,
+          "lon": -81.3506909,
+          "lat": 27.4550027
+        },
+        {
+          "number": 6,
+          "name": "Big Bend",
+          "lon": -81.3524374,
+          "lat": 27.4531461
+        },
+        {
+          "number": 7,
+          "name": "Hairpin",
+          "lon": -81.3582475,
+          "lat": 27.4527448
+        },
+        {
+          "number": 8,
+          "name": "Fangio",
+          "lon": -81.356983,
+          "lat": 27.4545319
+        },
+        {
+          "number": 9,
+          "lon": -81.3549246,
+          "lat": 27.4552761
+        },
+        {
+          "number": 10,
+          "name": "Cunningham Corner",
+          "lon": -81.3525783,
+          "lat": 27.4572432
+        },
+        {
+          "number": 11,
+          "name": "Collier Curve",
+          "lon": -81.3514403,
+          "lat": 27.4564913
+        },
+        {
+          "number": 12,
+          "lon": -81.3496358,
+          "lat": 27.456865
+        },
+        {
+          "number": 13,
+          "name": "Tower Turn",
+          "lon": -81.3479978,
+          "lat": 27.4568071
+        },
+        {
+          "number": 14,
+          "name": "Bishop Bend",
+          "lon": -81.3479433,
+          "lat": 27.4530813
+        },
+        {
+          "number": 15,
+          "name": "Gendebien Bend",
+          "lon": -81.3461584,
+          "lat": 27.4505
+        },
+        {
+          "number": 16,
+          "name": "Le Mans Curve",
+          "lon": -81.3468921,
+          "lat": 27.4484395
+        },
+        {
+          "number": 17,
+          "name": "Sunset Bend",
+          "lon": -81.3576018,
+          "lat": 27.4492381
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:41.800",
+      "driver": "Kamui Kobayashi",
+      "car": "Toyota TS050 Hybrid",
+      "year": 2019
+    },
+    "majorEvents": [
+      {
+        "id": "12h-sebring",
+        "name": "12 Horas de Sebring",
+        "layoutId": "wec",
+        "category": "Endurance",
+        "durationOrDistance": "12 horas",
+        "typicalMonth": "Março",
+        "series": "IMSA",
+        "description": "Clássico brutal no piso de concreto e asfalto ondulado da Flórida. O famoso lema 'Respect the Bumps' resume a exigência mecânica na Curva 1 e na Sunset Bend.",
+        "simHighlight": "Evento Especial oficial do iRacing em Março e presença forte no LMU e AMS2."
+      }
+    ]
+  },
+  "notes": "Só o traçado wec (o imsa é idêntico e será descartado pelo gerador). Comprimento oficial 3,74 mi = 6,019 km (o track-atlas mede 5.954 m, 1,1% abaixo). Recorde: Derani 1:45.489 (2024) → Kobayashi 1:41.800, Toyota TS050, 1000 Milhas de Sebring de 2019 (Wikipedia). O airaceengineer mostra 24 curvas (contagem de jogo); usei 17. Não verificado: 'metade do piso ainda é concreto original'. Reparo das curvas (dez/2026): sentido e largada do track-atlas conferem com o mapa da Wikipedia (Commons, 2015); largada = ponto start_finish do atlas, ~15 m da bandeira do mapa (o OSM não tem nó de largada). Das 17 curvas, a T6 (Big Bend) estava ~110 m adiante, na saída da curva longa, e a T2 ~45 m antes da dobra; as demais estavam a menos de 20 m do ápice. Âncoras na numeração do mapa da Wikipedia. Nome da T6: o atlas dizia 'Gurney Bend', o mapa da Wikipedia diz 'Big Bend' (adotado). Nomes Cunningham, Gendebien e Le Mans Curve vêm do atlas, não conferidos em segunda fonte. Atenção: o comprimento medido na geometria (5.842 m) fica 2,9% abaixo de lengthM 6.019, quase no limite de 3% do build."
+}

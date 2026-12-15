@@ -1,0 +1,206 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_de_Guaporé",
+    "https://pt.wikipedia.org/wiki/Autódromo_Internacional_de_Guaporé",
+    "https://commons.wikimedia.org/wiki/File:Autódromo_Internacional_de_Guaporé_(Brazil)_track_map.svg",
+    "https://www.openstreetmap.org/way/103598914",
+    "https://www.openstreetmap.org/way/446405589",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (imagem de satélite, posição dos boxes)"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Vitacir Paludo",
+      "kind": "ways",
+      "osm_ids": [
+        103598914,
+        446405589
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito Vitacir Paludo",
+      "lengthM": 3080,
+      "corners": 9,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:08.342",
+        "driver": "Cláudio Ricci",
+        "car": "Ferrari 458 Italia GT3",
+        "year": 2012
+      },
+      "startFinish": [
+        -51.853105,
+        -28.844711
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Um",
+          "lon": -51.856164,
+          "lat": -28.847651
+        },
+        {
+          "number": 2,
+          "name": "Caetano Antinolfi",
+          "lon": -51.854798,
+          "lat": -28.846467
+        },
+        {
+          "number": 3,
+          "lon": -51.853981,
+          "lat": -28.848169
+        },
+        {
+          "number": 4,
+          "name": "Túnel",
+          "lon": -51.853804,
+          "lat": -28.850699
+        },
+        {
+          "number": 5,
+          "name": "Radiador",
+          "lon": -51.85338,
+          "lat": -28.84681
+        },
+        {
+          "number": 6,
+          "lon": -51.851515,
+          "lat": -28.846203
+        },
+        {
+          "number": 7,
+          "name": "Esse",
+          "lon": -51.849685,
+          "lat": -28.846155
+        },
+        {
+          "number": 8,
+          "lon": -51.849361,
+          "lat": -28.844648
+        },
+        {
+          "number": 9,
+          "name": "Vitória",
+          "lon": -51.848849,
+          "lat": -28.842987
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Autódromo Internacional de Guaporé",
+    "aka": [
+      "Guaporé",
+      "Circuito Vitacir Paludo",
+      "Autódromo Internacional Dr. Nelson Luiz Barro"
+    ],
+    "countryCode": "BR",
+    "countryNamePt": "Brasil",
+    "city": "Guaporé",
+    "region": "RS",
+    "openedYear": 1969,
+    "elevationM": 474,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "Stock Car",
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "AMS2"
+    ],
+    "summary": "Pista gaúcha em forma de T, de 3,08 km e 9 curvas, nascida sobre as pistas de um antigo aeródromo: reta de cerca de 800 m, uma haste estreita que termina no grampo do Túnel e curvas inclinadas no meio da serra.",
+    "history": [
+      "O autódromo foi construído sobre o antigo aeródromo da cidade, em volta das duas pistas de pouso perpendiculares — daí o desenho em T.",
+      "A pista de terra foi inaugurada em 21 de dezembro de 1969; o asfalto chegou em 17 de outubro de 1976.",
+      "Recebeu a Stock Car entre 1979 e 2002, a F3 Sul-Americana, o Sul-Americano de Turismo e é casa tradicional da Fórmula Truck."
+    ],
+    "trivia": [
+      "Um túnel cruza a pista e dá acesso à parte interna do autódromo; a curva vizinha a ele ficou conhecida como Curva do Túnel.",
+      "A Curva do Radiador fica numa encosta onde o público se concentra para assistir às corridas.",
+      "A reta principal tem cerca de 800 m e 17 m de largura, e algumas curvas têm mais de 10° de inclinação."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio (reta longa, mas a haste do Túnel e o Esse pedem carro estável)",
+      "braking": "Alto — freadas fortes na Curva Um, no fim da reta, e no grampo do Túnel",
+      "tyreWear": "Médio-alto; os grampos Um, Túnel e Vitória exigem do dianteiro direito",
+      "overtaking": "Na freada da Curva Um, com vácuo da reta, e na entrada do Túnel",
+      "weatherNote": "Serra gaúcha: neblina e chuva frequentes, frio intenso no inverno."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a volta tem três grampos que abrem retas: Um, Túnel e Vitória. Saia bem deles e não brigue com o carro no Esse.",
+      "f1": "Com fórmulas, a reta de 800 m pede pouca asa, mas o carro precisa de tração para sair dos grampos; a Vitória define a velocidade de toda a reta."
+    },
+    "commonMistakes": [
+      "Frear tarde na Curva Um e não conseguir apontar para a Caetano Antinolfi.",
+      "Errar a freada do Túnel, que vem no fim de uma haste estreita.",
+      "Sair largo da Vitória e perder velocidade em toda a reta principal."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Um",
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da reta principal de cerca de 800 m.",
+        "kerbAdvice": "Zebra interna à esquerda ajuda a fechar o grampo.",
+        "drivingTip": "Grampo à esquerda e principal ponto de ultrapassagem. Freie reto e aponte tarde para sair bem para a Caetano Antinolfi."
+      },
+      "2": {
+        "name": "Caetano Antinolfi",
+        "apexType": "Geométrico",
+        "gearGt3": "3ª",
+        "gearF1": "3ª–4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Ajuste curto logo depois da Curva Um.",
+        "kerbAdvice": "Evite a zebra externa na saída; a haste é estreita.",
+        "drivingTip": "Curva à direita que coloca o carro na haste rumo ao Túnel. A saída limpa vale velocidade até a T4."
+      },
+      "4": {
+        "name": "Túnel",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da haste, antes do grampo.",
+        "kerbAdvice": "Use a zebra interna à esquerda no ápice.",
+        "drivingTip": "Grampo de 180° no extremo da pista, junto ao túnel de acesso. Segundo ponto de ultrapassagem; atrase o ápice e saia alinhado."
+      },
+      "5": {
+        "name": "Radiador",
+        "apexType": "Geométrico",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "4ª–5ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve alívio ou redução de uma marcha.",
+        "kerbAdvice": "Zebra interna à direita com moderação.",
+        "drivingTip": "Curva à direita junto à encosta onde fica o público. Carregue velocidade para o trecho que leva ao Esse."
+      },
+      "7": {
+        "name": "Esse",
+        "apexType": "Geométrico",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada moderada antes da perna à esquerda.",
+        "kerbAdvice": "Não pule na zebra entre as duas pernas do S.",
+        "drivingTip": "Primeira perna do Esse (T7–T8). Sacrifique a T7 para estar bem posicionado na T8 e na chegada à Vitória."
+      },
+      "9": {
+        "name": "Vitória",
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada moderada antes do grampo que antecede a reta.",
+        "kerbAdvice": "Use toda a zebra de saída.",
+        "drivingTip": "Curva que abre a reta principal: tudo o que você ganhar na saída é carregado pelos 800 m de reta."
+      }
+    }
+  },
+  "notes": "Extensão (3.080 m), 9 curvas (5 à direita, 4 à esquerda) e recorde (1:08.342, Cláudio Ricci, Ferrari 458 GT3, 2012 — tabela 'as of October 2014' da Wikipédia en, pode estar superado) pela Wikipédia en. OSM (way principal + ponte) mede 3.077 m (−0,1%). Sentido anti-horário pela seta junto à linha de chegada no mapa do Commons. Nomes Um, Caetano Antinolfi, Túnel, Radiador, Esse e Vitória vêm do mapa do Commons (2007); a NUMERAÇÃO de 1 a 9 é inferida: nenhuma fonte numerada foi achada. Contei a partir da largada as 9 curvas medidas, que batem com 5 à direita e 4 à esquerda; T3 e T6 são curvas leves à direita (na haste e depois do Radiador) e o Esse foi posto na T7–T8. Largada estimada no meio dos boxes vistos no satélite e na posição do mapa do Commons (precisão ~±50 m). Abertura: 1969 (terra); asfalto em 1976. Altitude 474 m pelo SRTM. Marchas de GT3 e F1 nas dicas são estimativas pelo raio medido na geometria (nenhum F1 correu aqui); pontos de frenagem descrevem a posição na volta, sem placa de distância."
+}

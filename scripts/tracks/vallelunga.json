@@ -1,0 +1,221 @@
+{
+  "sources": [
+    "https://motorsport.vallelunga.it/wp-content/uploads/sites/3/2024/07/Tech-sheet_2025.pdf",
+    "https://en.wikipedia.org/wiki/Vallelunga_Circuit",
+    "https://en.wikipedia.org/wiki/Kunos_Simulazioni",
+    "https://www.openstreetmap.org/relation/8672709"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Internazionale",
+      "kind": "ways",
+      "osm_ids": [
+        1499656409,
+        1499656395,
+        1499656396,
+        1499656397,
+        1499656398,
+        1499656399,
+        624366422,
+        1499656401,
+        1499656400,
+        1499656402,
+        1499656403,
+        1499937318,
+        1499937317,
+        1499656404,
+        1499656405,
+        1499656406,
+        1499656408,
+        1499656407,
+        1499656410,
+        1499656394
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4085,
+      "corners": 14,
+      "lapRecord": {
+        "time": "1:23.475",
+        "driver": "Andy Soucek",
+        "car": "Panoz DP09",
+        "year": 2008
+      },
+      "direction": "clockwise",
+      "startFinish": [
+        12.3689667,
+        42.1576874
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 12.368605,
+          "lat": 42.159008
+        },
+        {
+          "number": 2,
+          "name": "Curvone",
+          "lon": 12.367119,
+          "lat": 42.161463
+        },
+        {
+          "number": 3,
+          "lon": 12.36802,
+          "lat": 42.16324
+        },
+        {
+          "number": 4,
+          "name": "Cimini 1",
+          "lon": 12.36912,
+          "lat": 42.16637
+        },
+        {
+          "number": 5,
+          "name": "Cimini 2",
+          "lon": 12.370422,
+          "lat": 42.165975
+        },
+        {
+          "number": 6,
+          "lon": 12.370518,
+          "lat": 42.164502
+        },
+        {
+          "number": 7,
+          "name": "Campagnano",
+          "lon": 12.372779,
+          "lat": 42.159054
+        },
+        {
+          "number": 8,
+          "name": "Soratte",
+          "lon": 12.370742,
+          "lat": 42.162209
+        },
+        {
+          "number": 9,
+          "name": "Trincea",
+          "lon": 12.369521,
+          "lat": 42.160687
+        },
+        {
+          "number": 10,
+          "name": "Semaforo",
+          "lon": 12.369614,
+          "lat": 42.158384
+        },
+        {
+          "number": 11,
+          "name": "Tornantino",
+          "lon": 12.369137,
+          "lat": 42.159983
+        },
+        {
+          "number": 12,
+          "name": "Esse",
+          "lon": 12.369118,
+          "lat": 42.158333
+        },
+        {
+          "number": 13,
+          "name": "Esse",
+          "lon": 12.370181,
+          "lat": 42.158063
+        },
+        {
+          "number": 14,
+          "name": "Roma",
+          "lon": 12.370289,
+          "lat": 42.155205
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Autodromo Vallelunga Piero Taruffi",
+    "aka": [
+      "Vallelunga",
+      "ACI Vallelunga"
+    ],
+    "countryCode": "IT",
+    "countryNamePt": "Itália",
+    "city": "Campagnano di Roma",
+    "region": "Lácio",
+    "openedYear": 1951,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "Assetto Corsa"
+    ],
+    "summary": "Circuito compacto a cerca de 32 km ao norte de Roma, corrido no sentido horário. O traçado internacional de 4,085 km junta o miolo antigo, cheio de curvas lentas como o Tornantino, ao trecho de alta aberto em 2005, com o Curvone e a longa descida até o grampo de Campagnano.",
+    "history": [
+      "Nasceu em novembro de 1951 como um oval de terra de 1,773 km; a pista asfaltada foi aberta em 1º de dezembro de 1957.",
+      "Entre 1963 e 1984 recebeu o Grande Prêmio de Roma de Fórmula 2, e o Automobile Club d'Italia (ACI), novo dono, acrescentou um laço ao traçado em 1967.",
+      "Uma extensão de 863 m iniciada em 2004 levou o traçado aos 4,085 km atuais; em outubro de 2006 o autódromo passou a se chamar Piero Taruffi, em homenagem ao piloto italiano."
+    ],
+    "trivia": [
+      "Pela ficha técnica oficial, a curva mais fechada é a T11 (Tornantino, raio de 16,2 m) e a mais aberta é a T2 (Curvone, raio de 247,7 m).",
+      "As 14 curvas se dividem igualmente: 7 para a esquerda e 7 para a direita.",
+      "É uma das pistas originais do Assetto Corsa: a Kunos Simulazioni, que faz o jogo, se instalou num box do próprio autódromo.",
+      "Sediou o Mundial de Superbike em 2007 e 2008 e a etapa italiana do WTCR em 2022."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio: o miolo lento pede carga, mas a reta até Campagnano e o Curvone pedem velocidade final",
+      "braking": "Médio-alto, com a freada mais forte no grampo de Campagnano (T7) e outra no Tornantino (T11)",
+      "tyreWear": "Médio; o miolo de curvas lentas castiga a tração traseira",
+      "overtaking": "Melhores chances em Campagnano (T7) e na freada da T1 depois da reta dos boxes",
+      "weatherNote": "Clima mediterrâneo do interior do Lácio; verão quente e pista que perde aderência com o calor."
+    },
+    "classGuides": {
+      "gt3": "Em GT3 a volta é decidida no miolo: saia bem do Tornantino (T11) e do Esse (T12–T13) para chegar com velocidade ao Roma (T14), que abre a reta dos boxes. Em Campagnano, freie em linha reta e aceite um ápice tardio.",
+      "f1": "Para fórmulas, o Curvone é de pé embaixo e o trecho rápido da parte nova premia carga aerodinâmica estável; o miolo antigo exige tração em marchas baixas."
+    },
+    "commonMistakes": [
+      "Frear tarde demais em Campagnano (T7) e perder a saída que leva ao Soratte.",
+      "Entrar rápido no Tornantino (T11), a curva mais fechada da pista, e arrastar a dianteira.",
+      "Fazer o ápice cedo no Roma (T14) e alargar antes de abrir a reta dos boxes."
+    ],
+    "cornersOverride": {
+      "2": {
+        "name": "Curvone",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada",
+        "kerbAdvice": "Use a largura toda da pista; é a curva de maior raio do circuito (247,7 m).",
+        "drivingTip": "Curva longa e rápida à direita: entrada suave e volante estável para não desequilibrar o carro em alta."
+      },
+      "7": {
+        "name": "Campagnano",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada mais forte da volta, no fim da longa descida do trecho novo",
+        "kerbAdvice": "Não force a zebra interna no ápice; o carro chega pesado na frente.",
+        "drivingTip": "Grampo à direita no fim do trecho mais rápido: frear em linha reta e ápice tardio para acelerar cedo rumo ao Soratte."
+      },
+      "11": {
+        "name": "Tornantino",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta e forte; é a curva mais lenta da pista",
+        "kerbAdvice": "Use pouco a zebra interna para não levantar a roda traseira interna.",
+        "drivingTip": "Curva mais fechada do circuito (raio de 16,2 m): gire o carro na entrada e priorize a tração para o Esse."
+      },
+      "14": {
+        "name": "Roma",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada moderada no fim da reta curta depois do Esse",
+        "kerbAdvice": "Use a zebra de saída para abrir o raio rumo à reta dos boxes.",
+        "drivingTip": "Último grampo à direita: a velocidade de saída vale a reta dos boxes inteira, então sacrifique a entrada."
+      }
+    }
+  },
+  "notes": "Comprimento medido no OSM: 4086 m (oficial 4085,01 m). A geometria junta os ways do traçado e deixa de fora o way 1079800413, que mistura o trecho do traçado com o atalho do circuito Club; os dois pedaços retos que faltam (87 m e 71 m) são ligados em linha reta pelo gerador. Largada no nó OSM 618120394 (raceway=start-finish), precisão ~10 m. Curvas: 14 (7 esquerda, 7 direita) pela ficha técnica oficial de 2025; a Wikipedia diz 15 e o RaceRoom 13. A numeração foi casada pela geometria com os dados da ficha (T2 com o maior raio, T11 com o menor) e pelos nomes dos ways do OSM (Curvone, Cimini 1 e 2, Campagnano, Soratte, Trincea, Semaforo, Tornantino, Esse, Roma). T1, T3 e T6 são dobras suaves sem nome; a T1 é a leve curva à esquerda logo depois da largada. Os nomes vêm do OSM, não de mapa oficial numerado. Recorde: 1:23.475 de Andy Soucek (Superleague Formula, 2008), pela Wikipedia. Dicas curadas sem marcas de frenagem nem marchas (sem fonte por curva). Altitude não verificada."
+}

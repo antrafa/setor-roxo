@@ -1,0 +1,106 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shanghai_International_Circuit",
+    "https://airaceengineer.com/circuits/f1-shanghai-international-circuit?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5451,
+      "corners": 16,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:32.238",
+        "driver": "Michael Schumacher",
+        "car": "Ferrari F2004",
+        "year": 2004
+      },
+      "startFinish": [
+        121.222305,
+        31.33766
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 121.216223,
+          "lat": 31.337162
+        },
+        {
+          "number": 2,
+          "lon": 121.21632,
+          "lat": 31.337932
+        },
+        {
+          "number": 3,
+          "lon": 121.217192,
+          "lat": 31.337177
+        },
+        {
+          "number": 4,
+          "lon": 121.21789,
+          "lat": 31.337788
+        },
+        {
+          "number": 5,
+          "lon": 121.21574,
+          "lat": 31.340142
+        },
+        {
+          "number": 6,
+          "lon": 121.215014,
+          "lat": 31.342203
+        },
+        {
+          "number": 7,
+          "lon": 121.218295,
+          "lat": 31.339534
+        },
+        {
+          "number": 8,
+          "lon": 121.220553,
+          "lat": 31.341262
+        },
+        {
+          "number": 9,
+          "lon": 121.221831,
+          "lat": 31.34014
+        },
+        {
+          "number": 10,
+          "lon": 121.222674,
+          "lat": 31.340732
+        },
+        {
+          "number": 11,
+          "lon": 121.220153,
+          "lat": 31.344452
+        },
+        {
+          "number": 12,
+          "lon": 121.219634,
+          "lat": 31.344135
+        },
+        {
+          "number": 13,
+          "lon": 121.219375,
+          "lat": 31.34544
+        },
+        {
+          "number": 14,
+          "lon": 121.22758,
+          "lat": 31.336363
+        },
+        {
+          "number": 15,
+          "lon": 121.227869,
+          "lat": 31.335859
+        },
+        {
+          "number": 16,
+          "lon": 121.225277,
+          "lat": 31.338254
+        }
+      ]
+    }
+  },
+  "notes": "Tudo confere. Velocidades citadas na trivia (280 km/h na T1) não foram conferidas. Reparo das curvas (dez/2026): os pontos de curva do track-atlas tinham o lado trocado em 6 das 16 curvas. Largada e as 16 âncoras projetadas na linha central a partir do mapa numerado do AI Race Engineer (ajuste de 1,5 m em média com a geometria; 9 direitas e 7 esquerdas, como a fonte). T14 e T15 são entrada e saída do grampo do fim da reta oposta; T16 é a esquerda final. Precisão da largada: ~5 m."
+}

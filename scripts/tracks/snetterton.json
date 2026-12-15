@@ -1,0 +1,309 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Snetterton_Circuit",
+    "https://driver61.com/circuit-guide/snetterton/",
+    "https://www.iracing.com/tracks/snetterton-circuit/",
+    "https://coachdaveacademy.com/tutorials/assetto-corsa-competizione-the-complete-tracklist/",
+    "https://airaceengineer.com/circuits (cartões da listagem, baixados por agente anterior)",
+    "https://www.openstreetmap.org/relation/7282345"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "300 Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        159636496,
+        159636490,
+        159636493,
+        159636492,
+        161975520,
+        232356866,
+        232356870,
+        232356862,
+        232356869,
+        232356863,
+        232356867,
+        232356865,
+        232356868,
+        232356872,
+        159636489,
+        159636497,
+        232356871,
+        232356864,
+        145755937,
+        159636487,
+        159636494,
+        159636488,
+        161975521,
+        159636491
+      ],
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "300 Circuit",
+      "lengthM": 4779,
+      "corners": 12,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:39.933",
+        "driver": "Felipe Nasr",
+        "car": "Dallara F308 (F3 Britânica)",
+        "year": 2011
+      },
+      "startFinish": [
+        0.9448254,
+        52.4633911
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Riches",
+          "lon": 0.939322,
+          "lat": 52.463228
+        },
+        {
+          "number": 2,
+          "name": "Wilson",
+          "lon": 0.938197,
+          "lat": 52.466824
+        },
+        {
+          "number": 3,
+          "name": "Palmer",
+          "lon": 0.939931,
+          "lat": 52.463773
+        },
+        {
+          "number": 4,
+          "name": "Agostini",
+          "lon": 0.946742,
+          "lat": 52.465465
+        },
+        {
+          "number": 5,
+          "name": "Hamilton",
+          "lon": 0.942524,
+          "lat": 52.465946
+        },
+        {
+          "number": 6,
+          "name": "Oggies",
+          "lon": 0.940279,
+          "lat": 52.464278
+        },
+        {
+          "number": 7,
+          "name": "Williams",
+          "lon": 0.939645,
+          "lat": 52.466274
+        },
+        {
+          "number": 8,
+          "name": "Brundle",
+          "lon": 0.952705,
+          "lat": 52.466331
+        },
+        {
+          "number": 9,
+          "name": "Nelson",
+          "lon": 0.953528,
+          "lat": 52.466714
+        },
+        {
+          "number": 10,
+          "name": "Bomb Hole",
+          "lon": 0.9562,
+          "lat": 52.465791
+        },
+        {
+          "number": 11,
+          "name": "Coram",
+          "lon": 0.955042,
+          "lat": 52.463195
+        },
+        {
+          "number": 12,
+          "name": "Murrays",
+          "lon": 0.951494,
+          "lat": 52.464059
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Snetterton Circuit",
+    "aka": [
+      "Snetterton",
+      "Snetterton 300"
+    ],
+    "countryCode": "GB",
+    "countryNamePt": "Reino Unido",
+    "city": "Snetterton",
+    "region": "Norfolk",
+    "openedYear": 1951,
+    "trackType": "Autódromo permanente em antigo aeródromo",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3"
+    ],
+    "simulators": [
+      "iRacing",
+      "ACC",
+      "AMS2"
+    ],
+    "summary": "Circuito plano no leste da Inglaterra, montado sobre pistas de um aeródromo da Segunda Guerra. O traçado 300 junta um miolo travado de grampos (Wilson, Agostini) com a longa reta Bentley e a enorme curva Coram, de quase 180°.",
+    "history": [
+      "A pista ocupa as pistas e taxiways da RAF Snetterton Heath, aeródromo aberto em 1943 e fechado em 1948; a primeira reunião foi em outubro de 1951.",
+      "O dono das terras, Fred Riches, só autorizou as corridas com a condição de não coincidirem com o horário da missa de domingo.",
+      "Em 2011 a MotorSport Vision, dona do circuito desde 2004, acrescentou um miolo de cerca de uma milha e criou o traçado 300, com 4,78 km."
+    ],
+    "trivia": [
+      "O grampo Montreal, inspirado no do Circuito Gilles Villeneuve, foi rebatizado Wilson em 2016 em homenagem a Justin Wilson.",
+      "Várias curvas homenageiam pilotos britânicos, como Palmer, Brundle, Hamilton e Nelson.",
+      "O recorde do traçado 300 é de Felipe Nasr, na F3 Britânica de 2011, ano em que ele foi campeão da categoria.",
+      "O circuito recebe a BTCC desde 1984 e também a British GT."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-baixo (reta Bentley longa) com carga suficiente para Coram",
+      "braking": "Alto — Wilson, Agostini e Brundle são freadas fortes; Brundle é feita virando",
+      "tyreWear": "Médio, com apoio longo em Coram desgastando o pneu dianteiro esquerdo",
+      "overtaking": "Bom em Wilson (T2), Agostini (T4) e no fim da reta Bentley (Brundle)",
+      "weatherNote": "Planície aberta e exposta ao vento, que muda a velocidade final na reta Bentley."
+    },
+    "classGuides": {
+      "gt3": "Em GT3 a volta é decidida pela saída de Williams para a reta Bentley e por Coram: seja suave no alívio e na freada ao fim da curva longa para não perder a traseira antes de Murrays. Em Brundle há dois picos de freio, porque você vira freando.",
+      "f1": "Em monopostos (F3, GB3) Riches e Bomb Hole ficam muito rápidas; a inclinação de Bomb Hole puxa o carro para dentro e a saída da inclinação pode soltar a traseira."
+    },
+    "commonMistakes": [
+      "Frear tarde demais em Wilson no começo da sessão e passar do ápice, que fica bem no fundo da curva.",
+      "Apontar cedo em Bomb Hole sem contar com a inclinação e passar por cima da zebra.",
+      "Sair largo em Hamilton, Nelson ou Murrays e acionar o sensor de limite de pista na grama."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Riches",
+        "apexType": "Duplo",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Use a referência mais próxima do seu ponto: fim da barreira com placas laranja, placa de três faixas, linha do radar ou placa de duas faixas.",
+        "kerbAdvice": "Evite a primeira zebra, que é alta, e as zebras de ápice; não ponha roda na grama, o muro interno é perto.",
+        "drivingTip": "Curva rápida de dois ápices à direita; freie com suavidade para não soltar a traseira."
+      },
+      "2": {
+        "name": "Wilson",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placas de três, duas e uma faixa; comece cedo e atrase a freada aos poucos.",
+        "kerbAdvice": "Use a zebra alta (salsicha) vermelha como referência de ápice e passe sobre a ponta do triângulo da zebra na saída.",
+        "drivingTip": "A curva mais fechada da pista; vire a cabeça cedo, porque o ápice fica bem no fundo."
+      },
+      "3": {
+        "name": "Palmer",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Alívio ou freada leve, sempre suave.",
+        "kerbAdvice": "Use a zebra de um quarto a três quartos do comprimento; além dela há sensor de limite de pista.",
+        "drivingTip": "Curva longa à esquerda; comandos bruscos aqui provocam sobre-esterço."
+      },
+      "4": {
+        "name": "Agostini",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada tardia, com placas como as do grampo anterior.",
+        "kerbAdvice": "A zebra de ápice pode ser usada.",
+        "drivingTip": "Grampo à esquerda com ápice a três quartos da curva; olhe para a zebra de saída antes de chegar ao ápice."
+      },
+      "5": {
+        "name": "Hamilton",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Normalmente só freada leve ou alívio.",
+        "kerbAdvice": "O ápice tem um bloco grande na zebra interna; use a zebra externa sem abrir demais, há sensor de limite.",
+        "drivingTip": "Curva média à esquerda: mantenha o olhar no ápice."
+      },
+      "6": {
+        "name": "Oggies",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "A placa de esterço à esquerda é tarde para a maioria dos carros: freie antes dela.",
+        "kerbAdvice": "Evite o piso de grama-concreto interno; o calombo depois dele desequilibra o carro.",
+        "drivingTip": "Curva lenta à direita que abre na saída; leve o carro rápido para a esquerda depois de Hamilton e mire o meio da zebra interna."
+      },
+      "7": {
+        "name": "Williams",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada leve ou só alívio.",
+        "kerbAdvice": "Use a zebra de saída sem chegar ao sensor de limite de pista.",
+        "drivingTip": "Priorize a saída, que leva à longa reta Bentley; ápice perto do bloco de pneus interno."
+      },
+      "8": {
+        "name": "Brundle",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de três faixas, acesso de serviço e placas de duas e uma faixa; espere dois picos de pressão no freio.",
+        "kerbAdvice": "Fique à esquerda depois do ápice para preparar Nelson.",
+        "drivingTip": "Curva técnica em que se vira freando; o ápice fica logo depois do primeiro grupo de balizadores. Há área de escape se entrar rápido demais."
+      },
+      "9": {
+        "name": "Nelson",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta logo depois de Brundle.",
+        "kerbAdvice": "Use a zebra interna, mas evite a salsicha grande, que desequilibra o carro.",
+        "drivingTip": "Curva lenta à direita; com o ápice certo a saída fica fácil. Não abra demais: há sensor na grama."
+      },
+      "10": {
+        "name": "Bomb Hole",
+        "apexType": "Precoce",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem freada: concentre-se no olhar.",
+        "kerbAdvice": "Ápice no meio da zebra; use pouco a zebra de saída.",
+        "drivingTip": "Curva rápida à direita com muita inclinação: vire suave e antes do esperado, porque a inclinação puxa o carro, e prepare-se para o sobre-esterço ao sair dela."
+      },
+      "11": {
+        "name": "Coram",
+        "apexType": "Duplo",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada para Murrays entre a zebra pequena interna e os balizadores; o ponto depende do carro.",
+        "kerbAdvice": "A zebra pequena vira uma zebra grande cerca de 20 m depois.",
+        "drivingTip": "Arco largo de quase 180°: olhe longe, seja muito suave no alívio e no freio e mantenha o carro à direita."
+      },
+      "12": {
+        "name": "Murrays",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Termine a freada antes de virar, com o olhar na zebra interna.",
+        "kerbAdvice": "Use a zebra interna sem subir na salsicha; não abra demais, há sensor de limite.",
+        "drivingTip": "Curva lenta à esquerda que abre a reta dos boxes; olhe a zebra de saída antes do ápice para dosar o acelerador."
+      }
+    }
+  },
+  "notes": "Largada: nó OSM 1717542072 'Start/finish line' (raceway=start-finish), sobre a reta Senna (precisão estimada ±10 m). Curvas: 12 pela Wikipedia e pela Driver61 (lista nomeada Riches a Murrays); o iRacing dá 13 e o AIRE 14 para o mesmo traçado, provavelmente dividindo Coram. Montreal virou Wilson em 2016 (Wikipedia, iRacing); o OSM ainda usa Montreal. Âncora de Coram no primeiro ápice. Extensão 4,779 km (Wikipedia/AIRE; a Wikipedia também cita 4,778). Ano 1951 (infobox; o texto da Wikipedia também cita 1953). Dicas: Driver61 (sem marchas e sem carro definido). Recorde: Wikipedia. Altitude não conferida."
+}

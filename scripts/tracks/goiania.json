@@ -1,0 +1,169 @@
+{
+  "sources": [
+    "https://www.motogp.com/en/calendar/2026/event/brasil/11588b5a-f76c-4c8e-ae06-acba82ff1303?tab=circuit-info",
+    "https://photos.motogp.com/events-admin/5/0/50941f7f-e112-4404-8dcf-5fb2c47e9617/info/bra2-info.svg",
+    "https://www.motorsport.com/motogp/news/everything-we-know-about-goiania-circuit-motogps-new-brazilian-gp-venue/10806299/",
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_Ayrton_Senna_(Goiânia)",
+    "https://pt.wikipedia.org/wiki/Autódromo_Internacional_Ayrton_Senna_(Goiânia)",
+    "https://www.racingcircuits.info/south-america/brazil/goiania.html",
+    "https://commons.wikimedia.org/wiki/File:Autódromo_Internacional_Ayrton_Senna_(Goiânia)_track_map_(Brazil)--Mixed_circuit.svg",
+    "https://www.openstreetmap.org/relation/15921950",
+    "https://www.openstreetmap.org/way/879890871"
+  ],
+  "osmLayouts": [
+    {
+      "id": "misto",
+      "name": "Traçado Misto",
+      "kind": "relation",
+      "osm_id": 15921950,
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "misto": {
+      "lengthM": 3835,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:17.245",
+        "driver": "Christian Hahn",
+        "car": "Dallara F309 (Fórmula 3 Brasil)",
+        "year": 2016
+      },
+      "startFinish": [
+        -49.193003,
+        -16.719393
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Curva Um",
+          "lon": -49.196992,
+          "lat": -16.715225
+        },
+        {
+          "number": 2,
+          "lon": -49.19577,
+          "lat": -16.714072
+        },
+        {
+          "number": 3,
+          "name": "Mergulho",
+          "lon": -49.192954,
+          "lat": -16.71482
+        },
+        {
+          "number": 4,
+          "name": "Miolo",
+          "lon": -49.191819,
+          "lat": -16.717065
+        },
+        {
+          "number": 5,
+          "lon": -49.193258,
+          "lat": -16.715771
+        },
+        {
+          "number": 6,
+          "name": "Bico de Pato",
+          "lon": -49.195511,
+          "lat": -16.715216
+        },
+        {
+          "number": 7,
+          "lon": -49.195199,
+          "lat": -16.71607
+        },
+        {
+          "number": 8,
+          "lon": -49.194746,
+          "lat": -16.716244
+        },
+        {
+          "number": 9,
+          "lon": -49.192689,
+          "lat": -16.718396
+        },
+        {
+          "number": 10,
+          "name": "Esse",
+          "lon": -49.19185,
+          "lat": -16.718636
+        },
+        {
+          "number": 11,
+          "lon": -49.191506,
+          "lat": -16.718078
+        },
+        {
+          "number": 12,
+          "lon": -49.190379,
+          "lat": -16.71835
+        },
+        {
+          "number": 13,
+          "name": "Curva Zero",
+          "lon": -49.188733,
+          "lat": -16.722161
+        },
+        {
+          "number": 14,
+          "lon": -49.189455,
+          "lat": -16.722434
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:17.245",
+      "driver": "Christian Hahn (Fórmula 3 Brasil)",
+      "car": "Dallara F309",
+      "year": 2016
+    },
+    "summary": "Traçado misto de 3,835 km com reta de quase 1 km, curvas longas à direita no contorno externo e um miolo travado: sede do GP do Brasil de MotoGP desde 2026.",
+    "history": [
+      "Inaugurado em 28 de julho de 1974 com o traçado misto de 3,835 km, além do Anel Externo (2,59 km) e de um circuito curto (1,91 km). Recebeu o Mundial de Motovelocidade de 1987 a 1989 e passou a homenagear Ayrton Senna em 1989.",
+      "Depois de anos de decadência, foi reformado em 2025–2026 (asfalto novo, reta alargada, áreas de escape maiores) e recebeu de volta o GP do Brasil de MotoGP em março de 2026, com contrato até 2030."
+    ],
+    "trivia": [
+      "A reta principal tem 994 m (dado oficial da MotoGP), gerando vácuo forte na chegada à Curva 1, a Curva Um.",
+      "O contorno externo, da Curva 11 à Curva 4, é todo feito de curvas à direita; das 14 curvas, 9 são à direita e 5 à esquerda.",
+      "O calor constante do Cerrado exige cuidado extra com pressão e temperatura do pneu dianteiro esquerdo."
+    ],
+    "classGuides": {
+      "gt3": "Capriche na Curva Zero, a última antes da reta, para sair embalado por toda a reta principal; freie reto na Curva Um sem bloquear a dianteira esquerda.",
+      "f1": "Pista extremamente rápida — a maior parte do ganho de tempo vem de carregar velocidade nas longas curvas de 4ª e 5ª marcha."
+    },
+    "cornersOverride": {
+      "1": {
+        "name": "Curva Um",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 100 m no fim da reta dos boxes",
+        "kerbAdvice": "Aproveite a entrada larga; cuidado para não sair na caixa de brita externa.",
+        "drivingTip": "Curva longa à direita que embala para o contorno externo."
+      },
+      "2": null,
+      "4": {
+        "name": "Miolo",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem forte saindo da tangência alta",
+        "kerbAdvice": "Abrace o miolo interno sem exagerar na zebra.",
+        "drivingTip": "Prepara a sequência técnica do miolo antes de voltar ao contorno externo."
+      },
+      "6": null,
+      "13": {
+        "name": "Curva Zero",
+        "kerbAdvice": "Use toda a largura até a saída sem tocar na grama.",
+        "drivingTip": "Curva decisiva para a velocidade final na reta principal."
+      }
+    }
+  },
+  "notes": "Fatos: 3.835 m, 14 curvas (9 à direita, 5 à esquerda) e longest straight 994 m vêm da página oficial da MotoGP 2026; sentido horário confirmado pela ordem dos nós OSM (oneway) e pelos mapas. A Wikipedia pt diz 13 curvas e a própria descrição da MotoGP diz 12 — usei 9+5=14 da ficha técnica. Geometria: relation OSM 15921950 (ways 288004311 + 288004307) mede 3.829 m (−0,2%). Largada: na reta principal (entre a Curva Zero e a Curva Um), a ~42% da reta a partir da Curva Zero, conforme os mapas da racingcircuits.info e do Commons; ~30 m antes do fim do pit lane OSM 879890871 — precisão estimada ±40 m. A MotoGP usa linha de largada (S) e de chegada (FL) diferentes; aqui é a de chegada. Curvas: NÃO achei mapa numerado. Numeração inferida com a restrição publicada (Curvas 11 a 4 todas à direita; 5 à esquerda entre a 5 e a 10): Curva Um = 1 e 2 (dois ápices), Mergulho = 3, Miolo = 4, Bico de Pato = 6, Esse = 10, Curva Zero = 13 e 14. As curvas 7 e 8 são dobras leves (~10°) no trecho entre o Bico de Pato e o Esse, escolhidas para fechar a conta 9D/5E — são as âncoras menos confiáveis. Nomes vêm do mapa do Commons (dados de 2008) e da racingcircuits.info. Dicas: a antiga \"2\" (Curva do Lago/Miolo) foi movida para 4 (Miolo) e o nome \"Curva do Lago\" removido (sem fonte); a antiga \"6\" (Junção/Curva da Vitória) virou 13 (Curva Zero), sem marcha nem ponto de freada, porque a Curva Zero é fechada (raio ~30 m) e a dica antiga falava em 4ª–5ª. Recorde: F3 2016 (Wikipedia en, f1mania); MotoGP 2026 fez 1:18.654 (Bezzecchi). Elevação (775 m) não conferida. cornersOverride: as chaves antigas 2, 6 do editorial-ptbr.json estão como null de propósito, para que o merge profundo apague as dicas que agora cairiam na curva errada."
+}

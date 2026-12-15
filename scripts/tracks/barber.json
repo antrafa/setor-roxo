@@ -1,0 +1,212 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Barber_Motorsports_Park",
+    "https://www.iracing.com/tracks/barber-motorsports-park/",
+    "https://www.barbermuseum.org/barber-motorsports-park/track-map",
+    "https://www.barbermuseum.org/wp-content/uploads/BMP-Turn-Map1.jpg",
+    "https://barberracingevents.com/about-the-park/",
+    "https://indycar.com/news/2018/04/04-21-barber-turn-5-issues",
+    "https://www.indycar.com/news/2012/march/3-31-hot-spots-at-barber",
+    "https://api.openstreetmap.org/api/0.6/way/237456804/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Full Course",
+      "kind": "way",
+      "osm_id": 237456804,
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Full Course (2,38 mi)",
+      "lengthM": 3830,
+      "corners": 17,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:06.818",
+        "driver": "Patricio O'Ward",
+        "car": "Dallara IR-18 (IndyCar)",
+        "year": 2021
+      },
+      "startFinish": [
+        -86.620802,
+        33.531691
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -86.618014,
+          "lat": 33.534044
+        },
+        {
+          "number": 2,
+          "lon": -86.618366,
+          "lat": 33.535518
+        },
+        {
+          "number": 3,
+          "lon": -86.617061,
+          "lat": 33.535514
+        },
+        {
+          "number": 4,
+          "lon": -86.617194,
+          "lat": 33.534228
+        },
+        {
+          "number": 5,
+          "lon": -86.620232,
+          "lat": 33.531421
+        },
+        {
+          "number": 6,
+          "lon": -86.619893,
+          "lat": 33.531184
+        },
+        {
+          "number": 7,
+          "lon": -86.618518,
+          "lat": 33.531804
+        },
+        {
+          "number": 8,
+          "lon": -86.615835,
+          "lat": 33.534755
+        },
+        {
+          "number": 9,
+          "lon": -86.614828,
+          "lat": 33.534893
+        },
+        {
+          "number": 10,
+          "lon": -86.61691,
+          "lat": 33.532369
+        },
+        {
+          "number": 11,
+          "lon": -86.617188,
+          "lat": 33.531726
+        },
+        {
+          "number": 12,
+          "lon": -86.621332,
+          "lat": 33.530126
+        },
+        {
+          "number": 13,
+          "lon": -86.621994,
+          "lat": 33.529344
+        },
+        {
+          "number": 14,
+          "lon": -86.624197,
+          "lat": 33.529863
+        },
+        {
+          "number": 15,
+          "lon": -86.624208,
+          "lat": 33.531009
+        },
+        {
+          "number": 16,
+          "lon": -86.623585,
+          "lat": 33.531423
+        },
+        {
+          "number": 17,
+          "lon": -86.622412,
+          "lat": 33.530686
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Barber Motorsports Park",
+    "aka": [
+      "Barber",
+      "Grand Prix of Alabama"
+    ],
+    "countryCode": "US",
+    "countryNamePt": "Estados Unidos",
+    "city": "Birmingham",
+    "region": "Alabama",
+    "openedYear": 2003,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "Indy",
+      "GT3"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito horário de 3,83 km e 17 curvas desenhado por Alan Wilson dentro de um parque paisagístico em Birmingham, Alabama. Curvas médias e rápidas encadeadas, cerca de 24 m (80 pés) de desnível, pistas largas e poucas retas: o hairpin das Curvas 5–6 é a principal chance de ultrapassagem.",
+    "history": [
+      "Construído por George W. Barber num terreno de cerca de 360 ha e inaugurado em 2003, o parque foi desenhado por Alan Wilson; Barber consultou os campeões mundiais John Surtees e Dan Gurney no projeto.",
+      "A IndyCar corre lá desde 2010 com o Grand Prix of Alabama (sem a edição de 2020). Antes, a pista recebeu a Rolex Sports Car Series da Grand-Am (2003–2013) e o AMA Superbike (2003–2014).",
+      "O recorde de volta em corrida é de Patricio O'Ward: 1:06.8182 com o Dallara IR-18 da IndyCar, na prova de 2021."
+    ],
+    "trivia": [
+      "Ao lado da pista fica o Barber Vintage Motorsports Museum, apontado como o maior museu de motocicletas do mundo, com mais de 1.600 motos e carros de corrida e a maior coleção de carros de corrida Lotus.",
+      "O parque é decorado com esculturas gigantes; a mais conhecida é uma aranha de aço do lado de fora da Curva 5.",
+      "Pelo paisagismo caprichado, ganhou o apelido de \"Augusta National do automobilismo\".",
+      "Toda a pista tem 45 pés (cerca de 14 m) de largura, o que ajuda a abrir espaço para ultrapassar."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: muitas curvas de média e alta encadeadas e poucas retas longas.",
+      "braking": "Médio — a frenagem forte de verdade é a do hairpin das Curvas 5–6.",
+      "tyreWear": "Médio-alto: curvas longas em apoio, como a 16, superaquecem os pneus ao longo do stint.",
+      "overtaking": "Difícil; a melhor chance é a freada do hairpin 5–6.",
+      "weatherNote": "A IndyCar costuma correr lá na primavera (abril); ajuste a pressão dos pneus à temperatura do asfalto, que muda bastante do treino da manhã para a corrida."
+    },
+    "classGuides": {
+      "gt3": "Ritmo é tudo: as curvas encadeadas punem quem freia demais e perde velocidade mínima. No hairpin 5–6, frear reto e priorizar a saída; na longa 16, dose o acelerador para não escorregar a traseira antes da esquerda curta da 17.",
+      "f1": "Com carro de fórmula (referência IndyCar), as curvas médias viram quase pé embaixo e a carga aerodinâmica manda. A 16 exige frear já esterçando — é onde a traseira escapa quando o pneu esquenta."
+    },
+    "commonMistakes": [
+      "Frear tarde demais no hairpin 5–6 e perder a saída, que define a velocidade até a Curva 7.",
+      "Acelerar cedo na longa Curva 16 com pneu quente e perder a traseira.",
+      "Sair mal da Curva 17 e chegar lento à reta dos boxes, o único trecho longo de aceleração da volta."
+    ],
+    "cornersOverride": {
+      "5": {
+        "name": "Hairpin (entrada)",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Principal zona de frenagem da volta; frear em linha reta antes de apontar.",
+        "kerbAdvice": "Use a zebra interna esquerda sem montar alto para não desequilibrar o carro.",
+        "drivingTip": "As Curvas 5 e 6 formam o hairpin à esquerda, apontado por pilotos da IndyCar como o melhor ponto de ultrapassagem: uma aproximação limpa abre o espaço por dentro."
+      },
+      "6": {
+        "name": "Hairpin (saída)",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem nova frenagem; continuação do hairpin.",
+        "kerbAdvice": "Abra até a zebra externa na saída só se o carro já estiver alinhado.",
+        "drivingTip": "Quem sai mal do hairpin fica exposto: segure o acelerador até o carro apontar para a Curva 7, porque a tração aqui decide a defesa."
+      },
+      "16": {
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem feita já com o volante esterçado, no fim de uma curva longa à direita.",
+        "kerbAdvice": "Não ataque a zebra interna com o carro carregado de lado.",
+        "drivingTip": "Curva longa à direita onde frenagem e esterço se sobrepõem; com o pneu quente, a traseira escapa. Seja suave para chegar inteiro à esquerda da 17."
+      },
+      "17": {
+        "apexType": "Precoce",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem frenagem forte; ajuste de velocidade herdado da 16.",
+        "kerbAdvice": "Use a zebra de saída para abrir o raio rumo à reta.",
+        "drivingTip": "Esquerda curta e rápida que entrega o carro à reta dos boxes: priorize sair alinhado e com o acelerador cedo."
+      }
+    }
+  },
+  "notes": "Número de curvas: o site do parque (barberracingevents.com) e o mapa oficial de posição das curvas (barbermuseum.org) dão 17; a Wikipédia já listou 15 e 16 e o iRacing fala em 16. Usamos as 17 do mapa oficial. As âncoras foram casadas por forma com esse mapa (que é estilizado e não está em escala); as Curvas 5 e 6 são os dois ápices do hairpin (fonte: IndyCar, 'Turn 5-6 hairpin'), e as Curvas 8, 10–15 são as menos seguras (±40 m). Comprimento: o OSM mede 3720 m contra 3830 m oficiais (-2,9%, perto do limite de 3%). Largada estimada no meio da reta dos boxes, ao lado do meio do pit lane do OSM (precisão ~±60 m). Recorde: melhor volta em corrida da IndyCar (2021), segundo a Wikipédia (set/2026). Altitude não verificada."
+}

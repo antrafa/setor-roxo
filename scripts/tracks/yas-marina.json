@@ -1,0 +1,114 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yas_Marina_Circuit",
+    "https://airaceengineer.com/circuits/yas-marina?lang=en",
+    "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-yas-marina-circuit.1aaIXECMvzP6cSYaC79vaf"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5281,
+      "corners": 16,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:25.637",
+        "driver": "Kevin Magnussen",
+        "car": "Haas VF-24",
+        "year": 2024
+      },
+      "startFinish": [
+        54.604345,
+        24.469822
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 54.608106,
+          "lat": 24.470554
+        },
+        {
+          "number": 2,
+          "lon": 54.607611,
+          "lat": 24.472454
+        },
+        {
+          "number": 3,
+          "lon": 54.605841,
+          "lat": 24.473467
+        },
+        {
+          "number": 4,
+          "lon": 54.606028,
+          "lat": 24.475156
+        },
+        {
+          "number": 5,
+          "lon": 54.605359,
+          "lat": 24.478645
+        },
+        {
+          "number": 6,
+          "lon": 54.601582,
+          "lat": 24.46845
+        },
+        {
+          "number": 7,
+          "lon": 54.602248,
+          "lat": 24.46842
+        },
+        {
+          "number": 8,
+          "lon": 54.602882,
+          "lat": 24.466792
+        },
+        {
+          "number": 9,
+          "lon": 54.609226,
+          "lat": 24.46324
+        },
+        {
+          "number": 10,
+          "lon": 54.606724,
+          "lat": 24.464742
+        },
+        {
+          "number": 11,
+          "lon": 54.605574,
+          "lat": 24.465497
+        },
+        {
+          "number": 12,
+          "lon": 54.605311,
+          "lat": 24.466555
+        },
+        {
+          "number": 13,
+          "lon": 54.606423,
+          "lat": 24.466838
+        },
+        {
+          "number": 14,
+          "lon": 54.606336,
+          "lat": 24.467866
+        },
+        {
+          "number": 15,
+          "lon": 54.603508,
+          "lat": 24.467797
+        },
+        {
+          "number": 16,
+          "lon": 54.602631,
+          "lat": 24.469511
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "summary": "Palco tradicional da final da F1 e das 12 Horas do Golfo: após a reforma de 2021 ficou muito mais fluida, com o novo hairpin da Curva 5 e a Curva 9 longa e rápida que substituiu a antiga chicane das curvas 11 a 13.",
+    "trivia": [
+      "A saída dos boxes passa por um túnel por baixo da pista.",
+      "A corrida começa ao pôr do sol e termina completamente à noite."
+    ]
+  },
+  "notes": "Resumo corrigido: a T9 não passa sob o hotel; é a curva que em 2021 substituiu a chicane das antigas T11–T13 (o trecho sob o hotel W fica mais adiante). Trivia: a Wikipedia diz que parte da saída dos boxes passa por baixo da pista, sem citar a Curva 1; ficou genérico. As 12 Horas do Golfo aconteceram em Yas Marina em 2013–2019 e 2022–2025 (hoje não estão no calendário da pista); o resumo mantém a menção como histórica. Reparo das curvas (dez/2026): linha do track-atlas começava fora da largada e 5 curvas caíam em reta. T1–T9 seguem o mapa numerado do AI Race Engineer (que conta 15 curvas); T10–T16 casadas com o guia da F1 (T12 de freada cega após duas direitas rápidas, T16 a direita final) sobre os picos de curvatura: a fonte junta T10 e T11 numa só. Resultam 7 direitas e 9 esquerdas. Precisão da largada: ~5 m."
+}

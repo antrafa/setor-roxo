@@ -1,0 +1,105 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5419,
+      "corners": 16,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:22.384",
+        "driver": "Lando Norris",
+        "car": "McLaren MCL38",
+        "year": 2024
+      },
+      "startFinish": [
+        51.4497373,
+        25.4890496
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 51.447638,
+          "lat": 25.493152
+        },
+        {
+          "number": 2,
+          "lon": 51.450447,
+          "lat": 25.492538
+        },
+        {
+          "number": 3,
+          "lon": 51.450794,
+          "lat": 25.494503
+        },
+        {
+          "number": 4,
+          "lon": 51.453481,
+          "lat": 25.49712
+        },
+        {
+          "number": 5,
+          "lon": 51.454755,
+          "lat": 25.496153
+        },
+        {
+          "number": 6,
+          "lon": 51.453161,
+          "lat": 25.494009
+        },
+        {
+          "number": 7,
+          "lon": 51.456965,
+          "lat": 25.494306
+        },
+        {
+          "number": 8,
+          "lon": 51.45623,
+          "lat": 25.493434
+        },
+        {
+          "number": 9,
+          "lon": 51.455534,
+          "lat": 25.491967
+        },
+        {
+          "number": 10,
+          "lon": 51.453589,
+          "lat": 25.491291
+        },
+        {
+          "number": 11,
+          "lon": 51.455193,
+          "lat": 25.489919
+        },
+        {
+          "number": 12,
+          "lon": 51.459034,
+          "lat": 25.489943
+        },
+        {
+          "number": 13,
+          "lon": 51.460006,
+          "lat": 25.488484
+        },
+        {
+          "number": 14,
+          "lon": 51.458878,
+          "lat": 25.486933
+        },
+        {
+          "number": 15,
+          "lon": 51.455754,
+          "lat": 25.48729
+        },
+        {
+          "number": 16,
+          "lon": 51.453426,
+          "lat": 25.483859
+        }
+      ]
+    }
+  },
+  "notes": "Tudo confere (traçado 2023–hoje). Sentido horário não aparece escrito na Wikipedia; confere com a geometria. Reparo das curvas (track-atlas): a largada do atlas ficava entre as curvas 2 e 3, fora da reta principal, e os 16 pontos estavam deslocados (4 em trecho reto). Largada: nó OSM 14134811030 (raceway=start-finish) na reta principal, precisão ~5 m; o mapa da Wikipedia (Lusail International Circuit 2023.svg) desenha a bandeira um pouco mais perto da curva 16, divergência de ~150 m não resolvida. Âncoras: ápices medidos na linha central do atlas no sentido horário, casados um a um com o mapa numerado da Wikipedia (lados 1D 2E 3D 4D 5D 6E 7D 8E 9D 10E 11E 12D 13D 14D 15E 16D). Curvas sem nome oficial."
+}

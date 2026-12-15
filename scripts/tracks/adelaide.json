@@ -1,0 +1,209 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Adelaide_Street_Circuit",
+    "https://www.iracing.com/tracks/adelaide-street-circuit/",
+    "https://www.supercars.com/news/hino-track-guide-adelaide",
+    "https://www.supercars.com/news/adelaides-turn-8-the-scariest-corner-in-supercars",
+    "https://www.onlineracedriver.com/2020/03/03/the-automobilista-2-track-list",
+    "https://api.openstreetmap.org/api/0.6/relation/3121459/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Supercars Circuit",
+      "kind": "relation",
+      "osm_id": 3121459,
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito dos Supercars (Adelaide 500)",
+      "lengthM": 3219,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:15.584",
+        "driver": "Luke Youlden",
+        "car": "Brabham BT62",
+        "year": 2026
+      },
+      "startFinish": [
+        138.620155,
+        -34.930003
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Senna Chicane",
+          "lon": 138.6187,
+          "lat": -34.928414
+        },
+        {
+          "number": 2,
+          "name": "Senna Chicane",
+          "lon": 138.618215,
+          "lat": -34.928322
+        },
+        {
+          "number": 3,
+          "lon": 138.617119,
+          "lat": -34.927806
+        },
+        {
+          "number": 4,
+          "lon": 138.61397,
+          "lat": -34.927929
+        },
+        {
+          "number": 5,
+          "lon": 138.613692,
+          "lat": -34.926607
+        },
+        {
+          "number": 6,
+          "lon": 138.611955,
+          "lat": -34.926479
+        },
+        {
+          "number": 7,
+          "lon": 138.612068,
+          "lat": -34.925133
+        },
+        {
+          "number": 8,
+          "lon": 138.619158,
+          "lat": -34.925219
+        },
+        {
+          "number": 9,
+          "lon": 138.622388,
+          "lat": -34.927653
+        },
+        {
+          "number": 10,
+          "lon": 138.621003,
+          "lat": -34.927611
+        },
+        {
+          "number": 11,
+          "lon": 138.620143,
+          "lat": -34.928046
+        },
+        {
+          "number": 12,
+          "lon": 138.620546,
+          "lat": -34.929178
+        },
+        {
+          "number": 13,
+          "lon": 138.622037,
+          "lat": -34.930398
+        },
+        {
+          "number": 14,
+          "lon": 138.622141,
+          "lat": -34.931952
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Adelaide Street Circuit",
+    "aka": [
+      "Adelaide",
+      "Adelaide Parklands Circuit",
+      "Adelaide 500"
+    ],
+    "countryCode": "AU",
+    "countryNamePt": "Austrália",
+    "city": "Adelaide",
+    "region": "Austrália Meridional",
+    "openedYear": 1985,
+    "trackType": "Circuito de rua",
+    "difficulty": "Avançado",
+    "categories": [
+      "Rua",
+      "F1",
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing",
+      "AMS2"
+    ],
+    "summary": "Circuito de rua horário de 3,219 km e 14 curvas, montado nos parques do leste de Adelaide. Abre com a Senna Chicane e suas zebras, passa por uma sequência de curvas de 90 graus, tem a Curva 8 — a mais rápida e temida, de alta e com muro na saída — e dois hairpins (9 e 14) que concentram as ultrapassagens.",
+    "history": [
+      "Construído para o GP da Austrália de Fórmula 1, recebeu onze edições entre 1985 e 1995 num traçado de 3,780 km; depois disso a F1 foi para Melbourne.",
+      "As corridas voltaram em 1999 com a Adelaide 500 dos Supercars, no traçado encurtado de 3,219 km. Depois de 2020 a prova parou e voltou em 2022, agora como encerramento da temporada.",
+      "Em 2017 as obras do túnel do O-Bahn obrigaram a deslocar as Curvas 7 e 8 cerca de 100 m para o sul."
+    ],
+    "trivia": [
+      "A Senna Chicane foi batizada em homenagem a Ayrton Senna depois da morte dele, em 1994.",
+      "Na reta da Dequetteville Terrace (Brabham Straight), os F1 turbo passavam de 320 km/h.",
+      "A Adelaide 500 é o único evento incluído no Hall da Fama dos Supercars.",
+      "O traçado é quase plano: a altitude varia só entre 36 e 53 m."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio: retas longas pedem velocidade final, mas a Curva 8 e a Senna Chicane pedem apoio.",
+      "braking": "Alto — freadas fortes na Senna Chicane e nos hairpins das Curvas 9 e 14.",
+      "tyreWear": "Médio-alto: o uso agressivo das zebras castiga pneus e suspensão.",
+      "overtaking": "Nas freadas dos hairpins 9 e 14 e na entrada da Senna Chicane.",
+      "weatherNote": "Desde 2022 a prova é no fim de novembro, começo do verão australiano: calor e asfalto quente."
+    },
+    "classGuides": {
+      "gt3": "Na Senna Chicane, use as zebras sem exagero: o carro precisa aterrissar alinhado. Nas curvas de 90 graus do meio da volta, tração é tudo até a saída da 7. Na Curva 8 não há área de escape na saída — entre com margem.",
+      "f1": "Com carro de fórmula, a Curva 8 vira teste de confiança aerodinâmica; nos hairpins 9 e 14, frear reto e priorizar a tração para as retas."
+    },
+    "commonMistakes": [
+      "Atacar demais as zebras da Senna Chicane e perder o carro na aterrissagem.",
+      "Entrar rápido demais na Curva 8: a entrada é estreita e não há escape na saída.",
+      "Sair mal da Curva 7 e perder velocidade em toda a reta até a Curva 8."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Senna Chicane",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem no fim da reta dos boxes, antes da primeira perna da chicane.",
+        "kerbAdvice": "As zebras fazem parte da linha, mas o carro precisa aterrissar alinhado para a próxima perna.",
+        "drivingTip": "Abre a volta e a largada: a forma como você usa as zebras aqui define o resto do trecho até a Curva 3."
+      },
+      "2": {
+        "name": "Senna Chicane",
+        "apexType": "Precoce",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem nova frenagem; mudança de direção.",
+        "kerbAdvice": "Evite saltar a zebra interna com o carro ainda inclinado.",
+        "drivingTip": "Segunda perna da chicane: sacrifique um pouco para sair reto e acelerar cedo rumo à Curva 3."
+      },
+      "8": {
+        "apexType": "Geométrico",
+        "gearGt3": "5ª–6ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem referência de frenagem nas fontes; nos Supercars é feita em 6ª marcha, a cerca de 210 km/h.",
+        "kerbAdvice": "Não conte com a zebra externa: muro logo depois.",
+        "drivingTip": "A curva mais rápida do circuito (cerca de 210 km/h nos Supercars, em 6ª), de entrada estreita e sem área de escape na saída. É onde o acerto aerodinâmico aparece."
+      },
+      "9": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem forte no fim da reta longa que sai da Curva 8.",
+        "kerbAdvice": "Toque a zebra interna à direita e abra a saída.",
+        "drivingTip": "Hairpin à direita depois da reta: principal ponto de ultrapassagem. Frear reto e priorizar a saída."
+      },
+      "14": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem forte na aproximação do hairpin final.",
+        "kerbAdvice": "Use a zebra interna à direita; evite subir na externa da saída.",
+        "drivingTip": "O último hairpin entrega o carro à reta dos boxes: a tração aqui decide a ultrapassagem na Senna Chicane."
+      }
+    }
+  },
+  "notes": "Traçado: o de 3,219 km dos Supercars (1999–presente), relation OSM 'Adelaide Street Circuit' (ruas Wakefield Road, East Terrace, Hutt Street, Dequetteville Terrace, Britannia Roundabout e Bartels Road + trechos de pista); mede 3264 m (+1,4%). Numeração: as 14 curvas oficiais casadas por curvatura na ordem; a Curva 8 rápida à direita e os hairpins 9 (Britannia Roundabout) e 14 batem com as descrições. A Senna Chicane aparece no OSM como zigue-zague suave (Curvas 1–3); não confirmei se a numeração oficial começa na primeira perna à esquerda. Nomes de curva: só a Senna Chicane tem nome inequívoco; a Wikipédia cita Brewery Bend, Racetrack Hairpin e Britannia Roundabout hairpin, e o iRacing fala em Dequetteville Hairpin e Mistral Hairpin — não usamos por conflito. Recorde: melhor volta absoluta em corrida no traçado dos Supercars (Brabham BT62, 29/11/2026), segundo a Wikipédia; o recorde dos Supercars é de Broc Feeney (1:19.4003, 2026). AMS2: a pista consta da lista de pistas do jogo base (moderna e 1988) segundo onlineracedriver.com, não conferido na loja oficial. Largada estimada no meio da reta dos boxes (precisão ~±60 m). Altitude não verificada."
+}

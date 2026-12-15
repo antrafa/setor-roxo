@@ -1,0 +1,209 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sachsenring",
+    "https://de.wikipedia.org/wiki/Sachsenring",
+    "https://commons.wikimedia.org/wiki/File:Sachsenring.svg",
+    "https://motogp101.pages.dev/sachsenring-motogp-guide-german-gp-beginner/",
+    "https://www.openstreetmap.org/way/31321783"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix",
+      "kind": "way",
+      "osm_id": 31321783,
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Grand Prix",
+      "lengthM": 3671,
+      "corners": 13,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:13.714",
+        "driver": "Frédéric Vervisch",
+        "car": "Dallara F306",
+        "year": 2008
+      },
+      "startFinish": [
+        12.68671,
+        50.79117
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 12.692323,
+          "lat": 50.793253
+        },
+        {
+          "number": 2,
+          "lon": 12.691764,
+          "lat": 50.791893
+        },
+        {
+          "number": 3,
+          "name": "Omega",
+          "lon": 12.693234,
+          "lat": 50.790545
+        },
+        {
+          "number": 4,
+          "lon": 12.691751,
+          "lat": 50.791238
+        },
+        {
+          "number": 5,
+          "lon": 12.690581,
+          "lat": 50.791616
+        },
+        {
+          "number": 6,
+          "lon": 12.689584,
+          "lat": 50.79121
+        },
+        {
+          "number": 7,
+          "lon": 12.691417,
+          "lat": 50.789483
+        },
+        {
+          "number": 8,
+          "lon": 12.695508,
+          "lat": 50.791371
+        },
+        {
+          "number": 9,
+          "lon": 12.694053,
+          "lat": 50.793393
+        },
+        {
+          "number": 10,
+          "lon": 12.692196,
+          "lat": 50.793806
+        },
+        {
+          "number": 11,
+          "name": "Ralf-Waldmann-Kurve",
+          "lon": 12.689744,
+          "lat": 50.792905
+        },
+        {
+          "number": 12,
+          "name": "Sachsenkurve",
+          "lon": 12.682181,
+          "lat": 50.792916
+        },
+        {
+          "number": 13,
+          "name": "Queckenberg-Kurve",
+          "lon": 12.683142,
+          "lat": 50.789731
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Sachsenring",
+    "aka": [
+      "Sachsenring",
+      "Hohenstein-Ernstthal"
+    ],
+    "countryCode": "DE",
+    "countryNamePt": "Alemanha",
+    "city": "Hohenstein-Ernstthal",
+    "region": "Saxônia",
+    "openedYear": 1927,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito curto, estreito e anti-horário na Saxônia, casa do GP da Alemanha de motovelocidade. Dez das treze curvas são para a esquerda, e a volta termina com a descida cega da Ralf-Waldmann-Kurve, a antiga \"Wasserfall\", até a freada da Sachsenkurve.",
+    "history": [
+      "O primeiro Sachsenring, inaugurado em 1927, era um circuito de rua de 8,6 km pelas estradas de Hohenstein-Ernstthal e sediou o GP da Alemanha Oriental de motos de 1961 a 1972. Foi fechado em 1990.",
+      "Um circuito permanente foi aberto em 1996 e reformado até chegar, em 2003, ao traçado atual de 3.671 m.",
+      "Desde 1998 recebe o GP da Alemanha de MotoGP, um dos eventos de maior público do calendário; o DTM correu ali em 2000–2002 e voltou em 2023."
+    ],
+    "trivia": [
+      "É um dos poucos circuitos do Mundial de MotoGP disputados no sentido anti-horário, com só três curvas à direita.",
+      "A curva 11, descida cega e muito rápida à direita, foi rebatizada em 2018 como Ralf-Waldmann-Kurve, em homenagem ao piloto alemão.",
+      "Marc Márquez é o maior vencedor da história do circuito, somando as categorias do Mundial de motos.",
+      "O recorde de volta de carros, 1:13.714, é de Frédéric Vervisch com um Dallara F306 de Fórmula 3, em 2008."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: quase toda a volta é feita apoiada em curvas médias à esquerda",
+      "braking": "Médio, com dois pontos fortes: curva 1 e Sachsenkurve",
+      "tyreWear": "Alto no lado direito do pneu por causa das curvas longas à esquerda",
+      "overtaking": "Difícil; as chances são na curva 1 e na freada da Sachsenkurve",
+      "weatherNote": "Região de colinas da Saxônia: chuva e tempo instável são comuns no verão."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, o miolo depois do Omega é uma sequência de curvas à esquerda em que o carro fica apoiado muito tempo: suavidade vale mais que agressividade. A descida da curva 11 pede coragem e um carro estável na frenagem para a Sachsenkurve.",
+      "f1": "Em fórmula, a pista é estreita e sinuosa para o tamanho do carro; o ganho está em manter velocidade mínima alta na sequência à esquerda e frear reto na Sachsenkurve, com o carro ainda leve vindo da descida."
+    },
+    "commonMistakes": [
+      "Frear tarde demais na curva 1, em descida e com inclinação, e passar reto.",
+      "Entrar rápido demais no Omega (curva 3), que fecha muito, e perder a saída do miolo.",
+      "Aliviar demais na descida da curva 11 ou, no outro extremo, chegar desequilibrado e passar da freada da Sachsenkurve."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva 1",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "A freada mais forte da volta, no fim da reta de largada",
+        "kerbAdvice": "Use a zebra interna à direita no apex, sem pular nela com o carro ainda freando.",
+        "drivingTip": "Grampo à direita com inclinação e em descida, ponto clássico de acidentes na largada. Freie reto e só gire quando a velocidade já caiu."
+      },
+      "3": {
+        "name": "Omega",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada média no fim da descida que vem da curva 2",
+        "kerbAdvice": "Evite a zebra externa na saída.",
+        "drivingTip": "Curva lenta à direita que dá quase uma volta completa. Paciência na entrada: o raio fecha, e acelerar cedo demais faz o carro sair de frente."
+      },
+      "11": {
+        "name": "Ralf-Waldmann-Kurve",
+        "apexType": "Pé embaixo",
+        "gearGt3": "5ª",
+        "gearF1": "6ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem freada forte: leve alívio antes da crista, se o carro pedir",
+        "kerbAdvice": "Não use a zebra interna na crista; o carro fica leve e pode escapar.",
+        "drivingTip": "Antiga \"Wasserfall\": curva cega e rápida à direita que despenca morro abaixo. Mire o ponto de tangência antes de vê-lo e prepare a freada da Sachsenkurve."
+      },
+      "12": {
+        "name": "Sachsenkurve",
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da descida, com o carro ainda leve",
+        "kerbAdvice": "Use a zebra interna à esquerda no apex.",
+        "drivingTip": "Curva à esquerda no fundo do vale e melhor ponto de ultrapassagem da volta. Freie reto antes de começar a girar."
+      },
+      "13": {
+        "name": "Queckenberg-Kurve",
+        "apexType": "Geométrico",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque curto de freio ou só redução de marcha",
+        "kerbAdvice": "Aproveite a zebra externa na saída, rumo à reta de largada.",
+        "drivingTip": "Última curva, à esquerda e em subida. Saia o mais rápido possível: ela abre a reta até a curva 1."
+      }
+    }
+  },
+  "notes": "Laço OSM (way 31321783) mede 3.649 m (−0,6%). Numeração conferida no mapa numerado da Wikimedia Commons (Sachsenring.svg) e nos guias de MotoGP (curva 1 à direita, Omega curva 3, curva 11 Ralf-Waldmann-Kurve, 12 Sachsenkurve, 13 Queckenberg). O OSM traz nomes de patrocinador para as demais (auto motor und sport-Kurve na 1, Kurve Kleine Kuppe na 6, Karthallen-Kurve na 7, Volkswagen-Kurve na 8, Kurve Große Kuppe na 9, Nordkurve na 10) e o mapa antigo chama a 9 de Coca-Cola-Kurve; deixei sem nome por não ter fonte oficial atual. Recorde: tomado o mais rápido de corrida listado na Wikipedia (F3 2008); o de MotoGP é 1:20.667 (Jorge Martín, 2024). Largada ao lado das torres de Start/Ziel do OSM (±50 m)."
+}

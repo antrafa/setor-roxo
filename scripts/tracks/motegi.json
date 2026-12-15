@@ -1,0 +1,231 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mobility_Resort_Motegi",
+    "https://ja.wikipedia.org/wiki/モビリティリゾートもてぎ",
+    "https://sport.sky.it/motogp/motogp-gp-motegi-giappone-circuito-foto",
+    "https://www.openstreetmap.org/way/28213529",
+    "https://www.openstreetmap.org/way/28213530"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Road Course",
+      "kind": "ways",
+      "osm_ids": [
+        28213529,
+        28213530
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Road Course",
+      "lengthM": 4801,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:31.379",
+        "driver": "Sena Sakaguchi",
+        "car": "Dallara SF23",
+        "year": 2026
+      },
+      "startFinish": [
+        140.22672,
+        36.53321
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 140.225417,
+          "lat": 36.535131
+        },
+        {
+          "number": 2,
+          "lon": 140.226186,
+          "lat": 36.535564
+        },
+        {
+          "number": 3,
+          "lon": 140.23022,
+          "lat": 36.531327
+        },
+        {
+          "number": 4,
+          "lon": 140.23105,
+          "lat": 36.53239
+        },
+        {
+          "number": 5,
+          "lon": 140.227057,
+          "lat": 36.53615
+        },
+        {
+          "number": 6,
+          "name": "130R",
+          "lon": 140.230617,
+          "lat": 36.536137
+        },
+        {
+          "number": 7,
+          "name": "S-Curve",
+          "lon": 140.232612,
+          "lat": 36.533866
+        },
+        {
+          "number": 8,
+          "name": "S-Curve",
+          "lon": 140.234042,
+          "lat": 36.533969
+        },
+        {
+          "number": 9,
+          "name": "V-Corner",
+          "lon": 140.234415,
+          "lat": 36.531428
+        },
+        {
+          "number": 10,
+          "name": "Hairpin",
+          "lon": 140.238548,
+          "lat": 36.533414
+        },
+        {
+          "number": 11,
+          "name": "90° Corner",
+          "lon": 140.231925,
+          "lat": 36.528484
+        },
+        {
+          "number": 12,
+          "lon": 140.230695,
+          "lat": 36.53006
+        },
+        {
+          "number": 13,
+          "name": "Victory Corner",
+          "lon": 140.229367,
+          "lat": 36.53035
+        },
+        {
+          "number": 14,
+          "name": "Victory Corner",
+          "lon": 140.228817,
+          "lat": 36.530101
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Mobility Resort Motegi",
+    "aka": [
+      "Motegi",
+      "Twin Ring Motegi"
+    ],
+    "countryCode": "JP",
+    "countryNamePt": "Japão",
+    "city": "Motegi",
+    "region": "Tochigi",
+    "openedYear": 1997,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3",
+      "Endurance"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito misto construído pela Honda no interior de Tochigi, casa do GP do Japão de MotoGP. Desenho de \"reta e grampo\": retas longas terminando em freadas fortes, com destaque para a curva 90° no fim da descida da reta oposta.",
+    "history": [
+      "Inaugurado em 1997 pela Honda como Twin Ring Motegi: um oval de 2,5 km e um circuito misto de 4.801 m que passa duas vezes por baixo do oval.",
+      "O misto recebe o GP do Japão de motovelocidade (em 1999 e quase sem interrupção desde 2004), além de Super Formula e Super GT; o oval sediou a Indy Japan 300 de 1998 a 2011.",
+      "Em 2022 o complexo passou a se chamar Mobility Resort Motegi. O oval foi desativado e parcialmente demolido; o circuito misto segue em uso."
+    ],
+    "trivia": [
+      "O circuito misto passa por baixo do oval em dois túneis: depois da curva 5 e depois da curva 90°.",
+      "Danica Patrick conquistou em Motegi, em 2008, a primeira vitória de uma mulher na IndyCar, no oval.",
+      "O complexo abriga a Honda Collection Hall, museu com carros e motos de competição da marca.",
+      "O recorde de volta em corrida, 1:31.379, é de Sena Sakaguchi com um Dallara SF23 da Super Formula, em 2026."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio: as retas longas pedem pouca resistência, mas as freadas pedem estabilidade",
+      "braking": "Muito alto: uma das pistas mais duras para freios, com a curva 90° como ponto mais exigente",
+      "tyreWear": "Moderado; o desgaste vem das freadas e acelerações repetidas",
+      "overtaking": "Bom nas freadas da curva 1, do Hairpin e da curva 90°",
+      "weatherNote": "Interior do Japão: verões quentes e úmidos e outono com chuva e neblina."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a volta é uma série de freadas fortes seguidas de aceleração: freie reto, gire o carro rápido no apex tardio e acelere com as rodas alinhadas. A curva 90° no fim da descida é onde mais se ganha e mais se erra.",
+      "f1": "Em fórmula, o carro precisa ser estável na freada e ter boa tração em baixa; com pouco tempo em curva de alta, o acerto prioriza estabilidade nas freadas e velocidade nas retas."
+    },
+    "commonMistakes": [
+      "Frear tarde demais na curva 90°, que vem no fim de uma reta em descida, e passar reto.",
+      "Entrar rápido no Hairpin e perder a saída para a longa reta oposta.",
+      "Errar a chicane da Victory Corner e perder velocidade em toda a reta principal."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva 1",
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte no fim da reta principal",
+        "kerbAdvice": "Zebra interna à direita no apex; a curva 2 vem logo em seguida.",
+        "drivingTip": "Primeira de duas curvas à direita encadeadas. Freie reto e prepare a saída pensando na curva 2."
+      },
+      "9": {
+        "name": "V-Corner",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte depois da S-Curve",
+        "kerbAdvice": "Zebra interna à esquerda ajuda a girar.",
+        "drivingTip": "Curva lenta à esquerda em forma de V. Gire o carro rápido e acelere reto rumo ao Hairpin."
+      },
+      "10": {
+        "name": "Hairpin",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte em leve subida",
+        "kerbAdvice": "Use a zebra interna à direita no apex.",
+        "drivingTip": "Grampo à direita que abre a reta oposta, a mais longa da pista. A saída vale mais que a entrada."
+      },
+      "11": {
+        "name": "90° Corner",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "A freada mais forte da volta, no fim da reta oposta em descida",
+        "kerbAdvice": "Zebra interna à direita no apex; não suba na zebra externa da saída.",
+        "drivingTip": "Curva à direita em 90° depois da descida. É o ponto mais duro para os freios e o melhor lugar para ultrapassar; o carro chega leve, então freie reto antes de girar."
+      },
+      "13": {
+        "name": "Victory Corner",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada média na entrada da chicane",
+        "kerbAdvice": "As zebras ajudam a endireitar a linha, sem pular alto.",
+        "drivingTip": "Primeira perna da chicane final, à esquerda. Sacrifique-a para entrar alinhado na perna direita."
+      },
+      "14": {
+        "name": "Victory Corner",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada nova; continuação da chicane",
+        "kerbAdvice": "Aproveite a zebra externa na saída para a reta principal.",
+        "drivingTip": "Segunda perna da chicane, à direita. Tração máxima: ela abre a reta principal e a freada da curva 1."
+      }
+    }
+  },
+  "notes": "Laço OSM: way 28213529 + túnel 28213530 (passagem sob o oval), mede 4.812 m (+0,2%). Sentido horário (Wikipedia). Numeração das 14 curvas casada pela geometria com a sequência da Wikipedia japonesa (1–5, 130R, S, V, Hairpin, 90°, Victory) e com a curva 11 = 90° citada pela imprensa de MotoGP; não achei mapa oficial numerado, então a separação das curvas 12–14 (Victory Corner como 13–14) é dedução. Largada em frente à torre de controle do OSM (±40 m). Recorde: Super Formula 2026 pela Wikipedia."
+}

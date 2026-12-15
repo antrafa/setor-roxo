@@ -1,0 +1,109 @@
+{
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Autódromo_Internacional_de_Cascavel",
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_de_Cascavel",
+    "https://www.racingcircuits.info/south-america/brazil/cascavel.html",
+    "https://commons.wikimedia.org/wiki/File:Autódromo_Internacional_de_Cascavel_(Brazil)_track_map.svg",
+    "https://www.openstreetmap.org/relation/15973548"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Traçado Principal",
+      "kind": "ways",
+      "osm_ids": [
+        146619775,
+        164452243,
+        164452250,
+        164452245
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 3058,
+      "corners": 7,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "0:55.772",
+        "driver": "Matheus Iorio",
+        "car": "Dallara F309 (Fórmula 3 Brasil)",
+        "year": 2016
+      },
+      "startFinish": [
+        -53.388758,
+        -24.982184
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Bacião",
+          "lon": -53.38875,
+          "lat": -24.985606
+        },
+        {
+          "number": 2,
+          "name": "Mergulho",
+          "lon": -53.38598,
+          "lat": -24.982067
+        },
+        {
+          "number": 3,
+          "name": "Esse",
+          "lon": -53.385958,
+          "lat": -24.980533
+        },
+        {
+          "number": 4,
+          "name": "Curva da Água",
+          "lon": -53.383859,
+          "lat": -24.980863
+        },
+        {
+          "number": 5,
+          "name": "Curva Cinco",
+          "lon": -53.381098,
+          "lat": -24.982846
+        },
+        {
+          "number": 6,
+          "name": "Curva Seis",
+          "lon": -53.380124,
+          "lat": -24.981722
+        },
+        {
+          "number": 7,
+          "name": "Curva Sete",
+          "lon": -53.386981,
+          "lat": -24.979477
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "0:55.772",
+      "driver": "Matheus Iorio (Fórmula 3 Brasil)",
+      "car": "Dallara F309",
+      "year": 2016
+    },
+    "summary": "Santuário paranaense de 3,058 km, 7 curvas e sentido anti-horário, com voltas de cerca de um minuto: o lendário Bacião, a Curva 1, é uma curva longa de quase 180° no fim de uma reta em descida.",
+    "history": [
+      "Aberto em 7 de setembro de 1970, foi asfaltado em 1973 e é o berço da Fórmula Truck. Em 2012 a prefeitura assumiu o autódromo, alargou e repavimentou a pista e mudou a largada para a antiga reta oposta; desde então o Bacião é a Curva 1. O asfalto foi refeito de novo em 2022."
+    ],
+    "trivia": [
+      "O Bacião, chamado de \"Eau Rouge brasileira\", é uma curva longa à esquerda com quase 180°, contornada a quase 200 km/h depois de uma reta em descida.",
+      "A reta de chegada tem trecho em concreto, usado também nas provas de arrancada.",
+      "Em carros de Stock Car e GT3 a volta fica em torno de um minuto, o que deixa o tráfego intenso."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto (para segurar o apoio extremo do Bacião)",
+      "braking": "Baixo — volta de alta velocidade, com poucas freadas fortes",
+      "tyreWear": "Extremo nos pneus direitos por conta do Bacião",
+      "overtaking": "Entrada do Bacião (por fora ou por dentro) e na freada do miolo",
+      "weatherNote": "Chuva transforma a descida do Bacião num desafio de sobrevivência."
+    }
+  },
+  "notes": "Fatos: 3.058 m, 7 curvas e sentido anti-horário (Wikipedia pt, que cita a Stock Car). A racingcircuits.info lista 3.302 km, valor que não bate com a geometria nem com as outras fontes. Geometria: os 4 ways da relation OSM 15973548 (type=track) medem 3.031 m (−0,9%); o way 398629834 usado antes é o contorno do terreno (leisure=sports_centre), não a pista. Largada: desde 2012 fica na antiga reta oposta, a que desce para o Bacião; posição a ~59% dessa reta a partir da Curva Sete, medida no mapa da racingcircuits.info (pit lane OSM 628049496 corre por dentro) — precisão estimada ±50 m. Curvas: nomes e ordem do mapa atual da racingcircuits.info (Bacião, Mergulho, Esse, Curva da Água, Curva Cinco, Curva Seis, Curva Sete); a numeração 1–7 a partir do Bacião segue a Wikipedia (\"Bacião, primeira do circuito\") e os próprios nomes Cinco/Seis/Sete. O mapa do Commons é de 2010, com a largada antiga e nomes antigos (Um, Seis, Sete). Recorde: F3 2016 (Wikipedia en); o da Stock Car é 1:01.724 (Max Wilson, 2017). O texto antigo dizia volta abaixo de 1 min para Stock Car/GT — corrigido. Elevação (781 m) não conferida."
+}

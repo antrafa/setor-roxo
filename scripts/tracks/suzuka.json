@@ -1,0 +1,162 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Suzuka_Circuit",
+    "https://airaceengineer.com/circuits/suzuka"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5807,
+      "corners": 18,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:30.965",
+        "driver": "Kimi Antonelli",
+        "car": "Mercedes W16",
+        "year": 2025
+      },
+      "startFinish": [
+        136.539083,
+        34.844546
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "First Corner",
+          "lon": 136.5434068,
+          "lat": 34.8400187
+        },
+        {
+          "number": 2,
+          "name": "Second Corner",
+          "lon": 136.5426615,
+          "lat": 34.8389547
+        },
+        {
+          "number": 3,
+          "name": "S Curves",
+          "lon": 136.5408647,
+          "lat": 34.8406072
+        },
+        {
+          "number": 4,
+          "name": "S Curves",
+          "lon": 136.5397149,
+          "lat": 34.8408334
+        },
+        {
+          "number": 5,
+          "name": "S Curves",
+          "lon": 136.5389257,
+          "lat": 34.8421374
+        },
+        {
+          "number": 6,
+          "name": "S Curves",
+          "lon": 136.5371544,
+          "lat": 34.8426796
+        },
+        {
+          "number": 7,
+          "name": "Dunlop Curve",
+          "lon": 136.5370282,
+          "lat": 34.8446472
+        },
+        {
+          "number": 8,
+          "name": "Degner 1",
+          "lon": 136.5325793,
+          "lat": 34.8432597
+        },
+        {
+          "number": 9,
+          "name": "Degner 2",
+          "lon": 136.5308999,
+          "lat": 34.8431633
+        },
+        {
+          "number": 10,
+          "lon": 136.5301809,
+          "lat": 34.845973
+        },
+        {
+          "number": 11,
+          "name": "Hairpin",
+          "lon": 136.530563,
+          "lat": 34.847181
+        },
+        {
+          "number": 12,
+          "lon": 136.5285829,
+          "lat": 34.8454769
+        },
+        {
+          "number": 13,
+          "name": "Spoon Curve",
+          "lon": 136.5227556,
+          "lat": 34.8483572
+        },
+        {
+          "number": 14,
+          "name": "Spoon Curve",
+          "lon": 136.5221514,
+          "lat": 34.8472825
+        },
+        {
+          "number": 15,
+          "name": "130R",
+          "lon": 136.5313188,
+          "lat": 34.8438779
+        },
+        {
+          "number": 16,
+          "name": "Casio Triangle",
+          "lon": 136.5348743,
+          "lat": 34.8459024
+        },
+        {
+          "number": 17,
+          "name": "Casio Triangle",
+          "lon": 136.5353745,
+          "lat": 34.8456532
+        },
+        {
+          "number": 18,
+          "lon": 136.5366418,
+          "lat": 34.8460867
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Projetada em 1962 originalmente como pista de testes da Honda pelo holandês John Hugenholtz, Suzuka manteve praticamente intacta sua personalidade desafiadora por mais de seis décadas.",
+      "Recebeu a Fórmula 1 pela primeira vez em 1987 e foi palco de decisões históricas de título envolvendo Senna, Prost, Schumacher e Häkkinen.",
+      "Também sedia as tradicionais 8 Horas de Suzuka de motovelocidade, as 1000 km de Suzuka (retomadas em 2025 no Intercontinental GT Challenge), a Super GT e a Super Formula."
+    ],
+    "majorEvents": [
+      {
+        "id": "gp-japao-suzuka",
+        "name": "Grande Prêmio do Japão",
+        "layoutId": "gp",
+        "category": "Fórmula 1",
+        "durationOrDistance": "307 km (53 voltas)",
+        "typicalMonth": "Abril",
+        "series": "F1",
+        "description": "Palco de decisões épicas e teste absoluto de ritmo no único circuito em formato de '8' do mundial.",
+        "simHighlight": "Excelente para treinar consistência nos Esses e 130R em F1 e Super Formula."
+      },
+      {
+        "id": "1000km-suzuka",
+        "name": "1000 km de Suzuka",
+        "layoutId": "gp",
+        "category": "Endurance",
+        "durationOrDistance": "1.000 km (~6–7 horas)",
+        "typicalMonth": "Setembro",
+        "series": "IGTC",
+        "description": "Clássica corrida japonesa de longa duração que combina desgaste extremo nos Esses com disputa tática até o anoitecer.",
+        "simHighlight": "Evento especial de 10h/1000 km muito popular no ACC e iRacing."
+      }
+    ]
+  },
+  "notes": "Corrigido: GT World Challenge Asia não corre em Suzuka desde 2024 (a Wikipedia lista a volta para 2027); as 1000 km de Suzuka saíram da Super GT e voltaram em 2025 como etapa do IGTC, em setembro. Não verificados: raios de 85 m/340 m da 130R após 2003 e a afirmação sobre equilíbrio entre curvas à esquerda e à direita. Âncoras das curvas (reparo de dez/2026): os pontos de curva do track-atlas ficavam na saída de cada curva e Degner 1 e 2 apareciam como esquerdas; refeitas as 18 âncoras no ápice medido pela curvatura da linha central do atlas, na numeração oficial (F1). Largada: ponto start_finish do track-atlas (o OSM não marca a linha), precisão ~50 m. A curva 12 (direita longa antes da Spoon) tem dois trechos de curvatura; a âncora fica no primeiro."
+}

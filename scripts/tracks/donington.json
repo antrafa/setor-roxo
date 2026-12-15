@@ -1,0 +1,252 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Donington_Park",
+    "https://driver61.com/circuit-guide/donington/",
+    "https://coachdaveacademy.com/tutorials/assetto-corsa-competizione-the-complete-tracklist/",
+    "https://airaceengineer.com/circuits (cartões da listagem, baixados por agente anterior)",
+    "https://www.openstreetmap.org/relation/51165"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        841515315,
+        842454041,
+        842454046,
+        841515305,
+        841515306,
+        841515342,
+        841515343,
+        841515319,
+        841515320,
+        841515321,
+        841515324,
+        28381201,
+        842454048,
+        841515326,
+        841515325,
+        841515314,
+        242867013
+      ],
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Grand Prix Circuit",
+      "lengthM": 4020,
+      "corners": 12,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:17.707",
+        "driver": "Kimiya Sato",
+        "car": "Lola B05/52 (Auto GP)",
+        "year": 2013
+      },
+      "startFinish": [
+        -1.3795431,
+        52.8298391
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Redgate",
+          "lon": -1.384871,
+          "lat": 52.830718
+        },
+        {
+          "number": 2,
+          "name": "Hollywood",
+          "lon": -1.383325,
+          "lat": 52.832136
+        },
+        {
+          "number": 3,
+          "name": "Craner Curves",
+          "lon": -1.379051,
+          "lat": 52.832284
+        },
+        {
+          "number": 4,
+          "name": "Old Hairpin",
+          "lon": -1.375523,
+          "lat": 52.832891
+        },
+        {
+          "number": 5,
+          "name": "Starkey's Bridge",
+          "lon": -1.373076,
+          "lat": 52.831528
+        },
+        {
+          "number": 6,
+          "name": "Schwantz Curve",
+          "lon": -1.369414,
+          "lat": 52.831303
+        },
+        {
+          "number": 7,
+          "name": "McLeans",
+          "lon": -1.367089,
+          "lat": 52.831775
+        },
+        {
+          "number": 8,
+          "name": "Coppice",
+          "lon": -1.364683,
+          "lat": 52.829316
+        },
+        {
+          "number": 9,
+          "name": "Fogarty Esses",
+          "lon": -1.374757,
+          "lat": 52.828857
+        },
+        {
+          "number": 10,
+          "name": "Fogarty Esses",
+          "lon": -1.375276,
+          "lat": 52.828507
+        },
+        {
+          "number": 11,
+          "name": "Melbourne Hairpin",
+          "lon": -1.381922,
+          "lat": 52.828421
+        },
+        {
+          "number": 12,
+          "name": "Goddards",
+          "lon": -1.376265,
+          "lat": 52.829143
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Donington Park",
+    "aka": [
+      "Donington",
+      "Donington Park Grand Prix Circuit"
+    ],
+    "countryCode": "GB",
+    "countryNamePt": "Reino Unido",
+    "city": "Castle Donington",
+    "region": "Leicestershire",
+    "openedYear": 1931,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing",
+      "ACC",
+      "AMS2"
+    ],
+    "summary": "Circuito inglês de sentido horário com primeira metade rápida e em descida (Redgate, Hollywood e Craner Curves) e uma parte final travada, com o S de Fogarty e os grampos do Melbourne Loop. Pista da British GT e da BTCC, conhecida pela volta de Senna na chuva de 1993.",
+    "history": [
+      "Corridas de moto começaram no parque em 1931, e entre 1935 e 1938 o circuito recebeu o Donington Grand Prix; as Auto Union venceram em 1937 (Bernd Rosemeyer) e 1938 (Tazio Nuvolari).",
+      "Depois da Segunda Guerra o local ficou fechado às corridas; o empresário e colecionador Tom Wheatcroft comprou o parque em 1971, reconstruiu a pista e as corridas voltaram em 1977.",
+      "O Melbourne Loop, construído em 1985, criou o traçado Grand Prix de 4,02 km; nele aconteceu o GP da Europa de F1 de 1993, vencido por Ayrton Senna na chuva com mais de um minuto de vantagem."
+    ],
+    "trivia": [
+      "No GP da Europa de 1993 Senna largou em quinto e terminou a primeira volta na liderança, uma das voltas mais lembradas da história da F1.",
+      "O traçado National (3,15 km) corta o Melbourne Loop e usa a chicane de Goddards; é o mais usado nas corridas de clube e aparece separado nos simuladores.",
+      "A British GT corre em Donington desde 1993 e a BTCC é presença fixa no calendário desde 1981.",
+      "De 1987 a 2009 o circuito recebeu o GP britânico do Mundial de Motovelocidade."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio (setor 1 rápido e em descida, setor final de freadas fortes)",
+      "braking": "Alto no setor final — McLeans, Fogarty Esses, Melbourne Hairpin e Goddards",
+      "tyreWear": "Médio, com carga nos pneus da esquerda nas longas curvas à direita",
+      "overtaking": "Bom na freada do Melbourne Hairpin e em Redgate; razoável em McLeans",
+      "weatherNote": "Clima inglês instável: chuva e pista mista são comuns, como na corrida de 1993."
+    },
+    "classGuides": {
+      "gt3": "Em GT3 a volta se decide em Coppice e no Melbourne Loop: saia bem de Coppice para a reta de Starkey e freie em linha reta antes do S de Fogarty e do grampo. Nas Craner Curves use alívio de acelerador, não freio.",
+      "f1": "Em monopostos (F3, GB3) as Craner Curves viram quase pé embaixo e a dificuldade passa a ser chegar alinhado ao Old Hairpin; o carro leve sobre as ondulações exige volante suave."
+    },
+    "commonMistakes": [
+      "Apontar cedo demais nas Craner Curves e sair largo, chegando torto à freada do Old Hairpin.",
+      "Virar cedo na Schwantz Curve e ser empurrado para fora em McLeans.",
+      "Sair mal de Coppice e perder velocidade em toda a reta de Starkey."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Redgate",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte; referências no fim do muro dos boxes e na barreira mais à frente.",
+        "kerbAdvice": "A zebra interna é baixa e pode ser usada.",
+        "drivingTip": "Curva lenta de mais de 90°: vire tarde, abra a saída à esquerda e aumente o esterço aos poucos. A saída vale mais que a entrada."
+      },
+      "2": {
+        "name": "Hollywood",
+        "apexType": "Pé embaixo",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem frenagem: trecho de aceleração.",
+        "kerbAdvice": "Fique aberto à direita na saída.",
+        "drivingTip": "Posicione o carro largo à direita e olhe longe, já para as Craner Curves."
+      },
+      "3": {
+        "name": "Craner Curves",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Toque leve de freio ou só alívio em turismo e GT; pé embaixo em carros com muita asa.",
+        "kerbAdvice": "Alinhe o carro com a linha branca da direita na saída.",
+        "drivingTip": "Comandos muito suaves; faça o ápice mais tarde do que parece para não sair largo rumo ao Old Hairpin."
+      },
+      "4": {
+        "name": "Old Hairpin",
+        "apexType": "Precoce",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada média com o volante reto.",
+        "kerbAdvice": "Fique dentro da zebra azul e branca na saída.",
+        "drivingTip": "Não abra demais à direita na aproximação; vire um pouco antes do fim da zebra da esquerda e procure o ápice."
+      },
+      "6": {
+        "name": "Schwantz Curve",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Serve só como zona de freada para McLeans: freie em linha reta.",
+        "kerbAdvice": "A zebra da esquerda é baixa e pode ser usada.",
+        "drivingTip": "Segure o carro à direita e não aponte cedo, senão você chega largo em McLeans."
+      },
+      "7": {
+        "name": "McLeans",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte, sem referência clara de esterço.",
+        "kerbAdvice": "O ápice real é a segunda parte da zebra.",
+        "drivingTip": "Freie mirando o meio da pista, não a linha branca da esquerda, para não virar freando. Cuidado com a ondulação na saída, que solta a traseira."
+      },
+      "8": {
+        "name": "Coppice",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada em subida, com a zebra da esquerda como referência; solte o freio na crista.",
+        "kerbAdvice": "Não deixe o carro ir até a primeira zebra da esquerda na saída.",
+        "drivingTip": "A curva mais importante da volta, porque abre a reta mais longa. O ápice é cego: vire quando ele aparecer e acelere o mais cedo possível."
+      }
+    }
+  },
+  "notes": "Largada: nó OSM 14098408253 marcado raceway=start-finish, sobre a linha central (precisão estimada ±10 m). Numeração das 12 curvas montada pelos nomes dos ways OSM e conferida com a contagem do AIRE (7 à direita, 5 à esquerda) e da Wikipedia (12); a ordem e o lado batem com a geometria. As dicas vêm do guia da Driver61, escrito para o traçado National com um Radical: valem para as curvas comuns (1 a 8); Fogarty Esses, Melbourne Hairpin e Goddards do traçado GP ficaram sem dica curada. Marchas não são citadas na fonte ('—'). Recorde: Wikipedia (Kimiya Sato, Auto GP 2013). Altitude não conferida, omitida. Presença em simuladores pelos cartões do AIRE e pela lista de pistas do ACC da Coach Dave (British GT Pack)."
+}

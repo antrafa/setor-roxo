@@ -1,0 +1,187 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Laguna_Seca",
+    "https://airaceengineer.com/circuits/laguna-seca",
+    "https://commons.wikimedia.org/wiki/File:Laguna_Seca.svg",
+    "https://www.openstreetmap.org/node/8866453726"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 3602,
+      "corners": 11,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:08.417",
+        "driver": "Álex Palou",
+        "car": "Dallara IR-18 (IndyCar)",
+        "year": 2023
+      },
+      "startFinish": [
+        -121.7566371,
+        36.5864582
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -121.7577287,
+          "lat": 36.5845856
+        },
+        {
+          "number": 2,
+          "name": "Andretti Hairpin",
+          "lon": -121.7572603,
+          "lat": 36.5824843
+        },
+        {
+          "number": 3,
+          "lon": -121.7567905,
+          "lat": 36.5848887
+        },
+        {
+          "number": 4,
+          "lon": -121.7539643,
+          "lat": 36.5844043
+        },
+        {
+          "number": 5,
+          "lon": -121.754248,
+          "lat": 36.5800745
+        },
+        {
+          "number": 6,
+          "lon": -121.7498973,
+          "lat": 36.5803988
+        },
+        {
+          "number": 7,
+          "lon": -121.7492165,
+          "lat": 36.583882
+        },
+        {
+          "number": 8,
+          "name": "The Corkscrew",
+          "lon": -121.7490144,
+          "lat": 36.5848511
+        },
+        {
+          "number": 9,
+          "name": "Rainey Curve",
+          "lon": -121.7499941,
+          "lat": 36.5868467
+        },
+        {
+          "number": 10,
+          "lon": -121.7528755,
+          "lat": 36.5864971
+        },
+        {
+          "number": 11,
+          "lon": -121.7545023,
+          "lat": 36.588675
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:08.417",
+      "driver": "Álex Palou",
+      "car": "Dallara IR-18 (IndyCar)",
+      "year": 2023
+    },
+    "cornersOverride": {
+      "2": {
+        "name": "Andretti Hairpin (T2)",
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Duplo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 300 pés (entre 3 e 2) após a rápida esquerda da T1",
+        "kerbAdvice": "Toque o apex interno e use toda a pista direita na saída.",
+        "drivingTip": "Mantenha trail braking longo para segurar o nariz no primeiro e segundo apex."
+      },
+      "3": {
+        "name": "Turn 3",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Placa de 200 pés",
+        "kerbAdvice": "Cuidado com a areia externa na saída.",
+        "drivingTip": "Curva plana à direita que prepara a aceleração curta até a T4."
+      },
+      "4": {
+        "name": "Turn 4",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque leve ou redução rápida antes da entrada",
+        "kerbAdvice": "Não exagere na saída à esquerda para não perder ritmo.",
+        "drivingTip": "Curva rápida que exige saída composta antes da frenagem da T5."
+      },
+      "5": {
+        "name": "Turn 5",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 200–250 pés",
+        "kerbAdvice": "Use o banking interno favorável.",
+        "drivingTip": "Inicia a aceleração em subida rumo à T6."
+      },
+      "6": {
+        "name": "Turn 6",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Leve alívio ou toque curto antes da compressão",
+        "kerbAdvice": "Evite o salsichão interno alto!",
+        "drivingTip": "Fenda de compressão que joga o carro para cima da Rahal Straight rumo ao Corkscrew."
+      },
+      "8": {
+        "name": "The Corkscrew (T8/T8A)",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 200–250 pés ainda na subida, com carro reto",
+        "kerbAdvice": "Morda a zebra esquerda no topo e caia em direção à zebra direita lá embaixo.",
+        "drivingTip": "Mire a referência visual no topo; assim que o carro apontar para a esquerda, alivie o freio e solte a direção para a direita na queda."
+      },
+      "9": {
+        "name": "Rainey Curve (T9)",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Leve redução na descida após o Corkscrew",
+        "kerbAdvice": "Zebra interna esquerda ajuda a segurar o carro.",
+        "drivingTip": "Curva cega em descida lateral onde é muito fácil espalhar na caixa de brita à direita."
+      },
+      "10": {
+        "name": "Turn 10",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 200 pés",
+        "kerbAdvice": "Banking ajuda bastante a segurar a saída à esquerda.",
+        "drivingTip": "Prepare rapidamente o lado esquerdo para a freada do hairpin T11."
+      },
+      "11": {
+        "name": "Turn 11 (Hairpin final)",
+        "gearGt3": "1ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 250–300 pés",
+        "kerbAdvice": "Evite tocar na zebra interna alta de ponta.",
+        "drivingTip": "Última curva: tração de saída aqui dita toda a velocidade até Andretti Hairpin."
+      },
+      "12": null
+    }
+  },
+  "notes": "Recorde: o catálogo tinha 1:07.981 de Scott McLaughlin (2024), que não achei em fonte nenhuma; a Wikipedia dá 1:08.4168 de Álex Palou na IndyCar em 2023 (arredondei para 1:08.417 por causa do formato). Uma busca citou volta de 1:10.785 de Palou em 2025, mais lenta, então o recorde se mantém. Não verificados: altura de 18 m do Corkscrew e o recapeamento de 2023. Reparo das curvas (dez/2026): os pontos do atlas estavam nas curvas certas, mas o 8A contava como curva 9, então Rainey (T9), T10 e T11 apareciam como 10, 11 e 12. Agora são 11 âncoras na numeração oficial; o Corkscrew é uma curva só (T8), ancorada no ápice esquerdo do topo; o 8A (direita na descida) continua desenhado, sem marcador próprio. Dicas curadas movidas: 10→9, 11→10, 12→11. Largada: nó OSM 'Start/Finish' (8866453726), ~3 m do ponto do atlas."
+}

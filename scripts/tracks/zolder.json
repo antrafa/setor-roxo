@@ -1,0 +1,210 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_Zolder",
+    "https://www.iracing.com/tracks/circuit-zolder/",
+    "https://coachdaveacademy.com/tutorials/assetto-corsa-competizione-the-complete-tracklist/",
+    "https://airaceengineer.com/circuits (cartões da listagem, baixados por agente anterior)",
+    "https://www.openstreetmap.org/relation/6006460"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        399996026,
+        399996027,
+        399996028,
+        399996029,
+        399996030,
+        399996031,
+        400001988,
+        444633116,
+        399996032,
+        400001987,
+        43014732,
+        444633113,
+        444633112,
+        400001985,
+        400001986,
+        399996022,
+        399996023,
+        399996024,
+        444633115,
+        399996025,
+        399996021,
+        444633114
+      ],
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Grand Prix Circuit",
+      "lengthM": 4010,
+      "corners": 16,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:14.089",
+        "driver": "Sébastien Bourdais",
+        "car": "Panoz DP01 (Champ Car)",
+        "year": 2007
+      },
+      "startFinish": [
+        5.2551881,
+        50.9888208
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Eerste Linkse",
+          "lon": 5.252284,
+          "lat": 50.987419
+        },
+        {
+          "number": 2,
+          "name": "Sterrenwacht",
+          "lon": 5.254255,
+          "lat": 50.984913
+        },
+        {
+          "number": 3,
+          "name": "Kanaalbocht",
+          "lon": 5.251982,
+          "lat": 50.984493
+        },
+        {
+          "number": 4,
+          "name": "Lucien Bianchi",
+          "lon": 5.249539,
+          "lat": 50.987036
+        },
+        {
+          "number": 5,
+          "name": "Kleine Chicane",
+          "lon": 5.256515,
+          "lat": 50.990197
+        },
+        {
+          "number": 6,
+          "name": "Kleine Chicane",
+          "lon": 5.256622,
+          "lat": 50.990629
+        },
+        {
+          "number": 7,
+          "name": "Sacramentsheuvel",
+          "lon": 5.25864,
+          "lat": 50.993231
+        },
+        {
+          "number": 8,
+          "name": "Gilles Villeneuve",
+          "lon": 5.25798,
+          "lat": 50.994828
+        },
+        {
+          "number": 9,
+          "name": "Gilles Villeneuve",
+          "lon": 5.258334,
+          "lat": 50.995129
+        },
+        {
+          "number": 10,
+          "name": "Gilles Villeneuve",
+          "lon": 5.258104,
+          "lat": 50.995593
+        },
+        {
+          "number": 11,
+          "name": "Terlamen",
+          "lon": 5.259574,
+          "lat": 50.996319
+        },
+        {
+          "number": 12,
+          "name": "Bolderberg",
+          "lon": 5.265649,
+          "lat": 50.994261
+        },
+        {
+          "number": 13,
+          "name": "Jochen Rindt",
+          "lon": 5.264701,
+          "lat": 50.993702
+        },
+        {
+          "number": 14,
+          "name": "Jochen Rindt",
+          "lon": 5.264367,
+          "lat": 50.993411
+        },
+        {
+          "number": 15,
+          "name": "Jacky Ickx",
+          "lon": 5.259235,
+          "lat": 50.991143
+        },
+        {
+          "number": 16,
+          "name": "Jacky Ickx",
+          "lon": 5.259425,
+          "lat": 50.990643
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Circuit Zolder",
+    "aka": [
+      "Zolder",
+      "Omloop van Terlaemen"
+    ],
+    "countryCode": "BE",
+    "countryNamePt": "Bélgica",
+    "city": "Heusden-Zolder",
+    "region": "Limburgo",
+    "openedYear": 1963,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3",
+      "Endurance",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing",
+      "ACC"
+    ],
+    "summary": "Circuito belga de sentido horário entre os bosques de Limburgo, com curvas de média velocidade separadas por chicanes apertadas. Sediou o GP da Bélgica de F1 dez vezes e hoje recebe as 24 Horas de Zolder e campeonatos de GT.",
+    "history": [
+      "Depois de corridas nas ruas da cidade nos anos 1950 e do curto Omloop van Terlaemen (1961), John Hugenholtz projetou o circuito atual, inaugurado em junho de 1963.",
+      "Recebeu o GP da Bélgica de F1 dez vezes entre 1973 e 1984; em 1978 Mario Andretti venceu ali na estreia do Lotus 79.",
+      "Gilles Villeneuve morreu num acidente no treino classificatório do GP de 1982, depois de tocar o March de Jochen Mass; a chicane que leva seu nome lembra o piloto."
+    ],
+    "trivia": [
+      "O recorde de volta em corrida é de Sébastien Bourdais, na Champ Car em 2007.",
+      "As 24 Horas de Zolder são disputadas desde 1983, com interrupção apenas em 2020.",
+      "A antiga Blancpain Sprint (hoje GT World Challenge Europe) correu em Zolder em 2014–2015 e 2017–2018, e o DTM voltou em 2019 depois de 17 anos.",
+      "A pista tem pontos de medição de ruído ao longo do traçado; um deles fica logo depois da curva 4, Lucien Bianchi."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto (curvas de média velocidade e chicanes)",
+      "braking": "Alto — Kleine Chicane, chicane Villeneuve e Bolderberg",
+      "tyreWear": "Médio",
+      "overtaking": "Freada da primeira curva, Kleine Chicane e chicane Villeneuve",
+      "weatherNote": "Clima belga instável; chuva é comum nas provas de longa duração."
+    },
+    "classGuides": {
+      "gt3": "Em GT3 a volta é feita de freadas para chicanes: frear em linha reta e usar as zebras com critério na Kleine Chicane e na chicane Villeneuve vale mais que a velocidade nas curvas rápidas.",
+      "f1": "Em monopostos as retas entre as chicanes pedem pouca asa; a tração na saída das chicanes define a volta."
+    },
+    "commonMistakes": [
+      "Chegar rápido demais na Kleine Chicane (T5–T6) e cortar demais a zebra.",
+      "Errar a freada forte da chicane Villeneuve e perder a sequência das três mudanças de direção.",
+      "Abrir demais na saída de Jacky Ickx (T16) e perder velocidade na reta dos boxes."
+    ],
+    "cornersOverride": {}
+  },
+  "notes": "Largada: nó OSM 538831676 'Transponder Section 1' (raceway=start-finish) na reta dos boxes (precisão estimada ±15 m). Curvas: a numeração T1–T16 e os nomes vêm das tags ref/name dos ways OSM; batem com a contagem do iRacing (16 curvas, 9 à direita e 7 à esquerda) e com a lista da Coach Dave (Earste T1, Kleine Chicane T5). Fontes divergem: Wikipedia diz 10 curvas, AIRE 17. Sem guia confiável curva a curva: nenhuma dica curada (todas as curvas ficam com estimativa geométrica). A Coach Dave cita recorde 'real' de 1:28.363 (provável GT3); usei o recorde de corrida da Wikipedia (Bourdais 2007). Não conferi a presença em AMS2 nem Assetto Corsa; o AIRE lista ACC, iRacing e RaceRoom (fora do enum). Altitude não conferida."
+}

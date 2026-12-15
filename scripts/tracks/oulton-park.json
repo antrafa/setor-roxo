@@ -1,0 +1,339 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Oulton_Park",
+    "https://coachdaveacademy.com/tutorials/oulton-park-track-guide",
+    "https://driver61.com/circuit-guide/oulton-park/",
+    "https://coachdaveacademy.com/tutorials/assetto-corsa-competizione-the-complete-tracklist/",
+    "https://airaceengineer.com/circuits (cartões da listagem, baixados por agente anterior)",
+    "https://www.openstreetmap.org/relation/11249453"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "International Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        820427217,
+        820427218,
+        820427219,
+        820427212,
+        820427210,
+        21831735,
+        820427211,
+        820427206,
+        820427207,
+        820427208,
+        820427202,
+        820427209,
+        820427213,
+        820427214,
+        820427216,
+        820427215,
+        820427224,
+        820427225,
+        820427222,
+        820427223,
+        820427226,
+        820427220,
+        820427221,
+        820427227
+      ],
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "International Circuit",
+      "lengthM": 4307,
+      "corners": 17,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:28.619",
+        "driver": "Joseph Loake",
+        "car": "Tatuus MSV-022 (GB3)",
+        "year": 2023
+      },
+      "startFinish": [
+        -2.612807,
+        53.180018
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Old Hall",
+          "lon": -2.611953,
+          "lat": 53.177665
+        },
+        {
+          "number": 2,
+          "name": "Denton's",
+          "lon": -2.615911,
+          "lat": 53.176103
+        },
+        {
+          "number": 3,
+          "name": "Cascades",
+          "lon": -2.618682,
+          "lat": 53.175258
+        },
+        {
+          "number": 4,
+          "name": "Island Bend",
+          "lon": -2.61447,
+          "lat": 53.170822
+        },
+        {
+          "number": 5,
+          "name": "Shell Oils Hairpin",
+          "lon": -2.610488,
+          "lat": 53.170567
+        },
+        {
+          "number": 6,
+          "name": "Britten's",
+          "lon": -2.61403,
+          "lat": 53.170338
+        },
+        {
+          "number": 7,
+          "name": "Britten's",
+          "lon": -2.615429,
+          "lat": 53.170935
+        },
+        {
+          "number": 8,
+          "name": "Britten's",
+          "lon": -2.616095,
+          "lat": 53.171079
+        },
+        {
+          "number": 9,
+          "name": "Britten's",
+          "lon": -2.61629,
+          "lat": 53.171557
+        },
+        {
+          "number": 10,
+          "name": "Hislop's",
+          "lon": -2.620344,
+          "lat": 53.174736
+        },
+        {
+          "number": 11,
+          "name": "Hislop's",
+          "lon": -2.620263,
+          "lat": 53.175247
+        },
+        {
+          "number": 12,
+          "name": "Knickerbrook",
+          "lon": -2.62163,
+          "lat": 53.175913
+        },
+        {
+          "number": 13,
+          "name": "Clay Hill",
+          "lon": -2.620471,
+          "lat": 53.178031
+        },
+        {
+          "number": 14,
+          "name": "Water Tower",
+          "lon": -2.620203,
+          "lat": 53.180044
+        },
+        {
+          "number": 15,
+          "name": "Druids",
+          "lon": -2.620714,
+          "lat": 53.181397
+        },
+        {
+          "number": 16,
+          "name": "Lodge",
+          "lon": -2.612886,
+          "lat": 53.182905
+        },
+        {
+          "number": 17,
+          "name": "Deer Leap",
+          "lon": -2.613039,
+          "lat": 53.181324
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Oulton Park",
+    "aka": [
+      "Oulton Park International"
+    ],
+    "countryCode": "GB",
+    "countryNamePt": "Reino Unido",
+    "city": "Little Budworth",
+    "region": "Cheshire",
+    "openedYear": 1953,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing",
+      "ACC",
+      "AMS2"
+    ],
+    "summary": "Circuito estreito e ondulado no interior da Inglaterra, em sentido horário, com cristas cegas, pouca área de escape e três chicanes (Britten's, Hislop's e Knickerbrook) que quebram as retas. Errar aqui costuma terminar na grama ou no muro.",
+    "history": [
+      "A pista foi aberta em 8 de agosto de 1953 em terras usadas pelo Mid-Cheshire Car Club, perto de Little Budworth, em Cheshire.",
+      "A International Gold Cup estreou em 1954 com vitória de Stirling Moss e recebeu as principais fórmulas, incluindo corridas de F1 fora do campeonato, até 1972.",
+      "A Grovewood Securities comprou o circuito em 1964 e a MotorSport Vision, de Jonathan Palmer, assumiu em janeiro de 2004; hoje recebe BTCC, British GT, British Superbike e GB3."
+    ],
+    "trivia": [
+      "A etapa da BTCC de 2014 levou um público recorde de 43 mil pessoas ao circuito.",
+      "A chicane de Hislop's, à direita e à esquerda, foi criada em 1991 para reduzir a velocidade antes de Knickerbrook.",
+      "Depois de Knickerbrook a pista sobe Clay Hill, uma rampa de cerca de 13%.",
+      "Nos simuladores o circuito aparece em várias versões (International, Island, Fosters) e com ou sem as chicanes."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto (curvas rápidas em crista como Island Bend e Druids)",
+      "braking": "Alto — Shell Oils, Britten's, Hislop's e Lodge, várias em descida",
+      "tyreWear": "Médio, com muito apoio nas curvas à direita de Old Hall, Druids e Lodge",
+      "overtaking": "Difícil: Shell Oils Hairpin e a entrada das chicanes são as chances reais",
+      "weatherNote": "Pista estreita e arborizada; com chuva a aderência muda muito nas partes à sombra."
+    },
+    "classGuides": {
+      "gt3": "Em GT3 a pista estreita castiga qualquer saída larga. Freie em linha reta para Shell Oils, Britten's e Hislop's, use as zebras só onde o carro absorve bem e priorize a saída de Lodge para a subida até a linha de chegada.",
+      "f1": "Em monopostos (GB3, F3) Island Bend e Druids exigem confiança na carga aerodinâmica e as chicanes pedem precisão nas zebras altas; o recorde da pista é de um GB3."
+    },
+    "commonMistakes": [
+      "Virar cedo demais em Old Hall e sair largo na grama logo na primeira curva.",
+      "Exagerar na velocidade de Island Bend, a curva mais perigosa da volta, e sair da pista.",
+      "Tirar o pé ou corrigir o volante sobre a crista de Druids e rodar."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Old Hall",
+        "apexType": "Precoce",
+        "gearGt3": "3ª",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Onde termina a linha branca contínua da borda esquerda, reduzindo de 5ª para 3ª.",
+        "kerbAdvice": "A roda dianteira interna pode subir na zebra; use a zebra de saída sem passar da linha branca.",
+        "drivingTip": "Freada traiçoeira: aproxime pela esquerda, vire cedo e priorize a saída; acelere no ápice."
+      },
+      "2": {
+        "name": "Denton's",
+        "apexType": "Pé embaixo",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem freada: pé embaixo.",
+        "kerbAdvice": "Fique à direita na saída.",
+        "drivingTip": "Pequena dobra à direita; passe com controle e posicione o carro à direita para Cascades."
+      },
+      "3": {
+        "name": "Cascades",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Na grande depressão do asfalto, reduzindo duas marchas.",
+        "kerbAdvice": "Ápice na zebra junto ao fim do guard-rail interno; a faixa além da zebra pode ser usada.",
+        "drivingTip": "Curva à esquerda com inclinação favorável: vire suave, solte o freio quando a frente pegar e volte ao acelerador."
+      },
+      "4": {
+        "name": "Island Bend",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Alívio de acelerador perto da zebra interna; toque de freio se precisar.",
+        "kerbAdvice": "Use a zebra interna e não deixe o carro abrir.",
+        "drivingTip": "Talvez a curva mais perigosa da pista: entre pela direita, vire suave e aumente a velocidade volta a volta."
+      },
+      "5": {
+        "name": "Shell Oils Hairpin",
+        "apexType": "Duplo",
+        "gearGt3": "2ª",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte no primeiro bloco laranja do guard-rail externo.",
+        "kerbAdvice": "Toque a zebra no primeiro ápice e deixe o carro abrir no meio da curva.",
+        "drivingTip": "Grampo à direita de dois ápices: vire cedo, deixe o carro derivar e acelere pouco antes do segundo ápice."
+      },
+      "7": {
+        "name": "Britten's",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pouco antes da faixa de concreto cinza na grama, com freio até a entrada.",
+        "kerbAdvice": "A zebra da esquerda pode ser usada inteira só por carros que absorvem bem zebras.",
+        "drivingTip": "Primeira perna da chicane; a mudança de direção para a direita vem logo em seguida."
+      },
+      "8": {
+        "name": "Britten's",
+        "apexType": "Geométrico",
+        "gearGt3": "2ª",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem nova freada: mudança rápida de direção.",
+        "kerbAdvice": "Use a zebra vermelha e branca interna com as rodas de dentro.",
+        "drivingTip": "Antecipe a transferência de peso e acelere progressivamente depois do ápice."
+      },
+      "10": {
+        "name": "Hislop's",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Em linha reta na cabine verde dos fiscais, logo depois da placa de 1.",
+        "kerbAdvice": "Use a parte baixa da zebra vermelha e branca no primeiro ápice; cuidado com a zebra grande.",
+        "drivingTip": "Pense na saída de Knickerbrook: é ela que define a subida de Clay Hill."
+      },
+      "12": {
+        "name": "Knickerbrook",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque leve de freio.",
+        "kerbAdvice": "Coloque a dianteira direita sobre a zebra; use a zebra de saída com cuidado, porque ela devolve o carro.",
+        "drivingTip": "Acelere logo depois do ápice para ganhar velocidade na subida."
+      },
+      "15": {
+        "name": "Druids",
+        "apexType": "Duplo",
+        "gearGt3": "3ª",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freie quando o carro endireitar depois da Water Tower, reduzindo para 3ª.",
+        "kerbAdvice": "Use a zebra de saída para ganhar velocidade.",
+        "drivingTip": "Deixe o carro rolar até o primeiro ápice e só acelere quando a frente pegar; a saída é numa crista e tirar o pé ali roda o carro."
+      },
+      "16": {
+        "name": "Lodge",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Na placa branca da curva, freada forte em descida e ondulada.",
+        "kerbAdvice": "Dianteira direita na zebra interna; a faixa além da zebra de saída já é fora dos limites.",
+        "drivingTip": "Vire antes do que parece natural mirando um ápice tardio e na crista; acelere cedo para a subida, atento à saída de traseira."
+      },
+      "17": {
+        "name": "Deer Leap",
+        "apexType": "Pé embaixo",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem freada.",
+        "kerbAdvice": "Abrace o lado de dentro.",
+        "drivingTip": "Acelere forte morro acima até a reta de largada."
+      }
+    }
+  },
+  "notes": "Largada: nó OSM 235311718 marcado raceway=start-finish, no fim do way Deer Leap (precisão estimada ±15 m). Extensão: Wikipedia (infobox) e AIRE dão 4,307 km; a seção 'Circuit' da Wikipedia e o iRacing dão 4,332 km. Curvas: 17 pela Wikipedia; a numeração e os nomes seguem o guia da Coach Dave (T1 Old Hall a T17 Deer Leap), exceto T10–T12: a Coach Dave chama T10 de Hislop's e T11–T12 de Knickerbrook, a Wikipedia descreve Hislop's como chicane direita-esquerda antes de Knickerbrook; adotei T10–T11 Hislop's e T12 Knickerbrook (bate com os ways OSM). O AIRE conta 19 curvas. Dicas: Coach Dave (guia para ACC, sem carro definido) e Driver61; marchas só onde a fonte cita; marcha de F1 não se aplica ('—'). Recorde: Wikipedia (Joseph Loake, GB3 2023). Altitude não conferida."
+}

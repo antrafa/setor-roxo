@@ -1,0 +1,130 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Baku_City_Circuit",
+    "https://airaceengineer.com/circuits/f1-baku-city-circuit?lang=en",
+    "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-baku-city-circuit.320UGBNQu2ALdgAtax1gRn",
+    "https://www.tracktitan.io/post/baku-track-guide-sector-2-f1-2021"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 6003,
+      "corners": 20,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:43.009",
+        "driver": "Charles Leclerc",
+        "car": "Ferrari SF90",
+        "year": 2019
+      },
+      "startFinish": [
+        49.8517072,
+        40.3721915
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 49.855173,
+          "lat": 40.373406
+        },
+        {
+          "number": 2,
+          "lon": 49.853518,
+          "lat": 40.376152
+        },
+        {
+          "number": 3,
+          "lon": 49.844179,
+          "lat": 40.37295
+        },
+        {
+          "number": 4,
+          "lon": 49.845084,
+          "lat": 40.371101
+        },
+        {
+          "number": 5,
+          "lon": 49.841745,
+          "lat": 40.369715
+        },
+        {
+          "number": 6,
+          "lon": 49.841829,
+          "lat": 40.369158
+        },
+        {
+          "number": 7,
+          "lon": 49.838144,
+          "lat": 40.367035
+        },
+        {
+          "number": 8,
+          "lon": 49.837368,
+          "lat": 40.3687
+        },
+        {
+          "number": 9,
+          "lon": 49.836987,
+          "lat": 40.368758,
+          "direction": "right"
+        },
+        {
+          "number": 10,
+          "lon": 49.836736,
+          "lat": 40.368856,
+          "direction": "left"
+        },
+        {
+          "number": 11,
+          "lon": 49.836218,
+          "lat": 40.368846
+        },
+        {
+          "number": 12,
+          "lon": 49.835892,
+          "lat": 40.36938
+        },
+        {
+          "number": 13,
+          "lon": 49.831625,
+          "lat": 40.367821
+        },
+        {
+          "number": 14,
+          "lon": 49.830932,
+          "lat": 40.366093
+        },
+        {
+          "number": 15,
+          "lon": 49.831213,
+          "lat": 40.363872
+        },
+        {
+          "number": 16,
+          "lon": 49.834882,
+          "lat": 40.362628
+        },
+        {
+          "number": 17,
+          "lon": 49.835971,
+          "lat": 40.364122
+        },
+        {
+          "number": 18,
+          "lon": 49.838042,
+          "lat": 40.365601
+        },
+        {
+          "number": 19,
+          "lon": 49.838443,
+          "lat": 40.366973
+        },
+        {
+          "number": 20,
+          "lon": 49.84173,
+          "lat": 40.368911
+        }
+      ]
+    }
+  },
+  "notes": "Extensão, curvas, sentido, recorde, estreia em 2016 e trecho de 7,6 m junto à Cidade Velha conferidos (Wikipedia). Não verificado: '28 m abaixo do nível do mar / circuito mais baixo do campeonato' (a cota de -28 m é da cidade de Baku, não achei fonte para o circuito). Reparo da geometria do track-atlas: a linha do atlas corre no sentido horário (o próprio atlas declara anti-horário) e os pontos de curva estavam fora das curvas reais (9 de 20 com o lado certo, 9 em trecho reto). Agora: o gerador inverte a linha para o sentido oficial anti-horário; largada no nó OSM 13826310747 ('Finish Line', <1 m da linha; o OSM marca também uma 'Start Line' separada, nó 13826310746, ~110 m adiante); 20 âncoras casadas pela curvatura (E-E-E-D-E-D-D-E-D-E-D-E-E-E-E-E-D-E-D-D). Conferido com formula1.com e guias: T7 direita aguda, T8-T11 trecho do castelo (7,6 m), T15 e T16 esquerdas de 90° nas pontas de uma reta, de pé embaixo da saída da T19 até a T1. Incertos: T13 e T14 (esquerdas de pé embaixo contornando a Cidade Velha; escolhidas as duas dobras do lado oeste, ±40 m) e T20 (única dobra que sobra na reta da avenida Neftchilar, à direita pela geometria; nenhuma fonte consultada diz o lado). Nenhuma fonte consultada traz a lista oficial completa de lados por curva."
+}

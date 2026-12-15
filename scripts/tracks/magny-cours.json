@@ -1,0 +1,276 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_de_Nevers_Magny-Cours",
+    "https://www.iracing.com/tracks/circuit-de-nevers-magny-cours/",
+    "https://gt-world-challenge-europe.com/documents/notice/8700/Briefing+Presentation+GTWC+Magny-Cours.pdf",
+    "https://commons.wikimedia.org/wiki/File:Circuit_de_Nevers_Magny-Cours.svg",
+    "https://www.openstreetmap.org/way/63951656"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix",
+      "kind": "way",
+      "osm_id": 63951656,
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Grand Prix",
+      "lengthM": 4411,
+      "corners": 17,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:15.377",
+        "driver": "Michael Schumacher",
+        "car": "Ferrari F2004",
+        "year": 2004
+      },
+      "startFinish": [
+        3.16224,
+        46.86329
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Grande Courbe",
+          "lon": 3.165926,
+          "lat": 46.865447
+        },
+        {
+          "number": 2,
+          "lon": 3.165981,
+          "lat": 46.866705
+        },
+        {
+          "number": 3,
+          "name": "Estoril",
+          "lon": 3.166261,
+          "lat": 46.868228
+        },
+        {
+          "number": 4,
+          "name": "Golf",
+          "lon": 3.169185,
+          "lat": 46.863351
+        },
+        {
+          "number": 5,
+          "name": "Adelaide",
+          "lon": 3.167744,
+          "lat": 46.859872
+        },
+        {
+          "number": 6,
+          "lon": 3.167609,
+          "lat": 46.864686
+        },
+        {
+          "number": 7,
+          "name": "Nürburgring",
+          "lon": 3.16807,
+          "lat": 46.86506
+        },
+        {
+          "number": 8,
+          "name": "180°",
+          "lon": 3.166727,
+          "lat": 46.866833
+        },
+        {
+          "number": 9,
+          "lon": 3.167122,
+          "lat": 46.866273
+        },
+        {
+          "number": 10,
+          "lon": 3.166761,
+          "lat": 46.864655
+        },
+        {
+          "number": 11,
+          "lon": 3.166748,
+          "lat": 46.861595
+        },
+        {
+          "number": 12,
+          "name": "Imola",
+          "lon": 3.166193,
+          "lat": 46.861156
+        },
+        {
+          "number": 13,
+          "name": "Château d'Eau",
+          "lon": 3.166506,
+          "lat": 46.859164
+        },
+        {
+          "number": 14,
+          "lon": 3.162561,
+          "lat": 46.861423
+        },
+        {
+          "number": 15,
+          "name": "Lycée",
+          "lon": 3.160076,
+          "lat": 46.862071
+        },
+        {
+          "number": 16,
+          "lon": 3.160848,
+          "lat": 46.862829
+        },
+        {
+          "number": 17,
+          "lon": 3.161242,
+          "lat": 46.862733
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Circuit de Nevers Magny-Cours",
+    "aka": [
+      "Magny-Cours",
+      "Nevers"
+    ],
+    "countryCode": "FR",
+    "countryNamePt": "França",
+    "city": "Magny-Cours",
+    "region": "Nièvre, Borgonha-Franco-Condado",
+    "openedYear": 1960,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "F1",
+      "GT3",
+      "Endurance",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Antiga casa do GP da França de F1 (1991–2008), no interior francês. Asfalto liso, curvas batizadas com nomes de outros circuitos (Estoril, Adelaide, Nürburgring, Imola) e duas freadas fortíssimas em grampo, Adelaide e Lycée, que decidem a volta e as ultrapassagens.",
+    "history": [
+      "Nasceu em 1960 como Circuit Jean Behra, uma pista curta no interior da França, e foi ampliado no início dos anos 1970 até ganhar um traçado de corrida completo.",
+      "No fim dos anos 1980 recebeu forte investimento público e foi reconstruído para padrão de Fórmula 1: sediou o GP da França de 1991 a 2008, substituindo Paul Ricard.",
+      "Em 2003 o final da volta foi refeito (Complexe du Lycée mais fechado e reta dos boxes mais longa), chegando aos 4.411 m atuais. Hoje recebe Mundial de Superbike, GT World Challenge Europe e o campeonato francês de GT."
+    ],
+    "trivia": [
+      "Várias curvas homenageiam outros autódromos: Estoril, Adelaide, Nürburgring e Imola, além da 180° e da Château d'Eau.",
+      "Michael Schumacher venceu o GP da França oito vezes; em 2002, em Magny-Cours, garantiu o título com seis corridas de antecedência.",
+      "Em 2004 Schumacher venceu ali com uma estratégia de quatro paradas, tirando a vitória de Fernando Alonso, que tinha largado na pole.",
+      "O recorde de volta em corrida, 1:15.377, é de Schumacher com a Ferrari F2004, no GP de 2004."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: Estoril e a Grande Courbe pedem carga, mas a reta do Golf pune arrasto excessivo",
+      "braking": "Alto em dois pontos: Adelaide (fim da reta do Golf) e Lycée",
+      "tyreWear": "Moderado; o asfalto é liso e de pouca aderência, com tendência a sair de frente",
+      "overtaking": "Principalmente na freada da Adelaide; segunda chance na 180° e no Lycée",
+      "weatherNote": "Clima continental do centro da França: tardes quentes no verão e chuva frequente na primavera e no outono."
+    },
+    "classGuides": {
+      "gt3": "Em GT3 a volta é construída na saída da Estoril: carregue velocidade pela curva longa para chegar rápido na reta do Golf e frear forte e reto na Adelaide. No miolo, a chicane Imola aceita zebra, mas a traseira fica leve na troca de direção.",
+      "f1": "Em fórmula, a Estoril e a Grande Courbe são de alta e o carro precisa de frente precisa; a diferença de tempo aparece nas três freadas de baixa (Adelaide, 180° e Lycée), onde a tração de saída vale mais que a freada tardia."
+    },
+    "commonMistakes": [
+      "Frear tarde demais na Adelaide, travar a roda dianteira interna e perder a saída para a Nürburgring.",
+      "Apertar a Estoril cedo demais e ter de aliviar no meio da curva, comprometendo toda a reta do Golf.",
+      "Acelerar antes de o carro alinhar na saída do Lycée e perder velocidade em toda a reta dos boxes."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Grande Courbe",
+        "apexType": "Pé embaixo",
+        "gearGt3": "5ª–6ª",
+        "gearF1": "7ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem frenagem; pé embaixo",
+        "kerbAdvice": "Use a zebra interna à esquerda só para encurtar a linha, sem pular nela.",
+        "drivingTip": "Curva longa e rápida à esquerda logo após a largada. Posicione o carro à direita da pista para chegar bem colocado na T2 e na Estoril."
+      },
+      "3": {
+        "name": "Estoril",
+        "apexType": "Duplo",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta ou só alívio na entrada, conforme o carro",
+        "kerbAdvice": "Aproveite a zebra externa na saída sem passar das linhas brancas (limite de pista).",
+        "drivingTip": "Curva longa à direita de quase 180°. Pense em dois apexes: entre devagar o suficiente para acelerar cedo e chegar embalado na reta do Golf."
+      },
+      "4": {
+        "name": "Golf",
+        "apexType": "Pé embaixo",
+        "gearGt3": "6ª",
+        "gearF1": "7ª–8ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Pé embaixo",
+        "kerbAdvice": "Linha suave; não há o que ganhar nas zebras.",
+        "drivingTip": "Curva rápida à direita no meio da reta. Prepare-se do lado de fora para a freada da Adelaide."
+      },
+      "5": {
+        "name": "Adelaide",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "A freada mais forte da volta, em linha reta no fim do Golf",
+        "kerbAdvice": "Use a zebra interna no apex tardio e a pista toda na saída.",
+        "drivingTip": "Principal ponto de ultrapassagem. Freie reto, solte o freio aos poucos ao apontar e priorize sair alinhado rumo à Nürburgring."
+      },
+      "7": {
+        "name": "Nürburgring",
+        "apexType": "Geométrico",
+        "gearGt3": "4ª",
+        "gearF1": "5ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta antes da perna direita da chicane",
+        "kerbAdvice": "A zebra interna da perna esquerda pode ser usada, mas desequilibra o carro se atacada com força.",
+        "drivingTip": "Chicane rápida direita-esquerda. Sacrifique a primeira perna para entrar alinhado na segunda e não chegar torto na freada da 180°."
+      },
+      "8": {
+        "name": "180°",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte depois da Nürburgring, com o carro ainda saindo da chicane",
+        "kerbAdvice": "Morda a zebra interna à esquerda no apex.",
+        "drivingTip": "Grampo à esquerda que devolve o carro no sentido oposto. Segunda chance de ultrapassagem por dentro; o importante é tracionar cedo."
+      },
+      "12": {
+        "name": "Imola",
+        "apexType": "Geométrico",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "4ª–5ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque de freio antes da perna direita",
+        "kerbAdvice": "As zebras da chicane são usadas, mas a traseira fica leve na troca de direção.",
+        "drivingTip": "Chicane direita-esquerda em subida suave. Linha reta pelas zebras para sair bem rumo à Château d'Eau."
+      },
+      "13": {
+        "name": "Château d'Eau",
+        "apexType": "Geométrico",
+        "gearGt3": "3ª",
+        "gearF1": "3ª–4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada média em linha reta depois da Imola",
+        "kerbAdvice": "Evite a zebra externa da saída, que joga o carro para fora.",
+        "drivingTip": "Curva à direita que abre a descida para o Lycée. Saia rápido para ganhar na reta seguinte."
+      },
+      "15": {
+        "name": "Lycée",
+        "apexType": "Tardio",
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte no fim da reta que desce da Château d'Eau",
+        "kerbAdvice": "Use bem a zebra interna à direita para ajudar a rotação.",
+        "drivingTip": "A curva mais lenta da volta, refeita em 2003. Entre devagar, gire o carro e foque na saída para a chicane final e a reta dos boxes."
+      }
+    }
+  },
+  "notes": "Laço OSM (way 63951656) mede 4.458 m (+1,1%). Numeração das 17 curvas segue o mapa do briefing do GT World Challenge 2024 (SRO); o mapa da Wikipedia numera diferente no miolo (não conta a curva 14 da reta e conta uma curva a mais logo após a Adelaide), então as curvas 6 a 14 podem aparecer com número deslocado em outras fontes. Nomes Grande Courbe, Estoril, Golf, Adelaide, Nürburgring, 180°, Imola, Château d'Eau e Lycée conferidos na Wikipedia/iRacing; a atribuição de Nürburgring e Imola a uma só perna de cada chicane (7 e 12) segue o texto da Wikipedia. Largada estimada ~90 m depois da curva 17, pelo mapa do GTWC (precisão ±100 m). Marchas das dicas são estimativas qualitativas, sem referência medida; nenhum ponto de frenagem em metros foi informado de propósito. Elevação não informada (sem fonte)."
+}

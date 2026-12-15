@@ -1,0 +1,124 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Miami_International_Autodrome",
+    "https://www.williamsf1.com/articles/faacbfa7-2bd6-4add-94a1-fb31a3131681/everything-you-need-to-know-about-the-miami-grand-prix",
+    "https://new.pitpass.com/circuits/36/miami",
+    "https://f1da.beehiiv.com/p/miami-gp-sector-by-sector-breakdown",
+    "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-miami-international-autodrome.zMEQ1nU4xZKuvc9EsGXDr"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5412,
+      "corners": 19,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:29.708",
+        "driver": "Max Verstappen",
+        "car": "Red Bull RB19",
+        "year": 2023
+      },
+      "startFinish": [
+        -80.237856,
+        25.959344
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -80.235287,
+          "lat": 25.957853
+        },
+        {
+          "number": 2,
+          "lon": -80.235956,
+          "lat": 25.957131
+        },
+        {
+          "number": 3,
+          "lon": -80.236108,
+          "lat": 25.956237
+        },
+        {
+          "number": 4,
+          "lon": -80.241305,
+          "lat": 25.95719
+        },
+        {
+          "number": 5,
+          "lon": -80.242028,
+          "lat": 25.956814
+        },
+        {
+          "number": 6,
+          "lon": -80.243258,
+          "lat": 25.957346
+        },
+        {
+          "number": 7,
+          "lon": -80.244512,
+          "lat": 25.957096
+        },
+        {
+          "number": 8,
+          "lon": -80.244603,
+          "lat": 25.956165
+        },
+        {
+          "number": 9,
+          "lon": -80.24378,
+          "lat": 25.956154
+        },
+        {
+          "number": 10,
+          "lon": -80.236291,
+          "lat": 25.955232
+        },
+        {
+          "number": 11,
+          "lon": -80.23063,
+          "lat": 25.957349
+        },
+        {
+          "number": 12,
+          "lon": -80.231276,
+          "lat": 25.958128
+        },
+        {
+          "number": 13,
+          "lon": -80.23021,
+          "lat": 25.958496
+        },
+        {
+          "number": 14,
+          "lon": -80.229771,
+          "lat": 25.959087
+        },
+        {
+          "number": 15,
+          "lon": -80.23,
+          "lat": 25.959288
+        },
+        {
+          "number": 16,
+          "lon": -80.229864,
+          "lat": 25.960082
+        },
+        {
+          "number": 17,
+          "lon": -80.243002,
+          "lat": 25.960455
+        },
+        {
+          "number": 18,
+          "lon": -80.241848,
+          "lat": 25.959724
+        },
+        {
+          "number": 19,
+          "lon": -80.239298,
+          "lat": 25.96012
+        }
+      ]
+    }
+  },
+  "notes": "Sentido anti-horário: Williams ('5.4km anti-clockwise layout'), Pitpass, F1-Fansite e alongtheracingline dizem anti-horário; Lapmeta e Crash.net dizem horário; Wikipedia e F1.com não dizem. Fechado pelo OSM: todos os 11 ways highway=raceway oneway=yes do autódromo (inclusive o pit lane, way 1017340352) correm no sentido anti-horário, e a linha do track-atlas corre ao contrário (horário), com pit_entry/pit_exit do atlas trocados. Reparo: a linha é invertida pelo gerador, a largada do atlas foi mantida (fica no meio da reta dos boxes, dentro do trecho do pit lane do OSM; o OSM não tem nó de largada, precisão ±100 m) e há 19 âncoras na numeração oficial casadas pela curvatura. Sequência D-E-D-E-D-E-E-E-D-E-E-D-E-E-D-E-E-E-D: bate com os lados que o próprio atlas traz nos rótulos (que estavam certos, só a posição dos pontos e o sentido da linha estavam errados) e com os guias (T1 direita, T11 esquerda, T17 grampo à esquerda, T18 esquerda, T19 direita). Incerto: T7/T8 são uma esquerda dupla e a T10 é um arco aberto à esquerda no trecho de pé embaixo; âncoras dessas três com precisão de ±30 m. Recorde 2023 de Verstappen segue valendo."
+}

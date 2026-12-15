@@ -1,0 +1,128 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_Ayrton_Senna_(Londrina)",
+    "https://pt.wikipedia.org/wiki/Autódromo_Internacional_Ayrton_Senna_(Londrina)",
+    "https://www.racingcircuits.info/south-america/brazil/londrina.html",
+    "https://commons.wikimedia.org/wiki/File:Circuitolondrina.png",
+    "https://www.openstreetmap.org/way/118729437",
+    "https://www.openstreetmap.org/way/541388519",
+    "https://www.openstreetmap.org/node/1334695141"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Traçado modificado (Stock Car)",
+      "kind": "way",
+      "osm_id": 118729437,
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Traçado modificado (Stock Car)",
+      "lengthM": 3055,
+      "corners": 10,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:04.653",
+        "driver": "Matheus Iorio",
+        "car": "Dallara F309 (Fórmula 3 Brasil)",
+        "year": 2016
+      },
+      "startFinish": [
+        -51.168685,
+        -23.28185
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -51.164469,
+          "lat": -23.280835
+        },
+        {
+          "number": 2,
+          "name": "Estádio",
+          "lon": -51.163473,
+          "lat": -23.281328
+        },
+        {
+          "number": 3,
+          "lon": -51.163274,
+          "lat": -23.281093
+        },
+        {
+          "number": 4,
+          "name": "Caixa d'Água",
+          "lon": -51.161313,
+          "lat": -23.280428
+        },
+        {
+          "number": 5,
+          "name": "Esse",
+          "lon": -51.163721,
+          "lat": -23.280162
+        },
+        {
+          "number": 6,
+          "lon": -51.164261,
+          "lat": -23.279708
+        },
+        {
+          "number": 7,
+          "name": "Curvão",
+          "lon": -51.17176,
+          "lat": -23.282739
+        },
+        {
+          "number": 8,
+          "lon": -51.172383,
+          "lat": -23.283894
+        },
+        {
+          "number": 9,
+          "name": "Boxes",
+          "lon": -51.170286,
+          "lat": -23.283837
+        },
+        {
+          "number": 10,
+          "name": "Vitória",
+          "lon": -51.171502,
+          "lat": -23.283748
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:04.653",
+      "driver": "Matheus Iorio (Fórmula 3 Brasil)",
+      "car": "Dallara F309",
+      "year": 2016
+    },
+    "summary": "Circuito técnico norte-paranaense de 10 curvas no sentido anti-horário: duas retas paralelas, o Estádio, a Caixa d'Água e o Esse numa ponta e o Curvão em descida na outra. Aqui, o traçado modificado de 3,055 km (o original tem 3,145 km).",
+    "history": [
+      "Inaugurado em 21 de agosto de 1992 ao lado do Estádio do Café, ganhou o nome de Ayrton Senna em 1994. Em 2004, a pedido da Stock Car, recebeu uma variante que contorna a antiga Curva do Estádio, mais lenta e com mais área de escape; o traçado original de 3,145 km continua em uso por outras categorias."
+    ],
+    "trivia": [
+      "O Curvão, na ponta oeste, é uma curva rápida em descida e de ápice cego, seguida de uma reta curta e da freada forte para as últimas curvas, que sobem de volta para os boxes.",
+      "A saída da última curva em subida exige excelente tração para abrir a reta principal."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto",
+      "braking": "Alto na Curva do Estádio e nas curvas finais (Boxes e Vitória)",
+      "tyreWear": "Médio-alto",
+      "overtaking": "Freada da Curva do Estádio e freada após a reta oposta",
+      "weatherNote": "Pista quente de baixa abrasividade moderada."
+    },
+    "classGuides": {
+      "gt3": "Freie reto na chegada ao Estádio e controle a traseira na subida da última curva.",
+      "f1": "Priorize fluxo limpo no trecho entre a Curva 3 e a Curva 6."
+    },
+    "commonMistakes": [
+      "Travar rodas na freada do Estádio.",
+      "Acelerar cedo demais na saída da curva final."
+    ]
+  },
+  "notes": "ATENÇÃO orquestrador: o traçado original (3.145 m), que segundo a Wikipedia en é o usado hoje pela NASCAR Brasil e pela Copa Truck, só pode ser montado com PARTE do way 118729437 (nós de índice 9 a 90) mais o way 541388519 (curva do Estádio funda): mede 3.157 m (+0,4%). O formato osm_ids aceita só ways inteiros, então entreguei o traçado modificado da Stock Car (way 118729437 inteiro, 3.044 m medidos). Se o gerador ganhar suporte a recorte por nó, troque para o original com lengthM 3145. Fatos: 3.055 m para o modificado é da Wikipedia en (a racingcircuits.info diz 3.020 m); sentido anti-horário pela ordem dos nós OSM (oneway) e pela sequência numerada do mapa do Commons; 10 curvas é o número do mapa do Commons e da Wikipedia pt para o traçado original — assumi que a variante mantém as 10 (a Curva 2 só fica mais rasa). A Wikipedia en diz 15 curvas, sem fonte. O way 262856595 usado antes é o contorno do terreno, não a pista (por isso o catálogo mostrava 3.605 m). Largada: nó OSM 1334695141 (note=\"Linha de chegada\") sobre a reta dos boxes — precisão estimada ±10 m. Curvas: numeração do mapa do Commons; nomes da racingcircuits.info (Estádio, Caixa d'Água, Esse, Curvão, Boxes, Vitória). A Curva 1 é uma dobra leve à direita antes da descida para o Estádio. Recorde: F3 2016 no traçado modificado (Wikipedia en, f1mania); o da Stock Car é 1:11.197 (Thiago Camilo, 2019). O recorde antigo do texto (1:08.5, Daniel Serra) não tem fonte. Elevação (530 m) não conferida."
+}

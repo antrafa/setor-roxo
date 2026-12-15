@@ -1,0 +1,162 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit",
+    "https://commons.wikimedia.org/wiki/File:Jeddah_Street_Circuit_2021.svg",
+    "https://airaceengineer.com/circuits/f1-jeddah-corniche-circuit?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 6174,
+      "corners": 27,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:30.734",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes W12",
+        "year": 2021
+      },
+      "startFinish": [
+        39.105211,
+        21.630691
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 39.103766,
+          "lat": 21.63461
+        },
+        {
+          "number": 2,
+          "lon": 39.103022,
+          "lat": 21.634994
+        },
+        {
+          "number": 3,
+          "lon": 39.103299,
+          "lat": 21.635973
+        },
+        {
+          "number": 4,
+          "lon": 39.102904,
+          "lat": 21.63874
+        },
+        {
+          "number": 5,
+          "lon": 39.102007,
+          "lat": 21.639601
+        },
+        {
+          "number": 6,
+          "lon": 39.102418,
+          "lat": 21.640774
+        },
+        {
+          "number": 7,
+          "lon": 39.102309,
+          "lat": 21.641519
+        },
+        {
+          "number": 8,
+          "lon": 39.101642,
+          "lat": 21.642284
+        },
+        {
+          "number": 9,
+          "lon": 39.101757,
+          "lat": 21.643529
+        },
+        {
+          "number": 10,
+          "lon": 39.102635,
+          "lat": 21.64409
+        },
+        {
+          "number": 11,
+          "lon": 39.102785,
+          "lat": 21.644837
+        },
+        {
+          "number": 12,
+          "lon": 39.1031,
+          "lat": 21.645806
+        },
+        {
+          "number": 13,
+          "lon": 39.10243,
+          "lat": 21.650095
+        },
+        {
+          "number": 14,
+          "lon": 39.102547,
+          "lat": 21.647541
+        },
+        {
+          "number": 15,
+          "lon": 39.102106,
+          "lat": 21.645845
+        },
+        {
+          "number": 16,
+          "lon": 39.101921,
+          "lat": 21.644853
+        },
+        {
+          "number": 17,
+          "lon": 39.101046,
+          "lat": 21.644301
+        },
+        {
+          "number": 18,
+          "lon": 39.100879,
+          "lat": 21.643061
+        },
+        {
+          "number": 19,
+          "lon": 39.101628,
+          "lat": 21.640892
+        },
+        {
+          "number": 20,
+          "lon": 39.101767,
+          "lat": 21.639125
+        },
+        {
+          "number": 21,
+          "lon": 39.1027,
+          "lat": 21.637296
+        },
+        {
+          "number": 22,
+          "lon": 39.102652,
+          "lat": 21.634788
+        },
+        {
+          "number": 23,
+          "lon": 39.103334,
+          "lat": 21.63402
+        },
+        {
+          "number": 24,
+          "lon": 39.103534,
+          "lat": 21.633028
+        },
+        {
+          "number": 25,
+          "lon": 39.10256,
+          "lat": 21.630939
+        },
+        {
+          "number": 26,
+          "lon": 39.103919,
+          "lat": 21.626919
+        },
+        {
+          "number": 27,
+          "lon": 39.106334,
+          "lat": 21.625407
+        }
+      ]
+    }
+  },
+  "notes": "Tudo confere. 'Final da GT World Challenge Europe Endurance' confere (6 Horas de Jeddah, 2024). Banking de 12° na T13 não foi conferido em fonte nesta rodada. Wikipedia lista o GP da Arábia Saudita em 2021–2025 e 2027 (sem 2026); o editorial não afirma nada sobre isso. Reparo das curvas (dez/2026): o track-atlas tinha só 20 pontos de curva espalhados (vários repetidos na mesma região) e começava a linha no meio da pista. As 27 âncoras foram casadas a olho com o mapa numerado da Wikimedia Commons sobre os picos de curvatura da linha central; resultam 11 direitas e 16 esquerdas. Incerteza maior nas dobras leves (T11, T12, T15, T18, T19, T21, T25, T26): posição ±30 m ao longo da pista. Largada projetada do mapa do AI Race Engineer (que usa outra numeração, 20 curvas). Precisão da largada: ~10 m."
+}

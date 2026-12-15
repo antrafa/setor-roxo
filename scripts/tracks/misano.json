@@ -1,0 +1,324 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Misano_World_Circuit_Marco_Simoncelli",
+    "https://coachdaveacademy.com/tutorials/misano-world-circuit-track-guide/",
+    "https://www.openstreetmap.org/relation/8671383",
+    "https://airaceengineer.com/circuits",
+    "https://www.iracing.com/tracks/"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        624263845,
+        624263847,
+        624263844,
+        624263857,
+        624263846,
+        624263856,
+        624263851,
+        624263855,
+        624263850,
+        624263854,
+        624263849,
+        624263853,
+        624263848,
+        1784572,
+        624263852,
+        624263860,
+        624263859,
+        624263858
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4226,
+      "corners": 16,
+      "lapRecord": {
+        "time": "1:20.042",
+        "driver": "Harald Schlegelmilch",
+        "car": "Dallara T12",
+        "year": 2024
+      },
+      "direction": "clockwise",
+      "startFinish": [
+        12.6842075,
+        43.9621766
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Variante del Parco",
+          "lon": 12.682516,
+          "lat": 43.959684
+        },
+        {
+          "number": 2,
+          "name": "Variante del Parco",
+          "lon": 12.68117,
+          "lat": 43.9596
+        },
+        {
+          "number": 3,
+          "name": "Variante del Parco",
+          "lon": 12.680818,
+          "lat": 43.958532
+        },
+        {
+          "number": 4,
+          "name": "Curva del Rio",
+          "lon": 12.677088,
+          "lat": 43.958269
+        },
+        {
+          "number": 5,
+          "name": "Curva del Rio",
+          "lon": 12.677584,
+          "lat": 43.958907
+        },
+        {
+          "number": 6,
+          "lon": 12.678893,
+          "lat": 43.95866
+        },
+        {
+          "number": 7,
+          "lon": 12.682207,
+          "lat": 43.961211
+        },
+        {
+          "number": 8,
+          "name": "Curva della Quercia",
+          "lon": 12.683824,
+          "lat": 43.96345
+        },
+        {
+          "number": 9,
+          "name": "Curva del Tramonto",
+          "lon": 12.679517,
+          "lat": 43.962202
+        },
+        {
+          "number": 10,
+          "name": "Curva del Tramonto",
+          "lon": 12.678538,
+          "lat": 43.962247
+        },
+        {
+          "number": 11,
+          "name": "Curvone",
+          "lon": 12.685233,
+          "lat": 43.964845
+        },
+        {
+          "number": 12,
+          "name": "Curvone",
+          "lon": 12.688788,
+          "lat": 43.964386
+        },
+        {
+          "number": 13,
+          "name": "Curva del Carro",
+          "lon": 12.690207,
+          "lat": 43.963452
+        },
+        {
+          "number": 14,
+          "name": "Curva del Carro",
+          "lon": 12.689418,
+          "lat": 43.962004
+        },
+        {
+          "number": 15,
+          "lon": 12.688778,
+          "lat": 43.963699
+        },
+        {
+          "number": 16,
+          "name": "Curva Misano",
+          "lon": 12.685628,
+          "lat": 43.964304
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Misano World Circuit Marco Simoncelli",
+    "aka": [
+      "Misano",
+      "Santa Monica"
+    ],
+    "countryCode": "IT",
+    "countryNamePt": "Itália",
+    "city": "Misano Adriatico",
+    "region": "Emilia-Romagna",
+    "openedYear": 1972,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3"
+    ],
+    "simulators": [
+      "ACC",
+      "iRacing"
+    ],
+    "summary": "Circuito plano à beira do Adriático, corrido no sentido horário desde 2006. Alterna um miolo travado de chicanes e grampos (Parco, Rio, Quercia, Tramonto) com o trecho rápido do Curvone, e cobra tração na saída das curvas lentas que abrem as retas.",
+    "history": [
+      "Projetado em 1969 e construído entre 1970 e 1972, foi inaugurado em agosto de 1972 como Autodromo Santa Monica, com 3,488 km, na frazione de Santa Monica-Cella, em Misano Adriatico.",
+      "Em 1993 ganhou uma extensão para 4,060 km. Em 2006 passou por uma reforma ampla para receber a MotoGP: a pista foi alargada e o sentido de corrida foi invertido para o horário.",
+      "Desde 2012 leva o nome de Marco Simoncelli, piloto da região morto em 2011. Recebe o GP de San Marino da MotoGP desde 2007, o Mundial de Superbike e, desde 2015, o GT World Challenge Europe."
+    ],
+    "trivia": [
+      "Os nomes das curvas vêm da paisagem local: Quercia é o carvalho e Tramonto é o pôr do sol.",
+      "A inversão de sentido em 2006 fez o traçado atual ser quase uma pista nova em relação ao circuito dos anos 1990.",
+      "Sediou etapas do DTM em 2018 e 2019 e um ePrix de Fórmula E em 2024.",
+      "Das 16 curvas, 10 são para a direita, o que pesa nos pneus do lado esquerdo."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: o miolo de baixa velocidade pede carga, mas a reta de trás e o Curvone pedem pouco arrasto",
+      "braking": "Médio-alto: freadas fortes na Variante del Parco, Curva del Rio, Quercia, Tramonto e Carro",
+      "tyreWear": "Médio, com mais carga nos pneus da esquerda pelas curvas à direita",
+      "overtaking": "Melhores pontos na T1 (Variante del Parco), na Quercia (T8) e no grampo do Carro (T14)",
+      "weatherNote": "Clima de costa adriática: calor e umidade no verão; pista plana com aderência que varia bastante entre sessões."
+    },
+    "classGuides": {
+      "gt3": "Em GT3 a volta se ganha nas saídas lentas: Rio, Quercia, Tramonto e Carro abrem retas, então vale sacrificar a entrada para endireitar o carro cedo e acelerar. No Curvone, corte por dentro e mantenha o carro no meio da pista para preparar a freada do Carro.",
+      "f1": "Para fórmulas, o Curvone e a T15 viram curvas de pé embaixo; o desafio está nas freadas curtas e repetidas do miolo, onde travar a roda dianteira interna é comum."
+    },
+    "commonMistakes": [
+      "Entrar forte demais na T1 e perder a linha da T2, que define a saída da Variante del Parco.",
+      "Fazer o ápice cedo na Quercia (T8) e abrir demais a saída, perdendo tração até o Tramonto.",
+      "Frear com o volante esterçado no Carro (T13) e chegar desequilibrado no grampo da T14."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Variante del Parco",
+        "apexType": "Tardio",
+        "gearGt3": "3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "GT3: pouco antes da placa de 50 m",
+        "kerbAdvice": "Fique à direita na saída para preparar a T2.",
+        "drivingTip": "Primeira perna de um direita-esquerda; não entre rápido demais, a velocidade que importa é a da saída da T2."
+      },
+      "2": {
+        "name": "Variante del Parco",
+        "apexType": "Precoce",
+        "gearGt3": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Redução para 2ª ainda na transição da T1",
+        "kerbAdvice": "Aponte cedo passando por cima das zebras-salsicha com cuidado.",
+        "drivingTip": "Acelere cedo: a T3 seguinte é de pé embaixo."
+      },
+      "3": {
+        "name": "Variante del Parco",
+        "apexType": "Pé embaixo",
+        "gearGt3": "3ª–4ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem freada",
+        "kerbAdvice": "Use a zebra listrada de saída, sem passar do limite de pista na área de escape interna.",
+        "drivingTip": "Deve ser feita de pé embaixo; qualquer tirada aqui vem de uma saída ruim da T2."
+      },
+      "4": {
+        "name": "Curva del Rio",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "GT3: na zebra listrada, onde termina a área de escape vermelha",
+        "kerbAdvice": "Corte a zebra interna.",
+        "drivingTip": "Comece a acelerar no ápice interno, de forma suave, pois a T5 vem logo em seguida."
+      },
+      "5": {
+        "name": "Curva del Rio",
+        "apexType": "Geométrico",
+        "gearGt3": "2ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem freada forte; modulação de acelerador",
+        "kerbAdvice": "Use a zebra interna para posicionar o carro para a T6.",
+        "drivingTip": "Esterce firme na entrada e dose o acelerador; a prioridade é sair alinhado para a T6."
+      },
+      "6": {
+        "apexType": "Precoce",
+        "gearGt3": "3ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem freada",
+        "kerbAdvice": "Evite sair de frente sobre as zebras-salsicha grandes da saída.",
+        "drivingTip": "Troque cedo para 3ª e mantenha o acelerador: abre a reta até a Quercia."
+      },
+      "8": {
+        "name": "Curva della Quercia",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "GT3: placa de 100 m, freando pelo lado direito da pista",
+        "kerbAdvice": "Use a zebra interna para girar o carro.",
+        "drivingTip": "Atrase o ponto de esterço para depois da placa de 50 m e busque ápice tardio; acelere cedo sem soltar a traseira."
+      },
+      "10": {
+        "name": "Curva del Tramonto",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "GT3: freie em linha reta no meio da tomada da T9",
+        "kerbAdvice": "Use a zebra e a área interna para ganhar aderência e a zebra de saída para alargar.",
+        "drivingTip": "Grampo à direita que abre a reta de trás: ápice tardio e aceleração progressiva valem mais que a velocidade de entrada."
+      },
+      "11": {
+        "name": "Curvone",
+        "apexType": "Pé embaixo",
+        "gearGt3": "5ª–6ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada",
+        "kerbAdvice": "Corte por dentro para encurtar a volta e volte à zebra da esquerda na saída.",
+        "drivingTip": "Curva de pé embaixo; o ganho está em encurtar a trajetória."
+      },
+      "12": {
+        "name": "Curvone",
+        "apexType": "Pé embaixo",
+        "gearGt3": "5ª–6ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada",
+        "kerbAdvice": "Não busque o ápice; fique no meio da pista.",
+        "drivingTip": "Fique aberto e no meio da pista para alargar a entrada da T13."
+      },
+      "13": {
+        "name": "Curva del Carro",
+        "apexType": "Tardio",
+        "gearGt3": "4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "GT3: em linha reta ao longo da zebra pintada, reduzindo duas marchas",
+        "kerbAdvice": "Entre um pouco mais tarde que o instinto pede.",
+        "drivingTip": "Evite esterçar muito durante a freada forte; o objetivo é chegar estável ao grampo da T14."
+      },
+      "14": {
+        "name": "Curva del Carro",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "GT3: na linha branca contínua da área de escape vermelha, cerca da placa de 50 m",
+        "kerbAdvice": "Aumente o esterço para buscar o ápice tardio.",
+        "drivingTip": "Saia reto: a linha da T15 depende de uma saída limpa daqui."
+      },
+      "15": {
+        "apexType": "Pé embaixo",
+        "gearGt3": "4ª–5ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada; em corrida, uma leve tirada de pé",
+        "kerbAdvice": "Mantenha o carro longe das zebras altas.",
+        "drivingTip": "Esquerda rápida: dá para fazer de pé embaixo em classificação com bom acerto, mas com tanque cheio ou pneu gasto pede uma tirada."
+      },
+      "16": {
+        "name": "Curva Misano",
+        "apexType": "Precoce",
+        "gearGt3": "3ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "GT3: pouco antes da placa de 50 m",
+        "kerbAdvice": "Evite as zebras-salsicha grandes da saída.",
+        "drivingTip": "Aponte cedo e use a inclinação da pista para levar velocidade à reta principal."
+      }
+    }
+  },
+  "notes": "Comprimento medido no OSM: 4218 m (oficial 4226 m, -0,2%). Largada no nó OSM 4503303472 (raceway=start-finish), precisão ~10 m. Curvas: 16 (10 à direita, 6 à esquerda), casadas com a geometria e com o guia da Coach Dave Academy (nomes por curva) e os nomes dos ways do OSM. A T7 é só uma leve dobra à esquerda na reta até a Quercia; a âncora foi posta no ponto de curvatura máxima desse trecho e pode estar deslocada algumas dezenas de metros. A T6 fica sem nome: o guia da Coach Dave a chama de Curva del Rio e o OSM de Variante Arena. Recorde: 1:20.042 em corrida da BOSS GP 2024 (Dallara T12), segundo a Wikipedia; o recorde da MotoGP é 1:30.877 (Bagnaia, 2024). Dicas curadas: frenagem, marchas e zebras para GT3 vêm do guia da Coach Dave Academy; marchas de F1 não foram curadas (ficam na estimativa geométrica). Altitude não verificada. No iRacing o traçado aparece como 'Grand Prix - 2007' (4,180 km); não conferido se difere do atual."
+}

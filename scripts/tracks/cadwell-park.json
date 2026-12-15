@@ -1,0 +1,312 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cadwell_Park",
+    "https://one2one.uk.net/cadwell-park-circuit-guide",
+    "https://www.iracing.com/tracks/cadwell-park-circuit/",
+    "https://airaceengineer.com/circuits (cartões da listagem, baixados por agente anterior)",
+    "https://www.openstreetmap.org/way/396423020"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Full Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        396423020,
+        396423009,
+        396423011,
+        396423007,
+        396423014,
+        396423015,
+        396423008,
+        396423016,
+        396423013,
+        396423019,
+        396423018,
+        396423012,
+        396423017,
+        396423006
+      ],
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Full Circuit",
+      "lengthM": 3502,
+      "corners": 18,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:21.036",
+        "driver": "Sam Moss",
+        "car": "Anderson CSK (superkart)",
+        "year": 2021
+      },
+      "startFinish": [
+        -0.059281,
+        53.310485
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Coppice",
+          "lon": -0.060995,
+          "lat": 53.307442
+        },
+        {
+          "number": 2,
+          "name": "Charlies",
+          "lon": -0.059946,
+          "lat": 53.306109
+        },
+        {
+          "number": 3,
+          "name": "Charlies",
+          "lon": -0.061371,
+          "lat": 53.304852
+        },
+        {
+          "number": 4,
+          "name": "Park",
+          "lon": -0.070152,
+          "lat": 53.308581
+        },
+        {
+          "number": 5,
+          "name": "Chris Curve",
+          "lon": -0.069278,
+          "lat": 53.309769
+        },
+        {
+          "number": 6,
+          "name": "Gooseneck",
+          "lon": -0.066285,
+          "lat": 53.309123
+        },
+        {
+          "number": 7,
+          "name": "Gooseneck",
+          "lon": -0.065691,
+          "lat": 53.308362
+        },
+        {
+          "number": 8,
+          "name": "Gooseneck",
+          "lon": -0.065876,
+          "lat": 53.307749
+        },
+        {
+          "number": 9,
+          "name": "Mansfield",
+          "lon": -0.063821,
+          "lat": 53.306312
+        },
+        {
+          "number": 10,
+          "lon": -0.061369,
+          "lat": 53.307875
+        },
+        {
+          "number": 11,
+          "name": "Mountain",
+          "lon": -0.060632,
+          "lat": 53.309169
+        },
+        {
+          "number": 12,
+          "name": "Mountain",
+          "lon": -0.061267,
+          "lat": 53.309621
+        },
+        {
+          "number": 13,
+          "name": "Hall Bends",
+          "lon": -0.060476,
+          "lat": 53.311204
+        },
+        {
+          "number": 14,
+          "name": "Hall Bends",
+          "lon": -0.059803,
+          "lat": 53.31161
+        },
+        {
+          "number": 15,
+          "name": "Hall Bends",
+          "lon": -0.059783,
+          "lat": 53.312185
+        },
+        {
+          "number": 16,
+          "name": "Hall Bends",
+          "lon": -0.059486,
+          "lat": 53.312545
+        },
+        {
+          "number": 17,
+          "name": "Hairpin",
+          "lon": -0.059533,
+          "lat": 53.313033
+        },
+        {
+          "number": 18,
+          "name": "Barn",
+          "lon": -0.057658,
+          "lat": 53.312716
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Cadwell Park",
+    "aka": [
+      "Cadwell",
+      "Mini-Nürburgring"
+    ],
+    "countryCode": "GB",
+    "countryNamePt": "Reino Unido",
+    "city": "Louth",
+    "region": "Lincolnshire",
+    "openedYear": 1934,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing",
+      "AMS2"
+    ],
+    "summary": "Pista estreita e cheia de desnível nas colinas de Lincolnshire, em sentido horário, apelidada de 'Mini-Nürburgring'. Alterna curvas rápidas e cegas (Coppice, Chris Curve) com o Gooseneck, a subida da Mountain e as Hall Bends no bosque antes do Hairpin.",
+    "history": [
+      "O circuito nasceu em 1934 nas terras de Mansfield Wilkinson, de Louth, onde os filhos dele corriam de moto; asfalto e concreto chegaram em 1938.",
+      "Foi alongado em 1953 para receber uma prova de F3 de 500 cc, com cerca de 30 mil espectadores, e ganhou o traçado completo atual em 1962.",
+      "A MotorSport Vision comprou a pista em janeiro de 2004; a etapa de agosto da British Superbike é hoje o maior evento do calendário."
+    ],
+    "trivia": [
+      "As curvas Mansfield, Charlies e Chris Curve levam nomes de membros da família Wilkinson, fundadora do circuito.",
+      "Na Mountain as motos chegam a decolar na crista, uma das imagens mais conhecidas da British Superbike.",
+      "A pista foi usada em gravações do Top Gear, do Fifth Gear e do filme Rush (2013).",
+      "Por ser estreita, raramente recebe corridas de carro acima do nível de clube."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio (curvas rápidas e cegas, cristas e compressões)",
+      "braking": "Médio — Park, Mansfield, Hairpin e Barn; Mansfield exige freio até a entrada",
+      "tyreWear": "Médio, com predominância de curvas à direita",
+      "overtaking": "Difícil: Park, no fim da reta, e Mansfield são as melhores chances",
+      "weatherNote": "Trechos no bosque (Hall Bends) secam devagar e ficam escorregadios depois da chuva."
+    },
+    "classGuides": {
+      "gt3": "A pista não recebe GT3 na vida real, mas no simulador a regra é a mesma: carro estreito no asfalto, comandos suaves nas Hall Bends e paciência em Mansfield, cuja saída fecha.",
+      "f1": "Em monopostos leves (a F3 Britânica correu aqui a partir de 1963) Coppice e Chris Curve viram curvas de coragem; acerte a crista da Mountain com o carro reto."
+    },
+    "commonMistakes": [
+      "Virar cedo e rápido demais em Mansfield, que fecha na saída, e abrir para fora da pista.",
+      "Tirar o pé de repente ou frear forte nas Hall Bends e rodar contra as barreiras.",
+      "Hesitar na subida cega da Mountain em vez de confiar que a pista segue reta no topo."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Coppice",
+        "apexType": "Pé embaixo",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem freada na maioria dos carros; alguns pedem alívio ou um toque de freio.",
+        "kerbAdvice": "Mantenha o carro dentro da pista na subida; não há onde corrigir.",
+        "drivingTip": "Curva rápida à esquerda em subida forte no fim da reta dos boxes."
+      },
+      "2": {
+        "name": "Charlies (1)",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pressão média de freio para apontar a frente.",
+        "kerbAdvice": "Aproxime pela esquerda para endireitar a curva.",
+        "drivingTip": "A saída é cega: olhe o mais longe possível."
+      },
+      "3": {
+        "name": "Charlies (2)",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "O traçado ideal pintado no asfalto marca o ponto de virar.",
+        "kerbAdvice": "Leve o carro à zebra de ápice e deixe sair até a zebra externa.",
+        "drivingTip": "Abre a reta mais longa da pista: a velocidade de saída vale até Park."
+      },
+      "4": {
+        "name": "Park",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placas de distância ao longo da aproximação.",
+        "kerbAdvice": "Dianteira direita perto da zebra interna; acelere e deixe o carro ir até a zebra de saída.",
+        "drivingTip": "Curva de 90° à direita no fim da reta."
+      },
+      "5": {
+        "name": "Chris Curve",
+        "apexType": "Pé embaixo",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Pé embaixo ou pequeno alívio, conforme o carro.",
+        "kerbAdvice": "Siga a linha branca interna até a próxima curva aparecer.",
+        "drivingTip": "Curva rápida e desafiadora: volte à potência total o quanto antes."
+      },
+      "9": {
+        "name": "Mansfield",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "No meio da descida o asfalto passa de claro a escuro e volta a claro: a volta ao claro é a referência.",
+        "kerbAdvice": "Não force a zebra: a saída fecha e é fácil abrir demais.",
+        "drivingTip": "Curva de 90° à esquerda que pede freio até a entrada; vire tarde e devagar."
+      },
+      "11": {
+        "name": "Mountain (esquerda)",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freie na ponte da aproximação.",
+        "kerbAdvice": "Vire no acesso à direita e abrace a zebra de ápice da esquerda.",
+        "drivingTip": "Primeira perna da chicane em subida; vire para a direita logo que a zebra acabar."
+      },
+      "12": {
+        "name": "Mountain (direita)",
+        "apexType": "Precoce",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem nova freada.",
+        "kerbAdvice": "Mantenha o carro reto ao passar a crista.",
+        "drivingTip": "Subida íngreme com saída cega: confie que a pista segue reta no topo."
+      },
+      "17": {
+        "name": "Hairpin",
+        "apexType": "Tardio",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada para a curva mais lenta da pista.",
+        "kerbAdvice": "A zebra interna é alta e desequilibra o carro se for atingida.",
+        "drivingTip": "Curva de 90° à direita no fim das Hall Bends; a mais lenta da volta."
+      },
+      "18": {
+        "name": "Barn",
+        "apexType": "Geométrico",
+        "gearGt3": "—",
+        "gearF1": "—",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pressão média de freio para apontar.",
+        "kerbAdvice": "Use a pista toda na saída.",
+        "drivingTip": "Acelere progressivamente até o pé embaixo na saída: ela leva a velocidade para a reta dos boxes."
+      }
+    }
+  },
+  "notes": "Largada: ESTIMADA. O OSM não marca a linha; usei o meio do way da pit lane (117976650) projetado sobre a linha central (precisão ±80 m). Curvas: 18 (Wikipedia, iRacing Full: 11 à direita e 7 à esquerda); o AIRE dá 17 para o AMS2. Nomes pela ordem da one2one e dos ways OSM; a divisão interna em números é inferida pela geometria: T6 é a dobra leve na entrada do Gooseneck e T10 é a dobra à esquerda sem nome entre Mansfield e Mountain — são as duas curvas menos seguras da contagem. Extensão: 3,502 km pela Wikipedia (carros); iRacing 3,500 km (2,175 mi), AIRE 3,490 km. Recorde absoluto pela Wikipedia é de um superkart (Anderson CSK); não achei recorde de carro separado. Categorias: a pista não recebe GT3 nem F1; marquei só 'Clássicos' (circuito de 1934 com provas históricas) — o enum não tem moto. Dicas: one2one (guia de track day para carros de rua/Caterham; as marchas citadas lá — 4ª em Coppice, 2ª no Hairpin, 2ª–3ª em Barn — não valem para GT3 e ficaram fora). Altitude não conferida."
+}

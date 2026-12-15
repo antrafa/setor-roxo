@@ -1,0 +1,231 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuito_de_Jerez",
+    "https://www.iracing.com/tracks/",
+    "https://airaceengineer.com/circuits",
+    "https://www.openstreetmap.org/way/773658478"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        80804175,
+        773658465,
+        773658466,
+        773658467,
+        773658468,
+        2497139,
+        773658469,
+        773658470,
+        773658471,
+        773658472,
+        773658473,
+        773658474,
+        773658475,
+        773658476,
+        773658477,
+        773658478,
+        773658479,
+        773658480,
+        773658481,
+        773658482,
+        773658483,
+        80864063
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4428,
+      "corners": 15,
+      "lapRecord": {
+        "time": "1:23.135",
+        "driver": "Heinz-Harald Frentzen",
+        "car": "Williams FW19",
+        "year": 1997
+      },
+      "direction": "clockwise",
+      "startFinish": [
+        -6.0322567,
+        36.7091824
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Curva Expo 92",
+          "lon": -6.033693,
+          "lat": 36.712729
+        },
+        {
+          "number": 2,
+          "name": "Curva Michelin",
+          "lon": -6.031361,
+          "lat": 36.712732
+        },
+        {
+          "number": 3,
+          "lon": -6.032016,
+          "lat": 36.711836
+        },
+        {
+          "number": 4,
+          "lon": -6.031515,
+          "lat": 36.709623
+        },
+        {
+          "number": 5,
+          "name": "Curva Sito Pons",
+          "lon": -6.027255,
+          "lat": 36.70851
+        },
+        {
+          "number": 6,
+          "name": "Curva Dani Pedrosa",
+          "lon": -6.03342,
+          "lat": 36.704285
+        },
+        {
+          "number": 7,
+          "lon": -6.032425,
+          "lat": 36.706518
+        },
+        {
+          "number": 8,
+          "name": "Curva Jorge Martínez Aspar",
+          "lon": -6.034098,
+          "lat": 36.708299
+        },
+        {
+          "number": 9,
+          "name": "Curva Ángel Nieto",
+          "lon": -6.036547,
+          "lat": 36.706057
+        },
+        {
+          "number": 10,
+          "name": "Curva Peluqui",
+          "lon": -6.037905,
+          "lat": 36.706614
+        },
+        {
+          "number": 11,
+          "name": "Chicane Senna",
+          "lon": -6.036639,
+          "lat": 36.708847
+        },
+        {
+          "number": 12,
+          "name": "Chicane Senna",
+          "lon": -6.036218,
+          "lat": 36.708743
+        },
+        {
+          "number": 13,
+          "name": "Chicane Senna",
+          "lon": -6.035458,
+          "lat": 36.709255
+        },
+        {
+          "number": 14,
+          "name": "Curva Ferrari",
+          "lon": -6.034028,
+          "lat": 36.709111
+        },
+        {
+          "number": 15,
+          "name": "Curva Jorge Lorenzo",
+          "lon": -6.031345,
+          "lat": 36.707019
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Circuito de Jerez – Ángel Nieto",
+    "aka": [
+      "Jerez",
+      "Circuito de Jerez"
+    ],
+    "countryCode": "ES",
+    "countryNamePt": "Espanha",
+    "city": "Jerez de la Frontera",
+    "region": "Andaluzia",
+    "openedYear": 1985,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "F1",
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing",
+      "AMS2"
+    ],
+    "summary": "Clássico andaluz corrido no sentido horário, com freadas fortes no fim das retas (T1 Expo 92, T6 Dani Pedrosa) e trechos rápidos em sequência. O traçado de carros tem a Chicane Senna no lugar da Curva Crivillé usada pelas motos.",
+    "history": [
+      "Inaugurado em 8 de dezembro de 1985, recebeu o GP da Espanha de Fórmula 1 de 1986 a 1990; na primeira edição Ayrton Senna venceu Nigel Mansell por 0,014 s.",
+      "Em 1990, Martin Donnelly sofreu um acidente gravíssimo no treino de classificação; a curva do acidente deu lugar à Chicane Senna, criada para o GP da Europa de 1994.",
+      "O GP da Europa de 1997 decidiu o título com a batida entre Michael Schumacher e Jacques Villeneuve. Em 2018 o circuito passou a se chamar Ángel Nieto, em homenagem ao piloto morto em 2017."
+    ],
+    "trivia": [
+      "A longa direita da Curva Sito Pons (T5) surgiu em 1992, quando quatro curvas do traçado original foram eliminadas.",
+      "A antiga Curva Dry Sac (T6) foi rebatizada em homenagem a Dani Pedrosa em 2019, e a última curva leva o nome de Jorge Lorenzo desde 2013.",
+      "O tempo mais rápido já registrado no circuito é 1:15.651, de Pedro de la Rosa com a McLaren MP4-20 em testes de 2005.",
+      "As motos usam um traçado de 4,423 km sem a chicane, com 13 curvas; o de carros tem 4,428 km e 15 curvas."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: muitas curvas de média e alta velocidade em sequência",
+      "braking": "Médio, com freadas fortes na T1, no grampo da T6 e na última curva",
+      "tyreWear": "Alto: asfalto abrasivo e curvas longas em apoio, como a Sito Pons",
+      "overtaking": "Melhores pontos na T1 (Expo 92), na T6 (Dani Pedrosa) e na última curva (Jorge Lorenzo)",
+      "weatherNote": "Clima quente do sul da Espanha; vento e temperatura alta mudam bastante a aderência ao longo do dia."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, ganhe tempo na tração das saídas lentas (T6, chicane e última curva) e mantenha o carro estável nas curvas rápidas em sequência do segundo setor. A freada da T6, no fim da reta de trás, é a melhor chance de ataque.",
+      "f1": "Para fórmulas, o desafio está no trecho rápido do meio da volta, onde a carga aerodinâmica faz diferença; a Chicane Senna pede uma passagem limpa por cima das zebras para não perder a reta seguinte."
+    },
+    "commonMistakes": [
+      "Chegar rápido demais na T1 e perder a sequência T2–T3.",
+      "Atrasar a freada da T6 (Dani Pedrosa) e sair largo, perdendo a reta seguinte.",
+      "Entrar forte na última curva (Jorge Lorenzo) e perder tração na saída para a reta dos boxes."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva Expo 92",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte no fim da reta dos boxes",
+        "kerbAdvice": "Não force a zebra interna; o carro chega pesado na frente.",
+        "drivingTip": "Principal ponto de ultrapassagem da volta: frear em linha reta e buscar ápice tardio para preparar a T2."
+      },
+      "5": {
+        "name": "Curva Sito Pons",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada forte; controle no acelerador",
+        "kerbAdvice": "Use a largura da pista na saída.",
+        "drivingTip": "Direita longa e rápida que leva à reta de trás: paciência no acelerador no meio da curva rende velocidade na reta."
+      },
+      "6": {
+        "name": "Curva Dani Pedrosa",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada mais forte da volta, no fim da reta de trás",
+        "kerbAdvice": "Use a zebra interna com moderação no ápice.",
+        "drivingTip": "Grampo à direita (a antiga Dry Sac): frear em linha reta, ápice tardio e saída limpa para o trecho rápido seguinte."
+      },
+      "15": {
+        "name": "Curva Jorge Lorenzo",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte vinda da Curva Ferrari",
+        "kerbAdvice": "Use a zebra de saída para abrir o raio na reta dos boxes.",
+        "drivingTip": "Grampo final à esquerda, palco de muitas ultrapassagens de última volta: sacrifique a entrada e saia acelerando cedo."
+      }
+    }
+  },
+  "notes": "Traçado: Grand Prix com a Chicane Senna (4,428 km, 15 curvas, 9 direita e 6 esquerda), o usado por carros e pelos simuladores (iRacing 'Grand Prix', AMS2 'Jerez 2019'). O traçado de motos (4,423 km, 13 curvas) troca a chicane pela Curva Crivillé e não foi incluído. Comprimento medido no OSM: 4430 m. A largada não está marcada no OSM: foi posta na reta dos boxes, na altura do meio do pit lane; precisão estimada de ±100 m. Numeração casada pela geometria com a contagem 9D/6E dos cartões do iRacing/AMS2. Os nomes vêm dos ways do OSM e da Wikipedia (Dani Pedrosa no lugar de Dry Sac desde 2019, Jorge Lorenzo na última curva). A atribuição da chicane às curvas 11, 12 e 13 é inferida da geometria; não houve mapa oficial numerado. Os nomes 'Curva Michelin' (T2), 'Aspar' (T8), 'Ángel Nieto' (T9), 'Peluqui' (T10) e 'Ferrari' (T14) vêm só do OSM. Recorde: 1:23.135 de Frentzen no GP da Europa de 1997, pela Wikipedia. Dicas curadas sem marcas de frenagem nem marchas. Altitude não verificada. Apesar da categoria F1, a pista não recebe a categoria desde 1997."
+}

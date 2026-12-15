@@ -1,0 +1,133 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit",
+    "https://commons.wikimedia.org/wiki/File:Marina_Bay_circuit_2023.svg",
+    "https://airaceengineer.com/circuits/f1-marina-bay-street-circuit?lang=en",
+    "https://www.formula1.com/en/latest/article/singapore-grand-prix-set-to-feature-revised-track-layout-in-2023.6KsrU6hQw3hxrVJ6zKeJ74"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4927,
+      "corners": 19,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:33.808",
+        "driver": "Lewis Hamilton",
+        "car": "Ferrari SF-25",
+        "year": 2025
+      },
+      "startFinish": [
+        103.8643,
+        1.29093
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Sheares",
+          "lon": 103.863817,
+          "lat": 1.294288
+        },
+        {
+          "number": 2,
+          "lon": 103.86306,
+          "lat": 1.294515
+        },
+        {
+          "number": 3,
+          "lon": 103.862609,
+          "lat": 1.294824
+        },
+        {
+          "number": 4,
+          "lon": 103.862389,
+          "lat": 1.293693
+        },
+        {
+          "number": 5,
+          "lon": 103.862714,
+          "lat": 1.291396
+        },
+        {
+          "number": 6,
+          "lon": 103.858686,
+          "lat": 1.291554
+        },
+        {
+          "number": 7,
+          "name": "Memorial",
+          "lon": 103.855846,
+          "lat": 1.293159
+        },
+        {
+          "number": 8,
+          "lon": 103.854836,
+          "lat": 1.291481
+        },
+        {
+          "number": 9,
+          "lon": 103.853644,
+          "lat": 1.292587
+        },
+        {
+          "number": 10,
+          "lon": 103.851497,
+          "lat": 1.289057
+        },
+        {
+          "number": 11,
+          "lon": 103.852308,
+          "lat": 1.288441
+        },
+        {
+          "number": 12,
+          "lon": 103.852547,
+          "lat": 1.287721
+        },
+        {
+          "number": 13,
+          "lon": 103.853675,
+          "lat": 1.286574
+        },
+        {
+          "number": 14,
+          "lon": 103.854976,
+          "lat": 1.291235
+        },
+        {
+          "number": 15,
+          "lon": 103.856826,
+          "lat": 1.289842
+        },
+        {
+          "number": 16,
+          "lon": 103.861096,
+          "lat": 1.289553
+        },
+        {
+          "number": 17,
+          "lon": 103.86143,
+          "lat": 1.288881
+        },
+        {
+          "number": 18,
+          "lon": 103.864032,
+          "lat": 1.288743
+        },
+        {
+          "number": 19,
+          "lon": 103.864449,
+          "lat": 1.289441
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:33.808",
+      "driver": "Lewis Hamilton",
+      "car": "Ferrari SF-25",
+      "year": 2025
+    }
+  },
+  "notes": "Extensão oficial atual 4,927 km (traçado 2025–hoje); o catálogo tinha 4.940 m (medida de 2023–2024). A geometria do track-atlas é a de 2023–2024 (diferença de 0,3%, dentro da tolerância); a Wikipedia não detalha o que mudou em 2025. Recorde atualizado: 1:34.486 de Ricciardo (2024) foi batido por Hamilton, 1:33.808 no GP de 2025. Nomes: só três curvas receberam nome oficial (concurso de 2009): T1 'Sheares', T7 'Memorial' e T10 'Singapore Sling' — a chicane Singapore Sling foi removida em 2013, a T10 hoje é uma curva simples à esquerda, então o nome saiu. 'Anderson Bridge' está na T16 no track-atlas, mas a ponte Anderson fica na T12 (antes do hairpin da T13); o nome saiu da T16. Os demais nomes (Stamford, Padang, Connaught Drive, Esplanade Drive, Raffles Boulevard) são nomes de rua, não oficiais; mantidos. ATENÇÃO orquestrador: cornersOverride.name não limpa o campo officialName vindo do track-atlas (T10 continua com officialName 'Singapore Sling' e T16 com 'Anderson Bridge'). Reparo das curvas (dez/2026): a largada do track-atlas ficava na reta de baixo (perto da antiga T18), longe da reta dos boxes, e 10 das 19 curvas caíam em trecho reto. Numeração oficial de 2023 (19 curvas: T1–T15 iguais ao traçado antigo, a antiga T20 virou T16) conferida no mapa da Wikimedia Commons; âncoras nos picos de curvatura da linha central. A largada vem do mapa do AI Race Engineer (que numera só 17 curvas; não usei a numeração dele). A T4 é uma dobra leve à esquerda. Nomes: só Sheares (T1) e Memorial (T7); os cornersOverride de nome das T10 e T16 saíram (eram da numeração do atlas). Precisão da largada: ~10 m."
+}

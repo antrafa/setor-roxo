@@ -1,0 +1,215 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Panorama_Circuit",
+    "https://www.bathurst.nsw.gov.au/Services/Facilities/Mount-Panorama/About-the-Mount/Track-Facts",
+    "https://airaceengineer.com/circuits/mount-panorama?lang=en",
+    "https://www.supercars.com/news/supercars-news-2025-bathurst-1000-corner-names-mount-panorama-explained",
+    "https://api.openstreetmap.org/api/0.6/relation/6942508/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Mount Panorama",
+      "kind": "ways",
+      "osm_ids": [
+        306192512,
+        1115461019,
+        414156370,
+        30111085,
+        30111102,
+        306192500,
+        306192503,
+        414156376,
+        306192504,
+        414156366,
+        306192501,
+        306192502,
+        30111107,
+        306192513,
+        306192514,
+        306192511,
+        414156373
+      ],
+      "resample": 240
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 6213,
+      "corners": 23,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:59.291",
+        "driver": "Christopher Mies",
+        "car": "Audi R8 LMS",
+        "year": 2018
+      },
+      "startFinish": [
+        149.5598428,
+        -33.4394894
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Hell Corner",
+          "lon": 149.555813,
+          "lat": -33.439015
+        },
+        {
+          "number": 2,
+          "name": "Griffins Bend",
+          "lon": 149.553628,
+          "lat": -33.448799
+        },
+        {
+          "number": 3,
+          "name": "The Cutting",
+          "lon": 149.5498,
+          "lat": -33.447817
+        },
+        {
+          "number": 4,
+          "name": "The Cutting",
+          "lon": 149.548716,
+          "lat": -33.448109
+        },
+        {
+          "number": 5,
+          "name": "Quarry Corner",
+          "lon": 149.54949,
+          "lat": -33.449279
+        },
+        {
+          "number": 6,
+          "name": "Reid Park",
+          "lon": 149.549163,
+          "lat": -33.450761
+        },
+        {
+          "number": 7,
+          "name": "Reid Park",
+          "lon": 149.548337,
+          "lat": -33.451172
+        },
+        {
+          "number": 8,
+          "name": "Sulman Park",
+          "lon": 149.547143,
+          "lat": -33.452201
+        },
+        {
+          "number": 9,
+          "name": "Sulman Park",
+          "lon": 149.54676,
+          "lat": -33.453224
+        },
+        {
+          "number": 10,
+          "name": "McPhillamy Park",
+          "lon": 149.548727,
+          "lat": -33.455633
+        },
+        {
+          "number": 11,
+          "name": "Brock's Skyline",
+          "lon": 149.551787,
+          "lat": -33.455761
+        },
+        {
+          "number": 12,
+          "lon": 149.552411,
+          "lat": -33.45602
+        },
+        {
+          "number": 13,
+          "lon": 149.553104,
+          "lat": -33.456
+        },
+        {
+          "number": 14,
+          "name": "The Dipper",
+          "lon": 149.553614,
+          "lat": -33.456492
+        },
+        {
+          "number": 15,
+          "lon": 149.554142,
+          "lat": -33.456548
+        },
+        {
+          "number": 16,
+          "lon": 149.555128,
+          "lat": -33.45724
+        },
+        {
+          "number": 17,
+          "lon": 149.555848,
+          "lat": -33.457539
+        },
+        {
+          "number": 18,
+          "name": "Forrest's Elbow",
+          "lon": 149.556667,
+          "lat": -33.458421
+        },
+        {
+          "number": 19,
+          "lon": 149.557985,
+          "lat": -33.456824
+        },
+        {
+          "number": 20,
+          "name": "The Chase",
+          "lon": 149.559853,
+          "lat": -33.446921
+        },
+        {
+          "number": 21,
+          "name": "The Chase",
+          "lon": 149.561071,
+          "lat": -33.444628
+        },
+        {
+          "number": 22,
+          "name": "The Chase",
+          "lon": 149.560434,
+          "lat": -33.443766
+        },
+        {
+          "number": 23,
+          "name": "Murray's Corner",
+          "lon": 149.56105,
+          "lat": -33.43973
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "cornersOverride": {
+      "2": {
+        "name": "Griffins Bend"
+      },
+      "4": {
+        "brakingPoint": "Logo após a primeira perna à esquerda da Cutting (T3), já na rampa íngreme"
+      },
+      "11": {
+        "name": "Brock's Skyline"
+      },
+      "14": {
+        "name": "The Dipper",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada curta e precisa antes da queda brusca à esquerda",
+        "kerbAdvice": "Evite saltar na zebra esquerda para não perder contato com o solo.",
+        "drivingTip": "A curva mais famosa e assustadora de Bathurst: o carro cai abruptamente enquanto vira para a esquerda."
+      },
+      "15": null,
+      "18": {
+        "brakingPoint": "Freada curta em descida, ao sair da sequência do The Dipper"
+      }
+    }
+  },
+  "notes": "Geometria: os ways da relation 6942508 sem os dois ways de pit lane (17 ways, ordem dos nós = sentido de corrida); medido 6.197 m (-0,3%). Largada: nó OSM 4438410439 'Finish Line' na Pit Straight; a Wikipedia diz que a linha de largada parada fica 143 m mais perto da Hell Corner e que a de chegada é a usada para a volta, então usei a de chegada (precisão ~10 m, posição do nó OSM). Numeração das curvas: NÃO achei mapa oficial numerado. As 23 curvas foram casadas pela geometria (exatamente 23 picos de curvatura, lados batendo com as descrições da Wikipedia: Hell esq, Griffins dir, Cutting par de esquerdas, Quarry dir, Reid Park dir+esq, Sulman Park esq, McPhillamy esq, Skyline dir, Dipper esq afiada, Forrest's Elbow esq, Chase dir-esq-dir, Murray's esq). Âncoras seguras: 1, 2, 18, 20-23 (Forrest's Elbow = 18 também aparece em guia citado na busca). Incertas: 5-17 (Sulman Park como 8-9 e Esses 12-17 podem estar deslocadas em ±1). Editorial: a dica da curva 15 descrevia o The Dipper (esquerda afiada), mas pela geometria o Dipper é a 14 e a 15 é uma direita; movi a dica para 14 e pus '15': null — o merge precisa tratar null como 'remover a chave' (senão a dica antiga continua na 15). A 2 se chamava 'Griffin's Mount (Quarry)'; Quarry é outra curva (5), corrigi para Griffins Bend. Não verificados: 'GT3 passam de 285 km/h' (trivia)."
+}

@@ -1,0 +1,124 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brands_Hatch",
+    "https://airaceengineer.com/circuits/brands-hatch-gp?lang=en",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=0.250,51.350,0.272,51.365"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "GP Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        25804653,
+        171570161,
+        25804669,
+        171570167,
+        25804846,
+        25804824,
+        25804875,
+        820329314,
+        171570164,
+        25804935,
+        171570162,
+        4906929,
+        25804993,
+        25804999,
+        25805047,
+        171570163,
+        25805049,
+        171570165,
+        25805072,
+        171570251,
+        171570252,
+        820329315,
+        25804641,
+        171570166,
+        25805012
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 3916,
+      "corners": 9,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:12.276",
+        "driver": "Adam Carroll",
+        "car": "A1GP Ferrari",
+        "year": 2009
+      },
+      "startFinish": [
+        0.260075,
+        51.3602384
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Paddock Hill Bend",
+          "lon": 0.263936,
+          "lat": 51.360767
+        },
+        {
+          "number": 2,
+          "name": "Druids",
+          "lon": 0.263846,
+          "lat": 51.357979
+        },
+        {
+          "number": 3,
+          "name": "Graham Hill Bend",
+          "lon": 0.262875,
+          "lat": 51.359988
+        },
+        {
+          "number": 4,
+          "name": "Surtees",
+          "lon": 0.258408,
+          "lat": 51.358387
+        },
+        {
+          "number": 5,
+          "name": "Hawthorn Bend",
+          "lon": 0.268307,
+          "lat": 51.35528
+        },
+        {
+          "number": 6,
+          "name": "Westfield Bend",
+          "lon": 0.26706,
+          "lat": 51.352699
+        },
+        {
+          "number": 7,
+          "name": "Sheene Curve",
+          "lon": 0.262235,
+          "lat": 51.353657
+        },
+        {
+          "number": 8,
+          "name": "Stirlings Bend",
+          "lon": 0.262558,
+          "lat": 51.355925
+        },
+        {
+          "number": 9,
+          "name": "Clark Curve",
+          "lon": 0.256688,
+          "lat": 51.357436
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:12.276",
+      "driver": "Adam Carroll",
+      "car": "A1GP Ferrari",
+      "year": 2009
+    }
+  },
+  "notes": "O way 770743966 é o contorno da área esportiva (leisure=sports_centre), não a pista: por isso o catálogo tinha 5.435 m e sentido errado. Agora: 25 ways highway=raceway do GP (sem o atalho McLaren da Indy, pit lane, kart e rallycross); medido 3.895 m (-0,5%), horário. Extensão oficial: Wikipedia dá 3,916 km (GP desde 2003); airaceengineer dá 3,946 km; o auditor citou 3,908 km do racingcircuits.info (site bloqueou acesso, 403) — usei 3.916. Largada: nó OSM 1825805766 raceway=start-finish na Brabham Straight (precisão ~10 m). Curvas: 9 oficiais (Wikipedia/airaceengineer, 6 dir e 3 esq), nomes na ordem do airaceengineer; Dingle Dell não conta como curva própria desde 2003 (a curva foi renomeada Sheene). Recorde: o 1:09.593 de Mansell (1986) era do traçado GP antigo de 4,206 km; o do traçado atual é 1:12.276, Adam Carroll, A1GP 2009 (Wikipedia)."
+}

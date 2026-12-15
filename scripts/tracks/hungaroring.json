@@ -1,0 +1,102 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hungaroring",
+    "https://www.racingcircuits.info/"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4381,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:16.627",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes W11",
+        "year": 2020
+      },
+      "startFinish": [
+        19.2487044,
+        47.5787155
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 19.242306,
+          "lat": 47.582363
+        },
+        {
+          "number": 2,
+          "lon": 19.248013,
+          "lat": 47.580825
+        },
+        {
+          "number": 3,
+          "lon": 19.247621,
+          "lat": 47.582497
+        },
+        {
+          "number": 4,
+          "lon": 19.250586,
+          "lat": 47.586237
+        },
+        {
+          "number": 5,
+          "lon": 19.250291,
+          "lat": 47.588301
+        },
+        {
+          "number": 6,
+          "lon": 19.253548,
+          "lat": 47.586819
+        },
+        {
+          "number": 7,
+          "lon": 19.2533,
+          "lat": 47.586474
+        },
+        {
+          "number": 8,
+          "lon": 19.253963,
+          "lat": 47.584999
+        },
+        {
+          "number": 9,
+          "lon": 19.255725,
+          "lat": 47.584514
+        },
+        {
+          "number": 10,
+          "lon": 19.255504,
+          "lat": 47.582898
+        },
+        {
+          "number": 11,
+          "lon": 19.256556,
+          "lat": 47.581609
+        },
+        {
+          "number": 12,
+          "lon": 19.25295,
+          "lat": 47.578645
+        },
+        {
+          "number": 13,
+          "lon": 19.25017,
+          "lat": 47.579606
+        },
+        {
+          "number": 14,
+          "lon": 19.251953,
+          "lat": 47.577892
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Inaugurado em 1986, foi o primeiro circuito atrás da Cortina de Ferro a sediar a Fórmula 1.",
+      "Em 1989 saiu a chicane depois da Curva 3; em 2003 a reta principal ganhou cerca de 200 m, a Curva 1 ficou mais fechada e a antiga Curva 12 foi apertada, levando a pista de 3,975 km para 4,381 km."
+    ]
+  },
+  "notes": "Sentido horário não aparece escrito na Wikipedia; confere com a geometria. Histórico corrigido: as revisões foram em 1989 (chicane após a T3) e 2003 (reta principal, T1 e antiga T12), não 'T1 e T14'. Reparo da geometria do track-atlas: os pontos de curva do atlas estavam fora das curvas reais (só 3 de 14 com o lado certo); agora há 14 âncoras na numeração oficial casadas pela curvatura da linha central (sequência D-E-D-E-D-D-E-E-D-E-D-D-E-D, que confere com o mapa oficial). O sentido (horário) do atlas confere; a largada do atlas, logo na saída da curva 14, foi trocada: a largada agora fica em frente à arquibancada principal coberta (OSM way 230979479), ~640 m antes do ápice da curva 1; o OSM não tem nó de largada, precisão estimada ±100 m."
+}

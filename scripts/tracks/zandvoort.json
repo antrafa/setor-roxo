@@ -1,0 +1,149 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_Zandvoort",
+    "https://airaceengineer.com/circuits/f1-circuit-zandvoort?lang=en",
+    "https://www.fia.com/sites/default/files/20260817_dgp_media_guide_05.pdf"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4259,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:11.097",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes W12",
+        "year": 2021
+      },
+      "startFinish": [
+        4.5408762,
+        52.3889948
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Tarzanbocht",
+          "lon": 4.543231,
+          "lat": 52.391833
+        },
+        {
+          "number": 2,
+          "name": "Gerlachbocht",
+          "lon": 4.542784,
+          "lat": 52.389111
+        },
+        {
+          "number": 3,
+          "name": "Hugenholtzbocht",
+          "lon": 4.541283,
+          "lat": 52.388586
+        },
+        {
+          "number": 4,
+          "name": "Hunserug",
+          "lon": 4.543907,
+          "lat": 52.388473
+        },
+        {
+          "number": 5,
+          "lon": 4.547111,
+          "lat": 52.388295
+        },
+        {
+          "number": 6,
+          "name": "Slotemakerbocht",
+          "lon": 4.549221,
+          "lat": 52.388919
+        },
+        {
+          "number": 7,
+          "name": "Scheivlak",
+          "lon": 4.553023,
+          "lat": 52.387811
+        },
+        {
+          "number": 8,
+          "name": "Mastersbocht",
+          "lon": 4.551073,
+          "lat": 52.385766
+        },
+        {
+          "number": 9,
+          "lon": 4.548202,
+          "lat": 52.386504
+        },
+        {
+          "number": 10,
+          "lon": 4.551133,
+          "lat": 52.387524
+        },
+        {
+          "number": 11,
+          "name": "Hans Ernstbocht",
+          "lon": 4.543266,
+          "lat": 52.387105
+        },
+        {
+          "number": 12,
+          "name": "Hans Ernstbocht",
+          "lon": 4.542583,
+          "lat": 52.387467
+        },
+        {
+          "number": 13,
+          "lon": 4.542368,
+          "lat": 52.384553
+        },
+        {
+          "number": 14,
+          "name": "Arie Luyendykbocht",
+          "lon": 4.539141,
+          "lat": 52.384823
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "summary": "Circuito clássico nas dunas do Mar do Norte famoso pelas curvas com inclinação radical: 19° na Hugenholtzbocht e 18° na Arie Luyendykbocht.",
+    "trivia": [
+      "A última curva (Arie Luyendykbocht) tem 18 graus de inclinação e é feita de pé embaixo em F1, com o carro apoiado no banking rumo à reta.",
+      "Por ser estreita e cercada de dunas, vento com areia e pouco espaço de escape exigem precisão total."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Tarzanbocht"
+      },
+      "3": {
+        "name": "Hugenholtzbocht"
+      },
+      "4": {
+        "name": "Hunserug"
+      },
+      "5": {
+        "name": "Curva 5"
+      },
+      "6": {
+        "name": "Slotemakerbocht"
+      },
+      "9": {
+        "name": "Curva 9 (antiga Renault)"
+      },
+      "10": {
+        "name": "CM.com (antiga Vodafone)"
+      },
+      "11": {
+        "name": "Hans Ernstbocht 1"
+      },
+      "12": {
+        "name": "Hans Ernstbocht 2"
+      },
+      "13": {
+        "name": "Curva 13 (antiga Kumho)"
+      },
+      "14": {
+        "name": "Arie Luyendykbocht"
+      }
+    }
+  },
+  "notes": "Nomes conferidos na lista da Wikipedia (citando o media kit FIA do GP da Holanda 2026). Erros corrigidos: 4-6 apareciam todas como 'Hondenvlak' (oficial: Hunserug, sem nome, Slotemaker), 11 aparecia como 'Hugenholtzbocht' (oficial: Hans Ernst 1). Banking: a Wikipedia diz 19° na curva 3 e 18° na 13/14 (em outro trecho cita 18° nas duas); usei 19°/18°. Trivia corrigida: dizer que 18° é 'o dobro de muitas curvas inclinadas da NASCAR' é falso (ovais da NASCAR costumam ter mais inclinação). Reparo das curvas (track-atlas): a largada do atlas ficava no ápice da Tarzanbocht, não na reta. Largada: o OSM tem duas linhas; usei a de chegada (nó 12148116710, raceway=finish); a de largada é o nó 12148116709, ~55 m à frente. Âncoras casadas com o mapa numerado da Wikipedia (Zandvoort Circuit.png), lados 1D 2D 3E 4D 5E 6D 7D 8D 9D 10E 11D 12E 13D 14D."
+}

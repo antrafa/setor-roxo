@@ -1,0 +1,174 @@
+{
+  "sources": [
+    "https://autodromovelocitta.com.br/automobilismo",
+    "https://pt.wikipedia.org/wiki/Autódromo_Velocitta",
+    "https://www.racingcircuits.info/south-america/brazil/velo-citta.html",
+    "https://www.band.com.br/esportes/automobilismo/stock-car/noticias/stock-car-chega-a-metade-da-temporada-com-etapa-no-velocitta-202607211309",
+    "https://www.openstreetmap.org/way/478876097",
+    "https://www.openstreetmap.org/way/439630979"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Traçado de competição",
+      "kind": "way",
+      "osm_id": 478876097,
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Traçado de competição",
+      "lengthM": 3443,
+      "corners": 12,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:20.142",
+        "driver": "Guilherme Samaia",
+        "car": "Dallara F309 (Fórmula 3 Brasil)",
+        "year": 2017
+      },
+      "startFinish": [
+        -46.84811,
+        -22.287667
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Curva dos Macacos",
+          "lon": -46.85204,
+          "lat": -22.285878
+        },
+        {
+          "number": 2,
+          "lon": -46.851853,
+          "lat": -22.287738
+        },
+        {
+          "number": 3,
+          "name": "Caipirinha",
+          "lon": -46.849578,
+          "lat": -22.288014
+        },
+        {
+          "number": 4,
+          "lon": -46.84673,
+          "lat": -22.289537
+        },
+        {
+          "number": 5,
+          "name": "Curva da Mata",
+          "lon": -46.848139,
+          "lat": -22.290997
+        },
+        {
+          "number": 6,
+          "name": "Curva do Museu",
+          "lon": -46.847344,
+          "lat": -22.293098
+        },
+        {
+          "number": 7,
+          "lon": -46.844866,
+          "lat": -22.28836
+        },
+        {
+          "number": 8,
+          "lon": -46.845155,
+          "lat": -22.288088
+        },
+        {
+          "number": 9,
+          "lon": -46.84482,
+          "lat": -22.287654
+        },
+        {
+          "number": 10,
+          "lon": -46.846105,
+          "lat": -22.287098
+        },
+        {
+          "number": 11,
+          "name": "Curva da Paciência",
+          "lon": -46.847232,
+          "lat": -22.287397
+        },
+        {
+          "number": 12,
+          "name": "Ferradura",
+          "lon": -46.845706,
+          "lat": -22.287719
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:20.142",
+      "driver": "Guilherme Samaia (Fórmula 3 Brasil)",
+      "car": "Dallara F309",
+      "year": 2017
+    },
+    "summary": "O circuito mais técnico do interior paulista: 3,443 km no traçado de competição, 12 curvas no sentido anti-horário, muito sobe e desce e a sequência da Caipirinha.",
+    "history": [
+      "Inaugurado em junho de 2012 em Mogi Guaçu (SP), recebeu homologação da FIA em 2013, depois voltou a ter só homologação nacional. Sedia a Stock Car Pro Series desde 2017, além de Stock Light, Fórmula 4 Brasil, NASCAR Brasil, Porsche Cup e TCR.",
+      "No fim de 2014 o trecho entre as antigas curvas 3 e 4 ganhou a variante em S da Caipirinha e as curvas finais foram redesenhadas; esse traçado de 3,443 km é o usado pelas principais categorias. O traçado original tem 3,493 km e 14 curvas."
+    ],
+    "trivia": [
+      "O traçado de competição tem 12 curvas muito próximas umas das outras e uma única reta longa, a dos boxes — o volante quase não descansa.",
+      "As placas de distância das freadas mostram um chimpanzé cada vez mais aflito conforme a curva se aproxima; é a marca registrada do autódromo.",
+      "A principal chance de ultrapassagem é a freada da Curva 1 (Curva dos Macacos), no fim da reta dos boxes."
+    ],
+    "technicalProfile": {
+      "downforce": "Alto (pista travada onde velocidade de contorno vale mais que reta)",
+      "braking": "Médio — várias freadas em subida e em descida",
+      "tyreWear": "Alto por mudanças contínuas de apoio e curvas de média duração",
+      "overtaking": "Difícil — concentrado na freada da Curva 1, no fim da reta dos boxes",
+      "weatherNote": "Asfalto quente no interior paulista acelera o superaquecimento em corridas longas."
+    },
+    "classGuides": {
+      "gt3": "Use trail braking progressivo na Curva 1 e na Ferradura para apontar cedo sem sair de frente. Tenha paciência na aceleração da Ferradura: ela abre a reta dos boxes.",
+      "f1": "Em carros leves/open-wheel, ataque as zebras planas do miolo com fluidez e priorize a tração de saída da última curva."
+    },
+    "commonMistakes": [
+      "Entrar rápido demais na Curva 1 e chegar mal posicionado para a Curva 2, também à esquerda.",
+      "Acelerar cedo na Ferradura e espalhar na saída para a reta.",
+      "Errar o ponto de freada na descida da Caipirinha."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva dos Macacos",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 100 m no fim da reta dos boxes",
+        "drivingTip": "Principal ponto de ataque da volta. Não espalhe demais na saída para chegar alinhado à Curva 2.",
+        "kerbAdvice": "Mantenha o carro compacto na saída para chegar bem posicionado à Curva 2."
+      },
+      "3": {
+        "name": "Caipirinha",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem leve em descida antes da mudança de direção",
+        "kerbAdvice": "Evite saltar na zebra interna para não perder a traseira na descida.",
+        "drivingTip": "Trecho clássico que lembra um mini Saca-Rolhas."
+      },
+      "5": null,
+      "8": null,
+      "12": {
+        "name": "Ferradura",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Entre as placas de 100 m e 50 m",
+        "kerbAdvice": "Respeite a zebra externa na saída rumo ao muro dos boxes.",
+        "drivingTip": "Prioridade total em tração limpa para abrir velocidade até a Curva 1."
+      }
+    }
+  },
+  "notes": "Fatos: 3.443 m, 12 curvas e sentido anti-horário vêm do site oficial (\"3.443 m Traçado de competição · 12 curvas\") e da imprensa da Stock Car; o traçado original (3.493 m, 14 curvas) não é desenhado. Geometria: way OSM 478876097 mede 3.349 m (−2,7% do oficial, dentro dos 3%); pelo formato é a variante com a Caipirinha e a Ferradura (mapas da racingcircuits.info). Largada: projeção sobre a reta dos boxes do prédio OSM 439630979 (provável Racing Center, que abriga a direção de prova); o mapa da racingcircuits.info põe a bandeirada uns 100 m mais à frente na mesma reta — precisão estimada ±60 m. Curvas: NÃO achei mapa oficial numerado do traçado de 3.443 m. A numeração 1–12 foi inferida pela geometria (sequência de direção a partir da largada) com nomes da racingcircuits.info só onde a posição bate (Macacos, Mata, Museu, Paciência). Pontos frágeis: a Caipirinha foi contada como UMA curva (âncora na parte à direita; a perna à esquerda logo depois fica sem número) e a dobra leve à direita antes da Paciência foi contada como a 10. \"Ferradura\" para a última curva vem da Wikipedia (curvas Caipirinha e Ferradura inauguradas em 2015) e do formato em U — não confirmado em mapa. Dicas antigas indexadas 5 (Ferradura) e 8 (Caipirinha) foram movidas para 12 e 3; a da antiga 3 (\"Desce e Sobe\") foi removida por não corresponder a uma curva identificável. Elevação (635 m) não conferida. O recorde é da F3 2017 no traçado de 3.443 m (Wikipedia pt, cronometragem MyLaps); o recorde da Stock Car é 1:29.283 (Gaetano Di Mauro, 2025). cornersOverride: as chaves antigas 5, 8 do editorial-ptbr.json estão como null de propósito, para que o merge profundo apague as dicas que agora cairiam na curva errada. As dicas das curvas 1, 3 e 12 trazem todos os campos de texto porque o merge profundo manteria campos antigos que não se aplicam (ex.: \"zebra direita\" numa curva à esquerda)."
+}

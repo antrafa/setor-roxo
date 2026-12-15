@@ -1,0 +1,32 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Long_Beach_Street_Circuit"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 3167,
+      "corners": 11,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:07.235",
+        "driver": "Álex Palou",
+        "car": "Dallara IR-18",
+        "year": 2022
+      }
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:07.235",
+      "driver": "Álex Palou",
+      "car": "Dallara IR-18",
+      "year": 2022
+    },
+    "trivia": [
+      "A curva final (T11) é um hairpin de 1ª marcha colado nos muros de concreto, logo antes da longa reta curva da Shoreline Drive.",
+      "Na Curva 2/3 você contorna literalmente uma fonte com estátuas de golfinhos.",
+      "No iRacing, os blocos de concreto na saída das curvas punem qualquer centímetro de excesso."
+    ]
+  },
+  "notes": "Recorde corrigido: 1:04.772 de Colton Herta não confere; o recorde oficial em corrida do traçado 2000–hoje é 1:07.2359 de Álex Palou (Dallara IR-18), 2022, truncado para 3 casas. Removido o superlativo 'hairpin mais lento da IMSA' (sem fonte). A fonte da rotatória (complexo criado em 1999/2000) confere na Wikipedia; as estátuas de golfinhos e o número exato das curvas da fonte (2/3) não foram conferidos. Sentido horário não aparece escrito na Wikipedia; confere com a geometria."
+}

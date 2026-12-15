@@ -1,0 +1,30 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Road_America",
+    "https://www.racingcircuits.info/",
+    "https://commons.wikimedia.org/wiki/File:Road_America.svg",
+    "https://www.openstreetmap.org/node/4317202676"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 6515,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:41.874",
+        "driver": "Alex Zanardi",
+        "car": "Reynard 98I",
+        "year": 1998
+      }
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:41.874",
+      "driver": "Alex Zanardi",
+      "car": "Reynard 98I",
+      "year": 1998
+    }
+  },
+  "notes": "Recorde corrigido: 1:39.866 de Dario Franchitti (2000) é volta de classificação; o recorde oficial em corrida é 1:41.874 de Alex Zanardi (Reynard 98I, CART), 1998. Extensão oficial 6.515 m (4,048 mi); catálogo tinha 6.514 m (arredondamento). Nomes Carousel (9–10), Kink (11) e Canada Corner (12) não foram conferidos curva a curva em fonte; a Wikipedia só cita 'the kink' e o Carousel. Conferência das curvas (dez/2026): largada, sentido e as 14 curvas do track-atlas conferem com o mapa da Wikipedia (todas a menos de ~20 m do ápice, lado certo); geometria não alterada. O mapa confirma Carousel (9–10), Kink (11) e Canada Corner (12), e nomeia a T13 como Bill Mitchell Bend. Nó OSM 'Road America S/F Line' fica ~18 m antes do ponto do atlas."
+}

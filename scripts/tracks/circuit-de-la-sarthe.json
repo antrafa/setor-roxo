@@ -1,0 +1,36 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_de_la_Sarthe",
+    "https://airaceengineer.com/circuits/le-mans",
+    "https://www.imsa.com/news/2022/01/28/chicanes-at-daytona-le-mans-renamed-in-symbol-of-unity/"
+  ],
+  "layouts": {
+    "24h": {
+      "lengthM": 13626,
+      "corners": 38,
+      "cornersShown": 21,
+      "cornersShownReason": "Marcamos as 21 curvas e chicanes com nome e peso na volta; a contagem oficial de 38 inclui cada dobra das retas e trechos de estrada pública.",
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "3:17.297",
+        "driver": "Mike Conway",
+        "car": "Toyota TS050 Hybrid",
+        "year": 2019
+      }
+    }
+  },
+  "editorial": {
+    "trivia": [
+      "Uma única volta tem 13,626 km, mais de três vezes o tamanho de Interlagos.",
+      "Por usar estradas públicas normais durante o ano, o asfalto de Mulsanne tem coroamento central (abaulado) para escoar água.",
+      "A curva Indianapolis combina uma aproximação de altíssima velocidade à direita com uma freada brusca para a esquerda em piso inclinado.",
+      "Fazer as Curvas Porsche com confiança vale mais de 1 segundo por volta."
+    ],
+    "cornersOverride": {
+      "7": {
+        "name": "1ª chicane de Hunaudières (Chicane Daytona)"
+      }
+    }
+  },
+  "notes": "Corrigido: a primeira chicane da reta Hunaudières/Mulsanne se chama oficialmente Chicane Daytona desde 2022 (IMSA/ACO), não 'Forza'. 13,626 km é 3,16 vezes Interlagos, não 'quase três'. Não verificados: coroamento do asfalto em Mulsanne e o '1 segundo nas Curvas Porsche'. Conferência das curvas (track-atlas): largada (linha medida pelo atlas sobre ortofoto IGN, precisão ~1,5 m), sentido horário e os 21 pontos nomeados conferem com a curvatura da linha central e com o mapa da Wikipedia; o ponto 13 cai numa dobra suave à esquerda antes das Curvas Porsche. Geometria e pontos mantidos."
+}

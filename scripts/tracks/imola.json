@@ -1,0 +1,142 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Imola_Circuit",
+    "https://airaceengineer.com/circuits/f1-autodromo-enzo-e-dino-ferrari"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4909,
+      "corners": 19,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:15.484",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes W11",
+        "year": 2020
+      },
+      "startFinish": [
+        11.717418,
+        44.344045
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 11.7163504,
+          "lat": 44.3440519
+        },
+        {
+          "number": 2,
+          "name": "Variante Tamburello",
+          "lon": 11.7081896,
+          "lat": 44.3440784
+        },
+        {
+          "number": 3,
+          "name": "Variante Tamburello",
+          "lon": 11.7079233,
+          "lat": 44.3435318
+        },
+        {
+          "number": 4,
+          "name": "Variante Tamburello",
+          "lon": 11.7064529,
+          "lat": 44.3429422
+        },
+        {
+          "number": 5,
+          "name": "Variante Villeneuve",
+          "lon": 11.704389,
+          "lat": 44.3393539
+        },
+        {
+          "number": 6,
+          "name": "Variante Villeneuve",
+          "lon": 11.704587,
+          "lat": 44.3385601
+        },
+        {
+          "number": 7,
+          "name": "Tosa",
+          "lon": 11.7020785,
+          "lat": 44.3367043
+        },
+        {
+          "number": 8,
+          "lon": 11.7069781,
+          "lat": 44.3368563
+        },
+        {
+          "number": 9,
+          "name": "Piratella",
+          "lon": 11.7096414,
+          "lat": 44.3366395
+        },
+        {
+          "number": 10,
+          "lon": 11.7105552,
+          "lat": 44.3378854
+        },
+        {
+          "number": 11,
+          "name": "Acque Minerali",
+          "lon": 11.7100594,
+          "lat": 44.3400165
+        },
+        {
+          "number": 12,
+          "name": "Acque Minerali",
+          "lon": 11.7108153,
+          "lat": 44.3408912
+        },
+        {
+          "number": 13,
+          "lon": 11.7115832,
+          "lat": 44.3407333
+        },
+        {
+          "number": 14,
+          "name": "Variante Alta",
+          "lon": 11.7171077,
+          "lat": 44.3407394
+        },
+        {
+          "number": 15,
+          "name": "Variante Alta",
+          "lon": 11.7173314,
+          "lat": 44.3404818
+        },
+        {
+          "number": 16,
+          "lon": 11.7230862,
+          "lat": 44.3432398
+        },
+        {
+          "number": 17,
+          "name": "Rivazza",
+          "lon": 11.725156,
+          "lat": 44.3439765
+        },
+        {
+          "number": 18,
+          "name": "Rivazza",
+          "lon": 11.7245525,
+          "lat": 44.3450154
+        },
+        {
+          "number": 19,
+          "name": "Variante Bassa",
+          "lon": 11.7206008,
+          "lat": 44.3440642
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Inaugurado em 1953 às margens do rio Santerno, Imola ficou famoso por combinar curvas velozes em relevo natural com atmosfera apaixonada da Emilia-Romagna.",
+      "Em 1995, após o trágico fim de semana de 1994, Tamburello e Villeneuve viraram chicanes rápidas e a pista ganhou seu caráter atual de ritmo e freadas técnicas.",
+      "Recebeu a Fórmula 1 até 2025 (GP da Emília-Romanha). Hoje sua principal prova internacional é a 6 Horas de Imola do WEC, ao lado da European Le Mans Series."
+    ]
+  },
+  "notes": "Corrigido: Imola saiu do calendário da F1 depois de 2025 e o GT World Challenge Europe não corre lá desde 2022 (volta prevista para 2027, segundo a Wikipedia). O airaceengineer mostra 14 curvas (contagem do jogo F1); usei 19, da Wikipedia. Âncoras das curvas (reparo de dez/2026): a numeração do track-atlas (19 curvas, mesma das dicas curadas) foi mantida, mas os pontos ficavam ~50 m antes do ápice e alguns caíam na curva vizinha da chicane; refeitas no ápice medido. Não achei fonte com a lista numerada (Wikipedia só dá o total de 19): a curva 1 é a dobra à direita logo após a largada, 8, 10, 13 e 16 são as dobras sem nome entre os complexos, como no atlas. Largada: ponto start_finish do track-atlas, precisão ~50 m."
+}

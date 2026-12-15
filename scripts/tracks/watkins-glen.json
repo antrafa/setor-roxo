@@ -1,0 +1,163 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Watkins_Glen_International",
+    "https://airaceengineer.com/circuits/watkins-glen-long",
+    "https://www.imsa.com/news/tracks/watkins-glen-international/",
+    "https://www.theglen.com/faq/",
+    "https://commons.wikimedia.org/wiki/File:Watkins_Glen_International_Long_Circuit_2024.svg",
+    "https://www.nascar.com/news-media/2018/08/01/analyzing-each-turn-at-watkins-glen-international/"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5435,
+      "corners": 11,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:23.917",
+        "driver": "Sébastien Bourdais",
+        "car": "Dallara DW12 (IndyCar)",
+        "year": 2017
+      },
+      "startFinish": [
+        -76.9288512,
+        42.3409778
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "The 90",
+          "lon": -76.9284082,
+          "lat": 42.3441851
+        },
+        {
+          "number": 2,
+          "name": "The Esses",
+          "lon": -76.9244417,
+          "lat": 42.343658
+        },
+        {
+          "number": 3,
+          "name": "The Esses",
+          "lon": -76.9232757,
+          "lat": 42.3414968
+        },
+        {
+          "number": 4,
+          "name": "The Esses",
+          "lon": -76.9211538,
+          "lat": 42.3397228
+        },
+        {
+          "number": 5,
+          "name": "Outer Loop",
+          "lon": -76.9208925,
+          "lat": 42.3304562
+        },
+        {
+          "number": 6,
+          "lon": -76.9258108,
+          "lat": 42.3325184
+        },
+        {
+          "number": 7,
+          "name": "Toe",
+          "lon": -76.9269104,
+          "lat": 42.3284694
+        },
+        {
+          "number": 8,
+          "name": "Heel",
+          "lon": -76.92811,
+          "lat": 42.3343204
+        },
+        {
+          "number": 9,
+          "lon": -76.9244402,
+          "lat": 42.3335754
+        },
+        {
+          "number": 10,
+          "lon": -76.9251541,
+          "lat": 42.3369801
+        },
+        {
+          "number": 11,
+          "lon": -76.9288352,
+          "lat": 42.3374879
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:23.917",
+      "driver": "Sébastien Bourdais",
+      "car": "Dallara DW12 (IndyCar)",
+      "year": 2017
+    },
+    "history": [
+      "Depois das primeiras corridas de rua em Watkins Glen em 1948, o circuito permanente foi aberto em 1956 e sediou o GP dos EUA de Fórmula 1 por vinte anos (1961–1980).",
+      "Hoje recebe a 6 Horas de Watkins Glen da IMSA e a NASCAR Cup Series, entre outras categorias norte-americanas.",
+      "O guard-rail azul contínuo e as zebras planas dão sensação enorme de velocidade com ótimo fluxo."
+    ],
+    "trivia": [
+      "A subida dos Esses (T2–T3) lembra Eau Rouge em escala americana e exige coragem para não tirar o pé.",
+      "A chicane da reta oposta (Inner Loop / Bus Stop) é uma das freadas mais agressivas sobre zebras em simuladores.",
+      "Existem dois traçados famosos: o curto (usado pela NASCAR) e o completo com 'The Boot' (usado por IMSA e GT3)."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "The 90 (Turn 1)",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 300 pés",
+        "kerbAdvice": "Aproveite a área asfaltada externa dentro dos limites permitidos pela categoria.",
+        "drivingTip": "Curva de 90° à direita que abre a subida dos Esses; tração na saída é ouro."
+      },
+      "2": {
+        "name": "The Esses (T2–T4)",
+        "gearGt3": "5ª–6ª",
+        "gearF1": "7ª–8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pé embaixo subindo entre os guard-rails azuis",
+        "kerbAdvice": "Mantenha linha curta sem movimentos bruscos.",
+        "drivingTip": "Aproxime-se colado à zebra direita para entrar alinhado na Backstretch."
+      },
+      "4": null,
+      "5": {
+        "name": "Outer Loop (Carousel)",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Duplo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque leve entrando na longa curva à direita",
+        "kerbAdvice": "Use o banking natural no meio da curva.",
+        "drivingTip": "Segure o carro no meio até enxergar a saída em descida para o Boot."
+      },
+      "7": {
+        "name": "The Toe (T7)",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "No fundo da forte descida do Boot",
+        "kerbAdvice": "Morda o apex direito e use o banking natural.",
+        "drivingTip": "Hairpin inclinada que embala morro acima para The Heel."
+      },
+      "11": {
+        "name": "Turn 11",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Leve redução antes de apontar à direita para a reta",
+        "kerbAdvice": "Cuidado extremo com o guard-rail azul na saída à esquerda.",
+        "drivingTip": "Define a velocidade de toda a reta principal."
+      }
+    }
+  },
+  "notes": "Comprimento: a pista e a IMSA anunciam '3,4 milhas' arredondado; a página da pista dá 3,377 mi (5.435 m), igual ao track-atlas; a Wikipedia diz 3,45 mi (5.552 m). Mantive 5.435. Recorde: Blomqvist 1:29.593 (2023) → Bourdais 1:23.9166 na IndyCar em 2017 (Wikipedia, arredondado para 1:23.917). Corrigido: o GT World Challenge America não corre lá desde 2022 (volta prevista para 2027) e os Esses são T2–T3 (a T4 é o Inner Loop). Reparo das curvas (dez/2026): a numeração do atlas estava errada de T2 a T4. Oficial (mapa da Wikipedia de 2024 e guia da NASCAR): Esses = T2, T3 e T4 (direita, esquerda, direita); o Inner Loop (Bus Stop) não é numerado; T5 = Outer Loop. O atlas pulava a primeira direita dos Esses, chamava a esquerda de T2 e o Inner Loop de T4 (a nota anterior 'a T4 é o Inner Loop' estava errada). A dica curada do Inner Loop (chave 4) foi removida, porque essa chicane não tem número; a da chave 2 passou a se chamar 'The Esses (T2–T4)'. Largada = ponto start_finish do atlas, ~10 m da bandeira do mapa (o OSM não tem nó de largada)."
+}

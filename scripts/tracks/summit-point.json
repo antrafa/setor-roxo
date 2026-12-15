@@ -1,0 +1,205 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Summit_Point_Motorsports_Park",
+    "https://www.iracing.com/tracks/summit-point-raceway/",
+    "https://robrobinette.com/S2000SummitPointLap.htm",
+    "https://api.openstreetmap.org/api/0.6/way/572443699/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Main Circuit",
+      "kind": "way",
+      "osm_id": 572443699,
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Main Circuit (Summit Point Raceway)",
+      "lengthM": 3219,
+      "corners": 10,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:03.862",
+        "driver": "Harbir Dass",
+        "car": "Swift (Fórmula Atlantic)",
+        "year": 2026
+      },
+      "startFinish": [
+        -77.967623,
+        39.238593
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -77.971369,
+          "lat": 39.230488
+        },
+        {
+          "number": 2,
+          "lon": -77.972001,
+          "lat": 39.232059
+        },
+        {
+          "number": 3,
+          "lon": -77.970784,
+          "lat": 39.235013
+        },
+        {
+          "number": 4,
+          "name": "The Chute",
+          "lon": -77.973881,
+          "lat": 39.237814
+        },
+        {
+          "number": 5,
+          "lon": -77.974082,
+          "lat": 39.239316
+        },
+        {
+          "number": 6,
+          "lon": -77.975199,
+          "lat": 39.238831
+        },
+        {
+          "number": 7,
+          "lon": -77.975548,
+          "lat": 39.23979
+        },
+        {
+          "number": 8,
+          "lon": -77.974303,
+          "lat": 39.240143
+        },
+        {
+          "number": 9,
+          "lon": -77.973451,
+          "lat": 39.240897
+        },
+        {
+          "number": 10,
+          "lon": -77.967678,
+          "lat": 39.238948
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Summit Point Motorsports Park",
+    "aka": [
+      "Summit Point",
+      "Summit Point Raceway"
+    ],
+    "countryCode": "US",
+    "countryNamePt": "Estados Unidos",
+    "city": "Summit Point",
+    "region": "Virgínia Ocidental",
+    "openedYear": 1969,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito horário de 3,219 km (2 milhas) e 10 curvas no interior da Virgínia Ocidental, a menos de duas horas de Washington. Uma reta dos boxes de 880 m termina na freada mais forte da volta; depois vêm uma subida cega, a rápida Curva 4, o Carousel (Curvas 6 e 7), os esses e a Curva 10, que define a velocidade na reta.",
+    "history": [
+      "Projetado e construído por Pat Goodman em 1969–1970, abriu em outubro de 1969 com corridas regionais do SCCA.",
+      "Recebeu o IMSA GT Championship (1971, 1982 e 1987–1989), a Can-Am em 1986 e a Trans-Am de 1983 a 1985.",
+      "Nos anos 1980 foi comprado por Bill Scott — campeão mundial de Fórmula Vee em 1970 — e Tom Milner. Hoje é operado pela Bill Scott Racing e também serve de centro de treinamento para agências federais e de segurança."
+    ],
+    "trivia": [
+      "Paul Newman fez algumas de suas primeiras corridas ali, num Datsun 510 preparado por Bob Sharp e com a placa 'PLN'.",
+      "O Carousel (Curvas 6 e 7) não existia no traçado original; foi acrescentado depois de meados de 1973.",
+      "A pista principal foi repavimentada no outono de 2017.",
+      "O complexo tem também os circuitos Shenandoah, com uma réplica do Karussell de Nürburgring, e Jefferson."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio: a reta longa pede velocidade final, mas a Curva 4 e os esses premiam carga.",
+      "braking": "Alto na Curva 1, ao fim da reta de 880 m, e na Curva 5.",
+      "tyreWear": "Médio.",
+      "overtaking": "Na freada da Curva 1, ao fim da reta dos boxes.",
+      "weatherNote": "Pista usada o ano todo em eventos de clube; a temperatura do asfalto varia muito entre as estações."
+    },
+    "classGuides": {
+      "gt3": "Na Curva 1, frenagem forte com trail braking até tocar a zebra interna. Na Curva 3, cega e em subida, freie um pouco antes e mais leve do que parece e busque um ápice geométrico. A Curva 10 vale a volta: freie um pouco antes e saia com tudo para a reta.",
+      "f1": "Com carro de fórmula (recorde de 1:03.862 com um Fórmula Atlantic), a Curva 4 é feita quase sem frenagem e a Curva 1 vira a grande oportunidade de ultrapassagem."
+    },
+    "commonMistakes": [
+      "Frear tarde demais na Curva 3, cega e em subida.",
+      "Atacar a zebra interna da Curva 4, a mais rápida da pista.",
+      "Frear tarde na Curva 10 e comprometer a velocidade em toda a reta."
+    ],
+    "cornersOverride": {
+      "1": {
+        "apexType": "Geométrico",
+        "gearGt3": "2ª–3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem mais forte da volta, a partir da maior velocidade da pista; trail braking pesado.",
+        "kerbAdvice": "Toque a zebra interna; carros potentes podem atrasar um pouco o ápice.",
+        "drivingTip": "Na saída, vá abrindo em diagonal rumo à entrada da Curva 3 para encurtar o caminho."
+      },
+      "3": {
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frear um pouco antes e mais leve do que o normal: a curva é cega e em subida.",
+        "kerbAdvice": "Ápice geométrico, sem antecipar nem atrasar.",
+        "drivingTip": "Curva cega em subida onde é fácil errar por excesso; a entrada calma rende mais na saída."
+      },
+      "4": {
+        "name": "The Chute",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem trail braking: no máximo um toque leve ou um alívio antes de apontar.",
+        "kerbAdvice": "Muito cuidado com a zebra interna.",
+        "drivingTip": "A curva mais rápida do circuito; a pista dobra à direita no ponto de entrada."
+      },
+      "5": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Trail braking pesado; a inclinação a favor ajuda.",
+        "kerbAdvice": "Saia até cerca de 3/4 do caminho para a zebra externa.",
+        "drivingTip": "Curva de 'sacrifício': entregue a entrada para chegar bem posicionado no Carousel."
+      },
+      "6": {
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Um toque rápido de freio para carregar a frente.",
+        "kerbAdvice": "Passe um palmo longe da zebra do ápice para evitar as ondulações.",
+        "drivingTip": "Primeira parte do Carousel: a saída da 6 já é a entrada da 7."
+      },
+      "7": {
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem frenagem; alivie o acelerador se o carro não girar.",
+        "kerbAdvice": "Toque a zebra do ápice.",
+        "drivingTip": "Fim do Carousel e começo dos esses: saia pelo lado direito para preparar a 8."
+      },
+      "8": {
+        "apexType": "Tardio",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem frenagem.",
+        "kerbAdvice": "Ápice tardio.",
+        "drivingTip": "Parte dos esses: o ápice tardio aqui monta a linha da 9."
+      },
+      "9": {
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem frenagem; segure a troca de marcha até depois da crista.",
+        "kerbAdvice": "Cuidado com o buraco onde a zebra termina.",
+        "drivingTip": "Aponte cedo, devagar e suave, com ápice geométrico."
+      },
+      "10": {
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freie um pouco antes e mais leve do que o normal; reduções feitas antes de apontar.",
+        "kerbAdvice": "Use a zebra interna, com pelo menos duas rodas nos 'dentes de dragão'.",
+        "drivingTip": "Direita rápida que abre a reta dos boxes: a volta rápida começa e termina aqui."
+      }
+    }
+  },
+  "notes": "Geometria: way OSM 572443699 'Summit Point Circuit', mede 3219 m (0,0%). Numeração casada por curvatura e pelo guia de Rob Robinette (escrito para um Honda S2000, sem marchas de GT3): 1 direita forte no fim da reta, 2 dobra à direita, 3 esquerda cega em subida, 4 direita rápida, 5 esquerda fechada, 6–7 Carousel (dois ápices à direita), 8 esquerda, 9 direita, 10 direita rápida antes da reta. O nome 'The Chute' para a Curva 4 vem só desse guia. A Curva 2 não tem dica curada. Largada estimada perto do topo da reta, ao lado do pit lane do OSM (precisão ~±100 m). Recorde: Harbir Dass, Atlantic Championship 2026, Wikipédia; o carro aparece como Swift 016.a na caixa de informações e Swift 014.a na tabela, por isso só 'Swift'. Ano de abertura: a Wikipédia dá outubro de 1969, o iRacing fala em 1973. Altitude não verificada."
+}

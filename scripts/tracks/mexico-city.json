@@ -1,0 +1,129 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez",
+    "https://airaceengineer.com/circuits/f1-aut-dromo-hermanos-rodr-guez?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4304,
+      "corners": 17,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:17.774",
+        "driver": "Valtteri Bottas",
+        "car": "Mercedes W12",
+        "year": 2021
+      },
+      "startFinish": [
+        -99.0949202,
+        19.4062874
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Esses Moisés Solana",
+          "lon": -99.083448,
+          "lat": 19.404739
+        },
+        {
+          "number": 2,
+          "name": "Esses Moisés Solana",
+          "lon": -99.083518,
+          "lat": 19.404062
+        },
+        {
+          "number": 3,
+          "name": "Esses Moisés Solana",
+          "lon": -99.083073,
+          "lat": 19.40368
+        },
+        {
+          "number": 4,
+          "name": "Ese del Lago",
+          "lon": -99.086166,
+          "lat": 19.398176
+        },
+        {
+          "number": 5,
+          "name": "Ese del Lago",
+          "lon": -99.085655,
+          "lat": 19.397741
+        },
+        {
+          "number": 6,
+          "name": "Horquilla",
+          "lon": -99.086783,
+          "lat": 19.397104
+        },
+        {
+          "number": 7,
+          "name": "Esses del Bosque",
+          "lon": -99.086557,
+          "lat": 19.400075
+        },
+        {
+          "number": 8,
+          "name": "Esses del Bosque",
+          "lon": -99.087271,
+          "lat": 19.400549
+        },
+        {
+          "number": 9,
+          "name": "Esses del Bosque",
+          "lon": -99.087898,
+          "lat": 19.401381
+        },
+        {
+          "number": 10,
+          "lon": -99.089523,
+          "lat": 19.401701
+        },
+        {
+          "number": 11,
+          "lon": -99.089859,
+          "lat": 19.402457
+        },
+        {
+          "number": 12,
+          "lon": -99.094967,
+          "lat": 19.403769
+        },
+        {
+          "number": 13,
+          "name": "Foro Sol",
+          "lon": -99.095274,
+          "lat": 19.405361
+        },
+        {
+          "number": 14,
+          "lon": -99.0957,
+          "lat": 19.40505
+        },
+        {
+          "number": 15,
+          "lon": -99.096165,
+          "lat": 19.405177
+        },
+        {
+          "number": 16,
+          "lon": -99.096801,
+          "lat": 19.405269
+        },
+        {
+          "number": 17,
+          "name": "Peraltada",
+          "lon": -99.096171,
+          "lat": 19.406329
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "cornersOverride": {
+      "17": {
+        "name": "Curva Nigel Mansell (Peraltada)"
+      }
+    }
+  },
+  "notes": "Curva 17 recebeu em 2015 o nome de Nigel Mansell (Wikipedia); mantido 'Peraltada' entre parênteses. A Wikipedia diz que a curva 6 foi rebatizada 'Recorte Rebaque' (antes 'Recorte de Gran Premio'), mas não deixa claro se vale para a numeração atual: o nome 'Horquilla' do desenho foi mantido. Altitude 2.238 m confirmada. Não verificado: '25% de ar mais fino' e '+350 km/h'. Reparo da geometria do track-atlas: os pontos de curva do atlas estavam fora das curvas reais (7 de 17 com o lado certo, 7 em trecho reto). Agora: 17 âncoras na numeração oficial casadas pela curvatura (D-E-D-E-D-D-E-D-E-D-E-D-E-D-E-D-D), nomes do próprio atlas mantidos por número; sentido horário (confere). Largada no nó OSM 5070396402 ('Finish Line', sobre a linha); o OSM também marca uma 'Start Line' separada (nó 13826403209), ~130 m adiante na mesma reta. A curva 17 (o que restou da Peraltada) é um arco longo e aberto: âncora no meio do arco, ±20 m. A âncora da curva 15 (esquerda curta entre duas direitas) foi posta 15 m depois do pico de curvatura para que o gerador, que mede o lado numa janela de ~60 m, a leia como esquerda."
+}

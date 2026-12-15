@@ -1,0 +1,222 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sonoma_Raceway",
+    "https://www.iracing.com/tracks/sonoma-raceway/",
+    "https://nasaspeed.news/columns/driver-instruction/one-lap-around-sonoma-raceway/",
+    "https://api.openstreetmap.org/api/0.6/relation/20390457/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Long Circuit",
+      "kind": "relation",
+      "osm_id": 20390457,
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Long Circuit (2,52 mi)",
+      "lengthM": 4056,
+      "corners": 12,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:22.041",
+        "driver": "Marco Werner",
+        "car": "Audi R8 (LMP1)",
+        "year": 2005
+      },
+      "startFinish": [
+        -122.454251,
+        38.161226
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -122.457492,
+          "lat": 38.162055
+        },
+        {
+          "number": 2,
+          "lon": -122.458797,
+          "lat": 38.161011
+        },
+        {
+          "number": 3,
+          "lon": -122.46102,
+          "lat": 38.162543
+        },
+        {
+          "number": 4,
+          "lon": -122.463422,
+          "lat": 38.164105
+        },
+        {
+          "number": 5,
+          "lon": -122.461572,
+          "lat": 38.164528
+        },
+        {
+          "number": 6,
+          "name": "Carousel",
+          "lon": -122.459415,
+          "lat": 38.162703
+        },
+        {
+          "number": 7,
+          "lon": -122.461829,
+          "lat": 38.166842
+        },
+        {
+          "number": 8,
+          "name": "Esses",
+          "lon": -122.460682,
+          "lat": 38.165742
+        },
+        {
+          "number": 9,
+          "lon": -122.45907,
+          "lat": 38.164931
+        },
+        {
+          "number": 10,
+          "lon": -122.453563,
+          "lat": 38.162228
+        },
+        {
+          "number": 11,
+          "lon": -122.451968,
+          "lat": 38.158624
+        },
+        {
+          "number": 12,
+          "lon": -122.453278,
+          "lat": 38.160572
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Sonoma Raceway",
+    "aka": [
+      "Sears Point",
+      "Infineon Raceway"
+    ],
+    "countryCode": "US",
+    "countryNamePt": "Estados Unidos",
+    "city": "Sonoma",
+    "region": "Califórnia",
+    "openedYear": 1969,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "Stock Car",
+      "GT3",
+      "Indy"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito horário de 4,056 km (traçado longo, 2,52 milhas) e 12 curvas nas colinas ao norte da Baía de São Francisco. Sobe forte das Curvas 1 a 3A, desce até o Carousel, tem o hairpin de duplo ápice da 7, os Esses e a temida Curva 10 — rápida e sem área de escape — antes do hairpin da 11.",
+    "history": [
+      "Aberto em 1969 como Sears Point International Raceway, num antigo terreno de laticínios; o projeto original previa que a pista fosse a primeira fase de um resort chamado Sears Point Park.",
+      "A NASCAR Cup corre lá desde junho de 1989 (vitória de Ricky Rudd, diante de cerca de 53 mil pessoas). O circuito chamou-se Infineon Raceway de 2002 a 2011 e recebeu a IndyCar até 2018.",
+      "A Speedway Motorsports comprou a pista de Skip Berg em novembro de 1996, por US$ 2 milhões."
+    ],
+    "trivia": [
+      "O desenho do hairpin final mudou durante o projeto porque havia um reservatório de esterco da antiga fazenda no local.",
+      "Em 1969 a pista receberia um festival nos moldes de Woodstock, o 'Woodstock West', cancelado na véspera e transferido para Altamont.",
+      "O traçado da NASCAR, de 1,99 milha, corta o Carousel por uma reta chamada The Chute.",
+      "Don Garlits venceu o primeiro evento da NHRA na pista de arrancada, em março de 1969."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: muitas curvas médias com desnível, poucas retas longas.",
+      "braking": "Alto — Curva 4 em descida e com inclinação contrária, hairpin da 7 e hairpin da 11.",
+      "tyreWear": "Médio (sem dado específico); dose a tração nas saídas em subida, como a da Curva 2.",
+      "overtaking": "Na freada da Curva 7 (a melhor) e no hairpin da 11.",
+      "weatherNote": "Verão seco no norte da Califórnia; a aderência cai com o asfalto quente da tarde."
+    },
+    "classGuides": {
+      "gt3": "Na Curva 4, em descida e com inclinação contrária, freie antes do que parece: a maioria freia tarde e sai de frente. No Carousel (6), freie antes da crista e vá somando acelerador até um ápice tardio. Na 7, de duplo ápice, faça o segundo ápice tardio para sair forte rumo aos Esses.",
+      "f1": "Com carro de fórmula (referência IndyCar), a Curva 10 é a mais assustadora: rápida e com pouca área de escape. Faça a correção de velocidade cedo e já aplique acelerador ao apontar, para transferir peso para trás."
+    },
+    "commonMistakes": [
+      "Frear tarde na Curva 4 e passar do ápice reclamando de subesterço.",
+      "Apontar cedo na 3 e na 3A, ficar com muito volante e não conseguir acelerar sobre a crista.",
+      "Chegar rápido demais na Curva 8 e ter de aliviar entre a 8 e a 8A, matando a velocidade até a 9."
+    ],
+    "cornersOverride": {
+      "1": {
+        "apexType": "Duplo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Correção de velocidade entre as duas entradas (freio ou alívio, conforme o carro).",
+        "kerbAdvice": "Use a dobra do muro à esquerda como primeiro ápice.",
+        "drivingTip": "Curva em duas partes logo após a largada: a segunda entrada aponta o carro morro acima, paralelo à zebra da esquerda; volte ao acelerador para estabilizar nas ondulações."
+      },
+      "2": {
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem e redução ao chegar à zebra da esquerda, no fim da subida.",
+        "kerbAdvice": "Toque o ápice na segunda metade da zebra.",
+        "drivingTip": "A inclinação some na saída e quase todo carro sai de traseira: desfaça o volante cedo e deixe o carro correr até a zebra externa."
+      },
+      "3": {
+        "name": "3/3A",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem cedo e em linha reta, depois de uma pequena dobra à direita com mergulho.",
+        "kerbAdvice": "Aponte bem tarde e termine encostado no lado esquerdo antes da 3A.",
+        "drivingTip": "A 3 é de sacrifício: perca um pouco aqui para carregar velocidade pela 3A e na descida para a 4. Tenha paciência para apontar a 3A."
+      },
+      "4": {
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem em descida: comece um marcador antes do que parece.",
+        "kerbAdvice": "Tocar de leve a zebra do ápice ajuda o carro a girar.",
+        "drivingTip": "Descida e inclinação contrária: freie cedo, leve o peso para trás ao apontar e acelere forte depois do ápice, abrindo até a esquerda da pista."
+      },
+      "6": {
+        "name": "Carousel",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Carros potentes freiam antes da crista; depois, aliviam o pedal e entram no acelerador.",
+        "kerbAdvice": "Ápice tardio e saída usando toda a pista.",
+        "drivingTip": "Curva longa e rápida que abre a reta em subida até a 7: o importante é ir somando acelerador sem precisar tirar o pé no meio."
+      },
+      "7": {
+        "apexType": "Duplo",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Comece a frear pelo lado esquerdo; há números no muro como referência.",
+        "kerbAdvice": "Chegue ao segundo ápice sem tocar a zebra, que é alta.",
+        "drivingTip": "Melhor ponto de ultrapassagem. Fique um pouco longe do primeiro ápice e faça o segundo bem tarde para sair forte rumo aos Esses."
+      },
+      "8": {
+        "name": "Esses (8/8A)",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Correção de velocidade antes de apontar, perto da estrada de serviço à direita.",
+        "kerbAdvice": "Depois da 8A, saia até a zebra da esquerda.",
+        "drivingTip": "Toque o ápice da 8, mantenha ou aumente o acelerador e faça a 8A tarde; ao chegar à 8A você deve estar quase de pé embaixo."
+      },
+      "10": {
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Correção cedo — na maioria dos carros, uma frenagem de verdade.",
+        "kerbAdvice": "Vá até a zebra interna; ápice médio a tardio.",
+        "drivingTip": "Rápida e com pouquíssima área de escape. Aplique acelerador ao apontar para jogar o peso para trás e use toda a pista na saída."
+      },
+      "11": {
+        "apexType": "Tardio",
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem em linha reta, com referências no lado de dentro e ondulações na zona de frenagem.",
+        "kerbAdvice": "Quanto mais por dentro, mais aderência: dá para pôr as rodas esquerdas sobre a pintura.",
+        "drivingTip": "Hairpin à direita, o mais lento da pista; mantenha-se à direita na aproximação para fugir da entrada dos boxes."
+      }
+    }
+  },
+  "notes": "Traçado escolhido: Long Circuit (2,52 mi, 12 curvas), usado pela maioria das categorias de autódromo e pelas séries de GT do iRacing; a NASCAR usa o atalho de 1,99 mi pela Chute e a IndyCar usou de 2012 a 2018 uma variante de 2,385 mi. Geometria: relation OSM 'Sonoma SRO' (ways 505453048, 913592144, 1494191149), mede 4127 m (+1,75% sobre 4056). Atenção: esse caminho do OSM inclui um zigue-zague curto antes da Curva 10 que o way alternativo 116036857 ('Sonoma Raceway 2020') evita; a diferença entre os dois é de 21 m, exatamente a diferença entre o Long Circuit (4,056 km) e o 'Alternative Long Circuit' (4,077 km) da Wikipédia — o desenho provavelmente é o Alternative Long. Numeração inteira de 1 a 12 conforme o guia de Tony Colicchio (NASA Speed News): 3/3A e 8/8A são sub-curvas e não têm âncora própria (as âncoras 3 e 8 ficam na 3 e na 8). Curvas 5, 9 e 12 sem dica curada; 9 e 10 são as âncoras menos seguras (±40 m). Largada estimada no meio do pit lane do OSM (precisão ~±60 m). Recorde: melhor volta em corrida do Long Circuit (2002–presente), Marco Werner, ALMS 2005, Wikipédia. Altitude não verificada."
+}

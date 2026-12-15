@@ -1,0 +1,151 @@
+{
+  "sources": [
+    "https://www.circuito-estoril.pt/dados-tecnicos/",
+    "https://en.wikipedia.org/wiki/Circuito_do_Estoril",
+    "https://commons.wikimedia.org/wiki/File:Estoril_track_map.svg",
+    "https://www.openstreetmap.org/way/363138868",
+    "https://www.openstreetmap.org/relation/16062257"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Traçado GP",
+      "kind": "ways",
+      "resample": 220,
+      "osm_ids": [
+        363138868,
+        1301620085,
+        1301627161,
+        1301627162,
+        1301627163,
+        38160756,
+        1301627164,
+        363138874,
+        363050358,
+        363138871,
+        363138873,
+        638617010,
+        638617009,
+        1301627165,
+        363138870,
+        363138867,
+        822373472,
+        363138869
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4183,
+      "corners": 13,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:26.711",
+        "driver": "Andy Soucek",
+        "car": "Panoz DP09",
+        "year": 2008
+      },
+      "startFinish": [
+        -9.393198,
+        38.748843
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Curva 1",
+          "lon": -9.395276,
+          "lat": 38.745566
+        },
+        {
+          "number": 2,
+          "name": "Curva 2",
+          "lon": -9.397385,
+          "lat": 38.747232
+        },
+        {
+          "number": 3,
+          "name": "Curva 3",
+          "lon": -9.396447,
+          "lat": 38.74916
+        },
+        {
+          "number": 4,
+          "name": "Curva VIP",
+          "lon": -9.396158,
+          "lat": 38.747228
+        },
+        {
+          "number": 5,
+          "lon": -9.394768,
+          "lat": 38.749631
+        },
+        {
+          "number": 6,
+          "name": "Parabólica Interior",
+          "lon": -9.391328,
+          "lat": 38.753172
+        },
+        {
+          "number": 7,
+          "name": "Orelha",
+          "lon": -9.395343,
+          "lat": 38.750955
+        },
+        {
+          "number": 8,
+          "lon": -9.39612,
+          "lat": 38.75255
+        },
+        {
+          "number": 9,
+          "name": "Gancho",
+          "lon": -9.395082,
+          "lat": 38.753448
+        },
+        {
+          "number": 10,
+          "lon": -9.395552,
+          "lat": 38.753637
+        },
+        {
+          "number": 11,
+          "name": "Esses",
+          "lon": -9.394368,
+          "lat": 38.754277
+        },
+        {
+          "number": 12,
+          "lon": -9.39297,
+          "lat": 38.754162
+        },
+        {
+          "number": 13,
+          "name": "Parabólica Ayrton Senna",
+          "lon": -9.392024,
+          "lat": 38.755248
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:26.711",
+      "driver": "Andy Soucek",
+      "car": "Panoz DP09 (Superleague Formula)",
+      "year": 2008
+    },
+    "history": [
+      "Inaugurado em 1972 e sede do GP de Portugal de F1 de 1984 a 1996.",
+      "Depois da morte de Ayrton Senna em 1994, ganhou uma chicane que levou a volta a 4,360 km; o traçado atual de 4,182 km, com a variante do Gancho, é usado desde 2000.",
+      "O recorde de F1 (1:22.446, David Coulthard, Williams FW16B, 1994) foi feito no traçado de 1994–1999 e não vale para o traçado atual."
+    ],
+    "technicalProfile": {
+      "braking": "Médio — Curva 1 e Curva 9 (Gancho)"
+    },
+    "commonMistakes": [
+      "Acelerar cedo demais na saída da Curva 9 (Gancho).",
+      "Perder velocidade mínima na Parabólica Ayrton Senna."
+    ]
+  },
+  "notes": "A relation 16062257 usada antes é o contorno da área do autódromo (3.918 m), não a pista. A geometria certa são os 18 ways highway=raceway do traçado GP atual (Recta da Meta → Curva 1 … Variante (Gancho) → Esses → Parabólica Ayrton Senna), todos oneway e encadeados pelas pontas, na ordem do sentido de corrida: 4.191 m medidos contra 4.182,72 m oficiais (+0,2%). Ficam de fora a Curva do Tanque (traçado Tanque, 2018), o Triângulo, o Long Lap e o pit lane. Fatos oficiais do site do circuito (dados técnicos): 4.182,72 m na linha central, 13 curvas (4 à esquerda, 9 à direita), sentido horário; a Wikipedia diz 14 curvas, prevaleceu o site oficial. Numeração e nomes pelo mapa do Commons (Estoril track map.svg): 1 Curva 1, 2 Curva 2, 3 Curva 3, 4 Curva VIP, 5 (dobra na Recta Interior), 6 Parabólica Interior, 7 Orelha, 8, 9 Gancho, 10, 11 e 12 Esses (a âncora 11 leva o nome do trecho), 13 Parabólica Ayrton Senna. Lados conferidos: esquerdas em 4, 6, 9 e 12. Largada: o OSM não tem nó de start-finish; a linha foi posta ~410 m antes do ápice da Curva 1, pela posição relativa no mapa do Commons e pelo meio da linha de boxes; precisão estimada ±60 m. Recorde do traçado atual: 1:26.711 de Andy Soucek (Panoz DP09, Superleague Formula, 2008), pela Wikipedia; o 1:14.859 antes no catálogo era de Damon Hill (Williams FW15C, 1993) no traçado de 1972–1993, e não de Coulthard."
+}

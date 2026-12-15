@@ -1,0 +1,229 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Okayama_International_Circuit",
+    "https://ja.wikipedia.org/wiki/岡山国際サーキット",
+    "https://www.okayama-international-circuit.jp/guide/pdf/course.pdf",
+    "https://www.openstreetmap.org/way/177330893"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Full Course",
+      "kind": "way",
+      "osm_id": 177330893,
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Full Course",
+      "lengthM": 3703,
+      "corners": 13,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:14.023",
+        "driver": "Michael Schumacher",
+        "car": "Benetton B194",
+        "year": 1994
+      },
+      "startFinish": [
+        134.21897,
+        34.9151
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "First Corner",
+          "lon": 134.219012,
+          "lat": 34.916448
+        },
+        {
+          "number": 2,
+          "name": "Williams",
+          "lon": 134.221253,
+          "lat": 34.915744
+        },
+        {
+          "number": 3,
+          "name": "Moss S",
+          "lon": 134.222127,
+          "lat": 34.916011
+        },
+        {
+          "number": 4,
+          "name": "Moss S",
+          "lon": 134.222907,
+          "lat": 34.91765
+        },
+        {
+          "number": 5,
+          "name": "Moss S",
+          "lon": 134.222739,
+          "lat": 34.918645
+        },
+        {
+          "number": 6,
+          "name": "Attwood",
+          "lon": 134.223923,
+          "lat": 34.920808
+        },
+        {
+          "number": 7,
+          "name": "Hairpin",
+          "lon": 134.221867,
+          "lat": 34.913488
+        },
+        {
+          "number": 8,
+          "name": "Revolver",
+          "lon": 134.221815,
+          "lat": 34.914821
+        },
+        {
+          "number": 9,
+          "name": "Piper",
+          "lon": 134.220133,
+          "lat": 34.914873
+        },
+        {
+          "number": 10,
+          "name": "Redman",
+          "lon": 134.220588,
+          "lat": 34.912055
+        },
+        {
+          "number": 11,
+          "name": "Hobbs",
+          "lon": 134.221182,
+          "lat": 34.912826
+        },
+        {
+          "number": 12,
+          "name": "Mike Knight",
+          "lon": 134.221402,
+          "lat": 34.91096
+        },
+        {
+          "number": 13,
+          "name": "Last Corner",
+          "lon": 134.219453,
+          "lat": 34.910589
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Okayama International Circuit",
+    "aka": [
+      "Okayama",
+      "TI Circuit Aida",
+      "Aida"
+    ],
+    "countryCode": "JP",
+    "countryNamePt": "Japão",
+    "city": "Mimasaka",
+    "region": "Okayama",
+    "openedYear": 1990,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "F1",
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito compacto e travado nas montanhas do oeste do Japão, que como TI Circuit Aida recebeu o GP do Pacífico de F1 em 1994 e 1995. São 13 curvas de baixa e média, com freadas fortes na curva 1 e no Hairpin no fim da reta oposta.",
+    "history": [
+      "Inaugurado em 18 de novembro de 1990 como TI Circuit Aida, pensado como um circuito de clube para sócios na zona rural de Okayama.",
+      "Sediou o GP do Pacífico de F1 em 1994 e 1995, ambos vencidos por Michael Schumacher com a Benetton; na corrida de 1995 ele garantiu o bicampeonato.",
+      "Em 2005 passou a se chamar Okayama International Circuit. Recebeu o WTCC (2008–2010), a Super Formula e o Super GT, presente no calendário em quase todas as temporadas desde 1999."
+    ],
+    "trivia": [
+      "Várias curvas homenageiam pilotos britânicos: Williams (Jonathan Williams), Moss S (Stirling Moss), Attwood (Richard Attwood), Piper (David Piper), Redman (Brian Redman), Hobbs (David Hobbs) e Mike Knight.",
+      "Redman e Hobbs formam juntas o chamado \"W hairpin\".",
+      "A diferença de altura na volta é de 29 m: o ponto mais baixo é a curva Attwood e o mais alto, a Hobbs.",
+      "O recorde de volta em corrida, 1:14.023, é de Michael Schumacher com a Benetton B194, no GP do Pacífico de 1994."
+    ],
+    "technicalProfile": {
+      "downforce": "Alto: quase toda a volta é de curvas lentas e médias",
+      "braking": "Alto na curva 1 e no Hairpin; médio no resto",
+      "tyreWear": "Moderado, com exigência de tração nas várias saídas de curva lenta",
+      "overtaking": "Difícil; as chances reais são a curva 1 e o Hairpin",
+      "weatherNote": "Clima de montanha do oeste do Japão: verões quentes e úmidos e chuva forte na estação das chuvas."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, quase toda a volta é de 2ª e 3ª marcha: o tempo vem da tração nas saídas, especialmente da Attwood (que abre a reta oposta) e da última curva (que abre a reta dos boxes). Freie reto e forte na curva 1 e no Hairpin.",
+      "f1": "Em fórmula, a pista é apertada para carros grandes; acerte o carro para girar bem nas curvas lentas e priorize a tração. A reta oposta, depois da Attwood, é a única chance de usar a velocidade máxima."
+    },
+    "commonMistakes": [
+      "Frear tarde demais na curva 1, especialmente na largada, onde o pelotão chega embolado.",
+      "Errar a saída da Attwood e perder velocidade em toda a reta oposta até o Hairpin.",
+      "Entrar fundo demais na Redman e chegar desalinhado na Hobbs, a segunda perna do W hairpin."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "First Corner",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da reta dos boxes",
+        "kerbAdvice": "Use a zebra interna à direita no apex, sem cortar demais.",
+        "drivingTip": "Curva lenta à direita logo após a reta principal, palco de toques na largada. Freie reto e aponte tarde para sair bem rumo à Williams."
+      },
+      "6": {
+        "name": "Attwood",
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada média vinda da Moss S",
+        "kerbAdvice": "Aproveite toda a largura na saída, sem passar da zebra externa.",
+        "drivingTip": "Curva à direita no ponto mais baixo da pista, que abre a reta oposta. Sacrifique a entrada para acelerar cedo e reto."
+      },
+      "7": {
+        "name": "Hairpin",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "A freada mais forte da volta, no fim da reta oposta",
+        "kerbAdvice": "Zebra interna à direita no apex.",
+        "drivingTip": "Principal ponto de ultrapassagem. Freie reto, gire o carro no apex tardio e saia alinhado para a Revolver."
+      },
+      "10": {
+        "name": "Redman",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada média depois da Piper",
+        "kerbAdvice": "Zebra interna à esquerda ajuda a girar.",
+        "drivingTip": "Primeira perna do W hairpin, à esquerda. Entre com calma para chegar bem posicionado na Hobbs."
+      },
+      "11": {
+        "name": "Hobbs",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta logo após a Redman",
+        "kerbAdvice": "Zebra interna à direita; cuidado com a saída em subida.",
+        "drivingTip": "Segunda perna do W hairpin, à direita e no ponto mais alto da pista. A tração na saída define a velocidade até a Mike Knight."
+      },
+      "13": {
+        "name": "Last Corner",
+        "apexType": "Geométrico",
+        "gearGt3": "3ª",
+        "gearF1": "3ª–4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque de freio ou redução depois da Mike Knight",
+        "kerbAdvice": "Aproveite a zebra externa na saída para a reta dos boxes.",
+        "drivingTip": "Última curva, à direita. Priorize a saída: ela define a velocidade em toda a reta até a curva 1."
+      }
+    }
+  },
+  "notes": "Laço OSM (way 177330893) mede 3.700 m (−0,1%). Numeração e nomes das 13 curvas do mapa oficial do circuito (course.pdf, 2025). A divisão das curvas 2 a 5 (Williams e Moss S) sobre a geometria é aproximada: a Williams e a primeira perna da Moss S formam uma esquerda longa no OSM. Largada estimada pela posição da torre de controle e pelas distâncias de setor do mapa oficial (±80 m). Recorde de corrida da Wikipedia (Schumacher, 1994). Só iRacing marcado como simulador; não conferi outros."
+}

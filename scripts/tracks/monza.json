@@ -1,0 +1,111 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Monza_Circuit",
+    "https://en.wikipedia.org/wiki/2025_Italian_Grand_Prix",
+    "https://airaceengineer.com/circuits/monza"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5793,
+      "corners": 11,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:20.901",
+        "driver": "Lando Norris",
+        "car": "McLaren MCL39",
+        "year": 2025
+      },
+      "startFinish": [
+        9.280694,
+        45.61537
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Variante del Rettifilo",
+          "lon": 9.281895,
+          "lat": 45.624458
+        },
+        {
+          "number": 2,
+          "name": "Variante del Rettifilo",
+          "lon": 9.282372,
+          "lat": 45.624529
+        },
+        {
+          "number": 3,
+          "name": "Curva Biassono (Curva Grande)",
+          "lon": 9.282927,
+          "lat": 45.628676
+        },
+        {
+          "number": 4,
+          "name": "Variante della Roggia",
+          "lon": 9.291307,
+          "lat": 45.630162
+        },
+        {
+          "number": 5,
+          "name": "Variante della Roggia",
+          "lon": 9.291725,
+          "lat": 45.630569
+        },
+        {
+          "number": 6,
+          "name": "Lesmo 1",
+          "lon": 9.29567,
+          "lat": 45.631361
+        },
+        {
+          "number": 7,
+          "name": "Lesmo 2",
+          "lon": 9.296843,
+          "lat": 45.628529
+        },
+        {
+          "number": 8,
+          "name": "Variante Ascari",
+          "lon": 9.285915,
+          "lat": 45.622712
+        },
+        {
+          "number": 9,
+          "name": "Variante Ascari",
+          "lon": 9.285746,
+          "lat": 45.621663
+        },
+        {
+          "number": 10,
+          "name": "Variante Ascari",
+          "lon": 9.285116,
+          "lat": 45.621221
+        },
+        {
+          "number": 11,
+          "name": "Curva Parabolica (Curva Alboreto)",
+          "lon": 9.283561,
+          "lat": 45.612222
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:20.901",
+      "driver": "Lando Norris",
+      "car": "McLaren MCL39",
+      "year": 2025
+    },
+    "history": [
+      "Construído em 1922 dentro do Parque Real de Monza, foi o quarto autódromo do mundo feito especialmente para corridas (depois de Aspendale, Brooklands e Indianápolis) e é o mais antigo da Europa continental.",
+      "Recebeu todas as temporadas da Fórmula 1 desde 1950, exceto 1980 (quando a prova foi para Imola).",
+      "Seu antigo anel oval de alta inclinação ainda existe ao lado da pista moderna e já apareceu em vários simuladores históricos."
+    ],
+    "cornersOverride": {
+      "4": {
+        "drivingTip": "Mudança rápida esquerda-direita. Um toque excessivo na zebra da primeira perna desequilibra o carro para a segunda."
+      }
+    }
+  },
+  "notes": "Recorde atualizado: Barrichello 1:21.046 (2004) → Norris 1:20.901 (GP da Itália de 2025, volta mais rápida em corrida). O 1:18.792 de Verstappen em 2025 é de classificação e não conta. History: troquei 'construído em 110 dias' e 'terceiro mais antigo ainda em operação' (não confirmados) pela formulação da Wikipedia. Não verificado: '75% da volta com acelerador a 100%'. Reparo das curvas (track-atlas): os 11 pontos estavam deslocados (Curva Grande e Lesmo 2 com o lado trocado). Largada: Monza tem linhas de largada e chegada separadas; o OSM não marca nenhuma. Usei a linha de chegada estimada pelo mapa da Wikipedia (Monza track map.svg, proporção ao longo da reta), precisão ~50 m; a de largada fica ~320 m adiante. Âncoras casadas com o mapa numerado (lados 1D 2E 3D 4E 5D 6D 7D 8E 9D 10E 11D). A Roggia mede esquerda-direita na geometria (a dica curada dizia direita-esquerda; corrigida em editorial)."
+}

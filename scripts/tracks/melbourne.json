@@ -1,0 +1,102 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
+    "https://airaceengineer.com/circuits/f1-albert-park-circuit?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5278,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:19.813",
+        "driver": "Charles Leclerc",
+        "car": "Ferrari SF-24",
+        "year": 2024
+      },
+      "startFinish": [
+        144.9689843,
+        -37.8500562
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 144.966007,
+          "lat": -37.847655
+        },
+        {
+          "number": 2,
+          "lon": 144.96623,
+          "lat": -37.846683
+        },
+        {
+          "number": 3,
+          "lon": 144.962157,
+          "lat": -37.842176
+        },
+        {
+          "number": 4,
+          "lon": 144.96368,
+          "lat": -37.841798
+        },
+        {
+          "number": 5,
+          "lon": 144.96377,
+          "lat": -37.839808
+        },
+        {
+          "number": 6,
+          "lon": 144.967811,
+          "lat": -37.837987
+        },
+        {
+          "number": 7,
+          "lon": 144.968461,
+          "lat": -37.838343
+        },
+        {
+          "number": 8,
+          "lon": 144.970848,
+          "lat": -37.839025
+        },
+        {
+          "number": 9,
+          "lon": 144.973411,
+          "lat": -37.848134
+        },
+        {
+          "number": 10,
+          "lon": 144.974849,
+          "lat": -37.848053
+        },
+        {
+          "number": 11,
+          "lon": 144.978508,
+          "lat": -37.853396
+        },
+        {
+          "number": 12,
+          "lon": 144.975902,
+          "lat": -37.853892
+        },
+        {
+          "number": 13,
+          "lon": 144.974167,
+          "lat": -37.852069
+        },
+        {
+          "number": 14,
+          "lon": 144.97281,
+          "lat": -37.85288
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Palco tradicional de abertura (ou início de temporada) da F1 desde 1996, sucedendo Adelaide.",
+      "Na reforma para 2022 a lenta chicane das antigas curvas 9 e 10 foi eliminada, criando um longo trecho de pé embaixo; a curva 13 foi redesenhada, as curvas 1, 3, 6 e 15 alargadas e o pit lane ampliado."
+    ]
+  },
+  "notes": "Corrigido: o histórico dizia que um 'hairpin' na T9/T10 foi trocado por uma chicane; na verdade a chicane lenta T9/T10 foi removida (Wikipedia). A 'sequência ultra-rápida T9/T10' do resumo está certa na numeração nova (antigas T11/T12). Não verificado: '>260 km/h na T9–T10'. Reparo da geometria do track-atlas: os pontos de curva do atlas estavam fora das curvas reais (6 de 14 com o lado certo). Agora: largada no nó OSM 9123374386 (raceway=start-finish, a <1 m da linha), sentido horário (confere), 14 âncoras na numeração oficial do traçado de 2022 casadas pela curvatura (D-E-D-E-D-D-E-D-E-D-D-D-E-D); o trecho ondulado onde ficava a antiga chicane 9/10 ficou sem curva, como no mapa oficial. A curva 8 é um arco longo: âncora no meio do arco, ±20 m."
+}

@@ -1,0 +1,125 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fuji_Speedway",
+    "https://airaceengineer.com/circuits/fuji?lang=en",
+    "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A4"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4563,
+      "corners": 16,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:18.426",
+        "driver": "Felipe Massa",
+        "car": "Ferrari F2008",
+        "year": 2008
+      },
+      "startFinish": [
+        138.927423,
+        35.372405
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "TGR Corner",
+          "lon": 138.9336169,
+          "lat": 35.3763352
+        },
+        {
+          "number": 2,
+          "lon": 138.9336126,
+          "lat": 35.3749814
+        },
+        {
+          "number": 3,
+          "name": "Coca-Cola Corner",
+          "lon": 138.9309627,
+          "lat": 35.3721584
+        },
+        {
+          "number": 4,
+          "name": "100R",
+          "lon": 138.9315063,
+          "lat": 35.3697157
+        },
+        {
+          "number": 5,
+          "name": "100R",
+          "lon": 138.9297796,
+          "lat": 35.3691659
+        },
+        {
+          "number": 6,
+          "name": "Hairpin Corner (75R)",
+          "lon": 138.9281249,
+          "lat": 35.3706199
+        },
+        {
+          "number": 7,
+          "lon": 138.9275682,
+          "lat": 35.3699973
+        },
+        {
+          "number": 8,
+          "lon": 138.9276088,
+          "lat": 35.3679315
+        },
+        {
+          "number": 9,
+          "name": "300R",
+          "lon": 138.9265134,
+          "lat": 35.3662151
+        },
+        {
+          "number": 10,
+          "name": "Dunlop Corner",
+          "lon": 138.9239257,
+          "lat": 35.3647278
+        },
+        {
+          "number": 11,
+          "lon": 138.9237295,
+          "lat": 35.3652658
+        },
+        {
+          "number": 12,
+          "lon": 138.922929,
+          "lat": 35.3652471
+        },
+        {
+          "number": 13,
+          "name": "GR Supra Corner",
+          "lon": 138.921626,
+          "lat": 35.3661153
+        },
+        {
+          "number": 14,
+          "name": "Netz Corner",
+          "lon": 138.9228754,
+          "lat": 35.3671153
+        },
+        {
+          "number": 15,
+          "name": "Netz Corner",
+          "lon": 138.9224637,
+          "lat": 35.3680594
+        },
+        {
+          "number": 16,
+          "name": "Panasonic Corner",
+          "lon": 138.9200002,
+          "lat": 35.3673045
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "openedYear": 1966,
+    "history": [
+      "Concluído em dezembro de 1965 e aberto em janeiro de 1966, sediou o histórico GP do Japão de 1976 sob chuva torrencial — a primeira corrida de F1 no país. Entre 2003 e 2005 foi reformulado com projeto de Hermann Tilke.",
+      "Hoje é casa das 6 Horas de Fuji do WEC e do Super GT."
+    ]
+  },
+  "notes": "openedYear corrigido de 1965 para 1966: a pista ficou pronta em dez/1965 e abriu em 3/1/1966 (Wikipedia em inglês e japonês). Reforma de Tilke foi 2003-2005, não 'anos 2000' genérico. Extensão oficial 4.563 m (o desenho mede 4.549 m, diferença de 0,3%). Nomes das curvas (100R em 4 e 5, 300R, Dunlop, GR Supra, Netz em 14 e 15, Panasonic) não foram conferidos com numeração em fonte. Reta de 1.475 m conferida (airaceengineer). Reparo de curvas (dez/2026): os pontos de curva do track-atlas ficavam 50-90 m depois do ápice (vários já na reta seguinte). Âncoras nos picos de curvatura da linha do atlas, casadas na ordem e no lado com o mapa numerado de 16 curvas do airaceengineer. Nomes das curvas vêm do track-atlas (não conferidos em fonte oficial). Largada: ponto start_finish do atlas na reta principal (o OSM não tem nó de largada; o mapa do airaceengineer marca ~40 m antes), precisão ~±50 m. 100R (4-5) e 7 são curvas longas e suaves: ápice aproximado."
+}

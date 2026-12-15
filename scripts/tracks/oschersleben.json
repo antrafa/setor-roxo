@@ -1,0 +1,240 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Motorsport_Arena_Oschersleben",
+    "https://www.iracing.com/?p=261957",
+    "https://commons.wikimedia.org/wiki/File:Motorsport_Arena_Oschersleben.svg",
+    "https://commons.wikimedia.org/wiki/File:Motorsport_Arena_Oschersleben_(de).svg",
+    "https://www.openstreetmap.org/relation/8635829"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix",
+      "kind": "ways",
+      "osm_ids": [
+        89251023,
+        299890015,
+        299890017,
+        299890024,
+        299890025,
+        299890030,
+        300009191,
+        300009193
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Grand Prix",
+      "lengthM": 3696,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:18.846",
+        "driver": "Sergey Afanasyev",
+        "car": "Lola B05/52",
+        "year": 2011
+      },
+      "startFinish": [
+        11.27983,
+        52.02699
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 11.274005,
+          "lat": 52.028303
+        },
+        {
+          "number": 2,
+          "name": "Hotel",
+          "lon": 11.272452,
+          "lat": 52.028815
+        },
+        {
+          "number": 3,
+          "name": "Hasseröder",
+          "lon": 11.277759,
+          "lat": 52.028984
+        },
+        {
+          "number": 4,
+          "name": "Triple",
+          "lon": 11.272444,
+          "lat": 52.030019
+        },
+        {
+          "number": 5,
+          "name": "Triple",
+          "lon": 11.271046,
+          "lat": 52.029478
+        },
+        {
+          "number": 6,
+          "name": "Triple",
+          "lon": 11.270791,
+          "lat": 52.028636
+        },
+        {
+          "number": 7,
+          "lon": 11.270057,
+          "lat": 52.027765
+        },
+        {
+          "number": 8,
+          "name": "McDonald's",
+          "lon": 11.269731,
+          "lat": 52.029589
+        },
+        {
+          "number": 9,
+          "name": "McDonald's",
+          "lon": 11.270187,
+          "lat": 52.029871
+        },
+        {
+          "number": 10,
+          "lon": 11.270618,
+          "lat": 52.030608
+        },
+        {
+          "number": 11,
+          "name": "Shell",
+          "lon": 11.279431,
+          "lat": 52.029576
+        },
+        {
+          "number": 12,
+          "name": "Amman",
+          "lon": 11.280029,
+          "lat": 52.028758
+        },
+        {
+          "number": 13,
+          "name": "Bauer",
+          "lon": 11.283777,
+          "lat": 52.028256
+        },
+        {
+          "number": 14,
+          "name": "Zeppelin",
+          "lon": 11.284235,
+          "lat": 52.026395
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Motorsport Arena Oschersleben",
+    "aka": [
+      "Oschersleben",
+      "Motopark Oschersleben"
+    ],
+    "countryCode": "DE",
+    "countryNamePt": "Alemanha",
+    "city": "Oschersleben",
+    "region": "Saxônia-Anhalt",
+    "openedYear": 1997,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3",
+      "Endurance"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito plano e compacto perto de Magdeburgo, inaugurado em 1997. Uma reta longa termina numa freada para a esquerda em 90°, seguida por um miolo travado de curvas médias; ultrapassar é difícil, e a qualificação pesa muito.",
+    "history": [
+      "Inaugurado em 25 de julho de 1997 como Motopark Oschersleben, descrito como o quarto autódromo permanente aberto na Alemanha.",
+      "Recebeu FIA GT, DTM, o Campeonato Europeu e depois o Mundial de Carros de Turismo (WTCC, de 2005 a 2011), o Mundial de Superbike (2000–2004) e as 8 Horas do Mundial de Endurance de motos.",
+      "Em 2007 a primeira curva deixou de ser um arco aberto e virou uma freada forte à esquerda em 90°, o formato usado até hoje. O DTM voltou ao circuito em 2023."
+    ],
+    "trivia": [
+      "O traçado é quase todo plano: a dificuldade vem das curvas de raio variável e da tração na saída, não do relevo.",
+      "A chicane McDonald's, que leva à reta oposta, permite linhas diferentes de entrada e saída.",
+      "O recorde de volta em corrida, 1:18.846, é de Sergey Afanasyev com um Lola B05/52 da Auto GP, em 2011.",
+      "Existe uma variante para motos que troca a curva 1 fechada por uma versão mais suave, por segurança."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: o miolo de curvas médias pesa mais que a reta",
+      "braking": "Alto na curva 1, moderado no resto da volta",
+      "tyreWear": "Moderado, maior no dianteiro esquerdo por causa da Hotel e da sequência Triple",
+      "overtaking": "Difícil; a melhor chance é a freada da curva 1",
+      "weatherNote": "Planície aberta do norte da Alemanha: vento lateral e chuva frequentes."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a curva 1 é a freada mais forte e a mais disputada na largada; não perca a saída da Hotel, que é longa e leva ao miolo. Na sequência Triple, mantenha o carro fluido e use pouco volante.",
+      "f1": "Em fórmula, a volta é de curvas médias quase sem respiro; ajuste o carro para frente precisa na Triple e tração na saída da Zeppelin, que define a velocidade na reta principal."
+    },
+    "commonMistakes": [
+      "Frear tarde na curva 1 na largada e levar outros carros junto: é o ponto de acidentes mais comum.",
+      "Acelerar cedo demais na saída da curva 1 e escorregar na Hotel, que vem logo em seguida.",
+      "Sair largo na Zeppelin e perder velocidade em toda a reta principal."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva 1",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "A freada mais forte da volta, no fim da reta principal",
+        "kerbAdvice": "Use a zebra interna à esquerda sem exagero; a saída leva direto para a Hotel.",
+        "drivingTip": "Curva à esquerda em 90°, refeita em 2007. Freie reto, aponte tarde e não acelere antes de o carro estar pronto para a Hotel."
+      },
+      "2": {
+        "name": "Hotel",
+        "apexType": "Duplo",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada nova: só modulação de acelerador vindo da curva 1",
+        "kerbAdvice": "Aproveite a zebra externa da saída sem sair da pista.",
+        "drivingTip": "Curva longa à direita que muda de raio. Paciência no acelerador até ver a saída."
+      },
+      "3": {
+        "name": "Hasseröder",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte no fim da reta curta depois da Hotel",
+        "kerbAdvice": "Zebra interna à esquerda ajuda a girar o carro.",
+        "drivingTip": "Grampo à esquerda. Entre por fora, aponte tarde e saia alinhado para a sequência Triple."
+      },
+      "4": {
+        "name": "Triple",
+        "apexType": "Geométrico",
+        "gearGt3": "4ª",
+        "gearF1": "5ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Alívio ou toque curto de freio na entrada da sequência",
+        "kerbAdvice": "Linha suave, sem pular nas zebras internas.",
+        "drivingTip": "Sequência de três curvas à esquerda encadeadas. Mantenha o carro apoiado e use pouco volante para não perder velocidade até a curva 7."
+      },
+      "8": {
+        "name": "McDonald's",
+        "apexType": "Geométrico",
+        "gearGt3": "3ª",
+        "gearF1": "3ª–4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada média antes da perna direita da chicane",
+        "kerbAdvice": "A zebra interna pode ser usada; há mais de uma linha possível.",
+        "drivingTip": "Chicane direita-esquerda que leva à reta oposta. Priorize a saída: é dela que depende a velocidade até a Shell."
+      },
+      "14": {
+        "name": "Zeppelin",
+        "apexType": "Tardio",
+        "gearGt3": "3ª",
+        "gearF1": "3ª–4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada média depois da Bauer",
+        "kerbAdvice": "Evite a zebra externa da saída, que joga o carro para a grama.",
+        "drivingTip": "Última curva, à direita, que abre a reta principal. Apex tardio e tração máxima: cada km/h aqui vale até a curva 1."
+      }
+    }
+  },
+  "notes": "Laço montado pelos 8 ways oneway da relation 8635829 (a relation também tem as variantes 'Variante', que ficaram de fora); mede 3.664 m (−0,9%). Extensão oficial: 3.696 m (Wikipedia, iRacing); algumas fontes alemãs citam 3.667 m. NÃO achei mapa oficial numerado: as 14 curvas foram numeradas pela geometria (três esquerdas da Triple como 4–6, McDonald's como 8–9), o que bate com a contagem de 14 citada por várias fontes, mas a numeração exata não foi confirmada. Nomes (Hotel, Hasseröder, Triple, McDonald's, Shell, Amman, Bauer, Zeppelin) vêm dos mapas da Wikimedia Commons, que são de 2000; patrocinadores podem ter renomeado curvas. Sentido horário confirmado pelo oneway do OSM e pelo mapa (de). Largada pela posição da linha no mapa da Commons (±60 m)."
+}

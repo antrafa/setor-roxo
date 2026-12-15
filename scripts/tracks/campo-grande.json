@@ -1,0 +1,207 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_Orlando_Moura",
+    "https://pt.wikipedia.org/wiki/Autódromo_Internacional_Orlando_Moura",
+    "https://commons.wikimedia.org/wiki/File:Autódromo_Internacional_Orlando_Moura_track_map.svg",
+    "https://www.openstreetmap.org/way/247366460",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (imagem de satélite, posição dos boxes)"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Completo",
+      "kind": "ways",
+      "osm_ids": [
+        247366460,
+        247366459,
+        247366457,
+        247366480,
+        247366494,
+        247366475,
+        247366456,
+        247366477,
+        240032772,
+        247366478,
+        247366484,
+        247366463,
+        247366479
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito Completo",
+      "lengthM": 3533,
+      "corners": 10,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:18.090",
+        "driver": "Pedro Piquet",
+        "car": "Dallara F309",
+        "year": 2015
+      },
+      "startFinish": [
+        -54.466041,
+        -20.475886
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -54.46656,
+          "lat": -20.472998
+        },
+        {
+          "number": 2,
+          "lon": -54.465564,
+          "lat": -20.475278
+        },
+        {
+          "number": 3,
+          "lon": -54.463799,
+          "lat": -20.474642
+        },
+        {
+          "number": 4,
+          "lon": -54.464724,
+          "lat": -20.473366
+        },
+        {
+          "number": 5,
+          "lon": -54.467572,
+          "lat": -20.471904
+        },
+        {
+          "number": 6,
+          "lon": -54.463333,
+          "lat": -20.479701
+        },
+        {
+          "number": 7,
+          "lon": -54.46407,
+          "lat": -20.477732
+        },
+        {
+          "number": 8,
+          "lon": -54.463943,
+          "lat": -20.478813
+        },
+        {
+          "number": 9,
+          "lon": -54.465027,
+          "lat": -20.479177
+        },
+        {
+          "number": 10,
+          "lon": -54.465176,
+          "lat": -20.478479
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Autódromo Internacional Orlando Moura (Campo Grande)",
+    "aka": [
+      "Campo Grande",
+      "Orlando Moura"
+    ],
+    "countryCode": "BR",
+    "countryNamePt": "Brasil",
+    "city": "Campo Grande",
+    "region": "MS",
+    "openedYear": 2001,
+    "elevationM": 596,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "Stock Car",
+      "GT3"
+    ],
+    "simulators": [
+      "AMS2"
+    ],
+    "summary": "Autódromo sul-mato-grossense de 3,533 km e 10 curvas no sentido anti-horário: duas retas longas e quase paralelas, um grampo logo depois da largada e um miolo de grampos no extremo sul da pista.",
+    "history": [
+      "Inaugurado em 5 de agosto de 2001 com a 6ª etapa da Fórmula Truck, em Campo Grande (MS).",
+      "O traçado original tinha 3,443 km; desde 2009 o circuito completo usa um grampo mais aberto na T7 e mede 3,533 km.",
+      "Recebeu Stock Car, F3 Sul-Americana, F3 Brasil, GT Brasil, NASCAR Brasil e Copa Truck."
+    ],
+    "trivia": [
+      "Quase todas as curvas são à esquerda: só a T1, a T8 e a T9 viram para a direita.",
+      "A reta oposta, entre a T5 e a T6, tem cerca de 1 km e é a mais longa da pista.",
+      "O recorde de volta é de Pedro Piquet, 1min18s090 com um F3 na temporada 2015."
+    ],
+    "technicalProfile": {
+      "downforce": "Baixo-médio (duas retas longas; as curvas são grampos de baixa)",
+      "braking": "Alto — freadas fortes na T1 e na T6, no fim das duas retas",
+      "tyreWear": "Médio, mais nos pneus direitos pelas curvas à esquerda",
+      "overtaking": "Na T1 e na T6, com vácuo das retas; também na T7",
+      "weatherNote": "Cerrado: calor forte e asfalto quente na maior parte do ano; temporais de verão à tarde."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a pista se resume a freadas e saídas: freie forte e reto na T1 e na T6 e trabalhe a tração na saída da T5 e da T10, que abrem as retas.",
+      "f1": "Com fórmulas, a pouca curva rápida pede asa baixa; o carro fica leve nos grampos, então tração e estabilidade na freada mandam."
+    },
+    "commonMistakes": [
+      "Frear tarde no grampo da T1, logo depois da largada, e sair largo para a T2.",
+      "Sair mal da T5 e perder tempo em toda a reta oposta, de cerca de 1 km.",
+      "Atrasar a freada da T6 no fim da reta oposta e comprometer a entrada da T7."
+    ],
+    "cornersOverride": {
+      "1": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da reta principal.",
+        "kerbAdvice": "Zebra interna à direita no ápice; cuidado na saída.",
+        "drivingTip": "Grampo de 180° à direita. Ponto de ultrapassagem na largada e na relargada; atrase o ápice para sair alinhado rumo à T2."
+      },
+      "5": {
+        "apexType": "Tardio",
+        "gearGt3": "3ª",
+        "gearF1": "3ª–4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada moderada no fim do trecho que desce da T4.",
+        "kerbAdvice": "Use toda a zebra de saída.",
+        "drivingTip": "Curva à esquerda que abre a reta oposta, a mais longa da pista: saia bem e alinhado."
+      },
+      "6": {
+        "apexType": "Tardio",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da reta oposta, de cerca de 1 km.",
+        "kerbAdvice": "Zebra interna à esquerda ajuda a fechar.",
+        "drivingTip": "Segundo ponto de ultrapassagem. Freie reto e posicione o carro para o grampo da T7, que vem logo depois."
+      },
+      "7": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta logo depois da T6.",
+        "kerbAdvice": "Evite a zebra interna alta no grampo.",
+        "drivingTip": "Grampo à esquerda do circuito completo, mais aberto que o do traçado original. Sacrifique a entrada para sair bem para a T8."
+      },
+      "9": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta depois da T8.",
+        "kerbAdvice": "Zebra interna à direita curta.",
+        "drivingTip": "Fim do miolo à direita (T8–T9); a saída leva à T10 e à reta principal."
+      },
+      "10": {
+        "apexType": "Precoce",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "4ª–5ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem freada.",
+        "kerbAdvice": "Use toda a zebra de saída.",
+        "drivingTip": "Leve curva à esquerda que abre a reta principal: a saída se carrega até a T1."
+      }
+    }
+  },
+  "notes": "Traçado gp = Circuito Completo (2009–presente) da Wikipédia en: 3.533 m, 10 curvas, recorde 1:18.090 de Pedro Piquet (F3 2015). O mapa do Commons mostra o traçado original (3,43 km) em preto e o grampo aberto da T7 em cinza; o OSM desenha o grampo aberto (ways 247366457 + 247366480) e mede 3.507 m (−0,7%). O grampo fechado do original existe no OSM (way 247366453), mas liga no meio de outro way e o gerador não consegue usá-lo — por isso o traçado original não foi incluído. Sentido anti-horário pela Wikipédia pt e pela seta do mapa do Commons; numeração das 10 curvas casada em ordem e lado com o mapa (T4 é uma curva leve à esquerda). Largada estimada perto da torre no fim norte dos boxes, vista no satélite, e coerente com a bandeira do mapa (precisão ~±40 m). Nomes oficiais das curvas não encontrados. Quem foi Orlando Moura não foi verificado. Altitude 596 m pelo SRTM. Marchas de GT3 e F1 nas dicas são estimativas pelo raio medido na geometria (nenhum F1 correu aqui); pontos de frenagem descrevem a posição na volta, sem placa de distância."
+}

@@ -1,0 +1,127 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mugello_Circuit",
+    "https://sport.sky.it/motogp/gp-mugello-curve-nomi",
+    "https://airaceengineer.com/circuits/autodromo-internazionale-del-mugello-grand-prix-iracing?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5245,
+      "corners": 15,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:18.833",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes W11",
+        "year": 2020
+      },
+      "startFinish": [
+        11.371599,
+        43.997778
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "San Donato",
+          "lon": 11.375888,
+          "lat": 44.003242
+        },
+        {
+          "number": 2,
+          "name": "Luco",
+          "lon": 11.376122,
+          "lat": 44.001336
+        },
+        {
+          "number": 3,
+          "name": "Poggio Secco",
+          "lon": 11.377297,
+          "lat": 44.000374
+        },
+        {
+          "number": 4,
+          "name": "Materassi",
+          "lon": 11.374798,
+          "lat": 43.997449
+        },
+        {
+          "number": 5,
+          "name": "Borgo San Lorenzo",
+          "lon": 11.375201,
+          "lat": 43.996541
+        },
+        {
+          "number": 6,
+          "name": "Casanova",
+          "lon": 11.372611,
+          "lat": 43.994163
+        },
+        {
+          "number": 7,
+          "name": "Savelli",
+          "lon": 11.370598,
+          "lat": 43.993967
+        },
+        {
+          "number": 8,
+          "name": "Arrabbiata 1",
+          "lon": 11.368817,
+          "lat": 43.991667
+        },
+        {
+          "number": 9,
+          "name": "Arrabbiata 2",
+          "lon": 11.365833,
+          "lat": 43.99253
+        },
+        {
+          "number": 10,
+          "name": "Scarperia",
+          "lon": 11.366681,
+          "lat": 43.995636
+        },
+        {
+          "number": 11,
+          "name": "Palagio",
+          "lon": 11.368242,
+          "lat": 43.995903
+        },
+        {
+          "number": 12,
+          "name": "Correntaio",
+          "lon": 11.370593,
+          "lat": 43.99925
+        },
+        {
+          "number": 13,
+          "name": "Biondetti 1",
+          "lon": 11.369894,
+          "lat": 43.997402
+        },
+        {
+          "number": 14,
+          "name": "Biondetti 2",
+          "lon": 11.369784,
+          "lat": 43.996487
+        },
+        {
+          "number": 15,
+          "name": "Bucine",
+          "lon": 11.36699,
+          "lat": 43.992537
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "cornersOverride": {
+      "6": {
+        "name": "Casanova"
+      },
+      "7": {
+        "name": "Savelli"
+      }
+    }
+  },
+  "notes": "Corrigido: curvas 6 e 7 apareciam ambas como 'Casanova-Savelli'; são Casanova (6) e Savelli (7). Sentido horário confirmado só pela geometria (fontes consultadas não dizem). Não verificado: 'Arrabbiata 1 e 2 em subida cega' (fonte só confirma a crista na Arrabbiata 2). Reparo das curvas (dez/2026): posições do track-atlas estavam certas, mas o lado vinha trocado em 7 das 15. Largada e âncoras projetadas do mapa numerado do AI Race Engineer (traçado iRacing GP, ajuste de 8 m em média); lados calculados pela curvatura batem com a fonte (9 direitas, 6 esquerdas; Bucine é esquerda). Nomes das curvas mantidos do track-atlas, com 6 Casanova e 7 Savelli. Precisão da largada: ~10 m."
+}

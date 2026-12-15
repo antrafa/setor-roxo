@@ -1,0 +1,200 @@
+{
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Autódromo_Internacional_de_Curitiba",
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_de_Curitiba",
+    "https://commons.wikimedia.org/wiki/File:Autódromo_Curitiba.svg",
+    "https://www.openstreetmap.org/way/32346628",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (imagem de satélite, conferência da posição dos boxes)"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Misto",
+      "kind": "way",
+      "osm_id": 32346628
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito Misto (Circuito Raul Boesel)",
+      "lengthM": 3695,
+      "corners": 12,
+      "direction": "clockwise",
+      "startFinish": [
+        -49.195932,
+        -25.447319
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "S de Baixa",
+          "lon": -49.193192,
+          "lat": -25.453914
+        },
+        {
+          "number": 2,
+          "lon": -49.193609,
+          "lat": -25.454199
+        },
+        {
+          "number": 3,
+          "lon": -49.193905,
+          "lat": -25.4547
+        },
+        {
+          "number": 4,
+          "lon": -49.194527,
+          "lat": -25.454684
+        },
+        {
+          "number": 5,
+          "name": "Junção",
+          "lon": -49.197267,
+          "lat": -25.449323
+        },
+        {
+          "number": 6,
+          "lon": -49.195858,
+          "lat": -25.450055
+        },
+        {
+          "number": 7,
+          "lon": -49.195662,
+          "lat": -25.452173
+        },
+        {
+          "number": 8,
+          "name": "Pinheirinho",
+          "lon": -49.195348,
+          "lat": -25.45282
+        },
+        {
+          "number": 9,
+          "lon": -49.195036,
+          "lat": -25.45291
+        },
+        {
+          "number": 10,
+          "lon": -49.196344,
+          "lat": -25.449074
+        },
+        {
+          "number": 11,
+          "lon": -49.197913,
+          "lat": -25.448597
+        },
+        {
+          "number": 12,
+          "name": "Vitória",
+          "lon": -49.198427,
+          "lat": -25.445322
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Autódromo Internacional de Curitiba",
+    "aka": [
+      "Curitiba",
+      "AIC",
+      "Circuito Raul Boesel",
+      "Pinhais"
+    ],
+    "countryCode": "BR",
+    "countryNamePt": "Brasil",
+    "city": "Pinhais",
+    "region": "PR",
+    "openedYear": 1966,
+    "elevationM": 880,
+    "trackType": "Autódromo permanente (desativado em 2022)",
+    "difficulty": "Intermediário",
+    "categories": [
+      "Stock Car",
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "AMS2"
+    ],
+    "summary": "Clássico paranaense de 3,695 km, plano e veloz: uma reta de cerca de 1 km termina no S de Baixa, o miolo travado vai da Junção ao Pinheirinho e a Curva da Vitória devolve o carro à reta. Fechou em 2022, mas segue vivo no Automobilista 2.",
+    "history": [
+      "Inaugurado em 16 de outubro de 1966 em Pinhais, na região metropolitana de Curitiba, nasceu como um oval de 2,7 km com três curvas, percorrido no sentido anti-horário.",
+      "O circuito misto de 3,695 km recebeu a Stock Car entre 1980 e 2021, a Fórmula Truck, a F3 Sul-Americana e, de 2006 a 2012, a etapa brasileira do Mundial de Carros de Turismo (WTCC).",
+      "O terreno foi vendido no fim de 2021 para um empreendimento imobiliário; a demolição de parte da Curva da Vitória começou em 17 de dezembro de 2021, foi suspensa na Justiça, e o autódromo encerrou as atividades em 12 de janeiro de 2022."
+    ],
+    "trivia": [
+      "O desnível máximo do traçado é de apenas 4 metros: é um dos autódromos mais planos do Brasil.",
+      "A reta principal tem perto de 1 km (980 m pela Wikipédia), e o vácuo levava o pelotão lado a lado até a freada do S de Baixa.",
+      "Além do misto, o autódromo tinha um semi-oval de 2,55 km com cinco curvas.",
+      "Recebeu a Corrida do Milhão da Stock Car em 2017."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-baixo (reta de quase 1 km pede velocidade final; o miolo é curto)",
+      "braking": "Alto — freada mais forte da volta no S de Baixa, no fim da reta, e outra boa na Junção",
+      "tyreWear": "Médio, concentrado nos pneus esquerdos por causa das várias curvas à direita",
+      "overtaking": "Bom no S de Baixa (T1) com vácuo da reta e na freada da Junção (T5)",
+      "weatherNote": "Clima de Curitiba: frio e chuva frequentes; pista plana acumula água nas zebras do miolo."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a volta se ganha na saída da Vitória e na freada do S de Baixa. No miolo, sacrifique a entrada do Pinheirinho para sair alinhado na T10 e carregar velocidade até a reta.",
+      "f1": "Com fórmulas, a reta de quase 1 km pede asa baixa; o carro fica arisco no S de Baixa e no Pinheirinho, onde a tração na saída vale mais que a velocidade de entrada."
+    },
+    "commonMistakes": [
+      "Frear tarde demais no fim da reta e passar reto no S de Baixa, perdendo a linha da T2 e da T3.",
+      "Entrar rápido no Pinheirinho e não conseguir apontar para o segundo raio (T9).",
+      "Abrir demais na Vitória e perder velocidade em toda a reta principal."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "S de Baixa",
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada mais forte da volta, em linha reta no fim da reta de quase 1 km.",
+        "kerbAdvice": "Use a zebra interna à direita sem exagero para não desequilibrar o carro antes da T2.",
+        "drivingTip": "Primeira perna do S de Baixa. Termine a freada com o carro reto e aponte cedo o suficiente para estar posicionado para a T2 à esquerda."
+      },
+      "3": {
+        "apexType": "Tardio",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem nova freada forte: ajuste de velocidade herdado da T1–T2.",
+        "kerbAdvice": "Zebra de saída ajuda a abrir para a T4.",
+        "drivingTip": "Saída do S de Baixa. A T3 e a T4 formam uma curva longa à direita: priorize a saída para a reta que leva à Junção."
+      },
+      "5": {
+        "name": "Junção",
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da reta de cerca de 700 m que vem do S de Baixa.",
+        "kerbAdvice": "Evite a zebra interna alta na entrada do miolo.",
+        "drivingTip": "Entrada do miolo, feita em dois tempos à direita. Ponto clássico de ultrapassagem por dentro; atrase o ápice para sair bem para a T6."
+      },
+      "8": {
+        "name": "Pinheirinho",
+        "apexType": "Duplo",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta no fim da descida do miolo.",
+        "kerbAdvice": "Abrace a zebra interna à esquerda no segundo ápice, sem pular nela.",
+        "drivingTip": "Curva mais técnica da pista, à esquerda e de raio duplo (T8–T9). Faça o primeiro ápice com paciência e só acelere de verdade depois do segundo."
+      },
+      "12": {
+        "name": "Vitória",
+        "apexType": "Tardio",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada moderada antes do grampo que antecede a reta principal.",
+        "kerbAdvice": "Use toda a zebra de saída para alongar a reta.",
+        "drivingTip": "Curva mais importante da volta: tudo o que você ganhar na saída é carregado pelos quase 1 km da reta principal."
+      }
+    }
+  },
+  "notes": "Autódromo fechado em jan/2022 e em demolição (imagem de satélite recente mostra o terreno em obras). O way OSM 32346628 ainda está marcado highway=raceway com o traçado histórico e mede 3.684 m (−0,3%); se for apagado do OSM, o gerador perde a geometria — vale manter o cache do way. Extensão: 3.695 m (Wikipédia pt e mapa do Commons); a Wikipédia en dá 3.707 m. Curvas: 12 pelo mapa do Commons e pela Wikipédia pt (a en dá 11). Sentido horário pela seta do mapa do Commons (a fonte não diz em texto). Numeração das curvas casada com o mapa do Commons, que não mostra a T7: a T7 foi posta na curva longa à esquerda entre a T6 e o Pinheirinho e a T8/T9 nos dois ápices do Pinheirinho (raio duplo). Nomes: S de Baixa, Junção, Pinheirinho e Vitória vêm da Wikipédia pt; a posição de cada nome é inferida da descrição. Largada estimada no meio do prédio dos boxes visto no satélite (precisão ~±100 m); o mapa do Commons sugere a seta mais perto da T1. Recorde de volta omitido: as fontes divergem (1:09.772 André Couto, 2002; 1:10.182 Bas Leinders, 2002; 1:09.575 Beto Ribeiro, 2020). Marchas de GT3 e F1 nas dicas são estimativas pelo raio medido na geometria (nenhum F1 correu aqui); pontos de frenagem descrevem a posição na volta, sem placa de distância."
+}

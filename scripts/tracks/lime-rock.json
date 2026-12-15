@@ -1,0 +1,87 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lime_Rock_Park",
+    "https://www.racingcircuits.info/",
+    "https://commons.wikimedia.org/wiki/File:Lime_Rock_Park.svg",
+    "https://www.openstreetmap.org/node/4314687370",
+    "https://www.openstreetmap.org/way/432403007"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 2414,
+      "corners": 7,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "0:45.105",
+        "driver": "Juan Manuel Fangio II",
+        "car": "Eagle MkIII",
+        "year": 1993
+      },
+      "startFinish": [
+        -73.3810094,
+        41.9285995
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Big Bend",
+          "lon": -73.3782372,
+          "lat": 41.9276386
+        },
+        {
+          "number": 2,
+          "name": "Big Bend",
+          "lon": -73.3787146,
+          "lat": 41.9263709
+        },
+        {
+          "number": 3,
+          "name": "The Left Hander",
+          "lon": -73.3811877,
+          "lat": 41.92692
+        },
+        {
+          "number": 4,
+          "name": "The Right Hander",
+          "lon": -73.3815812,
+          "lat": 41.9257187
+        },
+        {
+          "number": 5,
+          "name": "The Uphill",
+          "lon": -73.3862301,
+          "lat": 41.9251194
+        },
+        {
+          "number": 6,
+          "name": "West Bend",
+          "lon": -73.3886344,
+          "lat": 41.9279464
+        },
+        {
+          "number": 7,
+          "name": "The Downhill",
+          "lon": -73.3860068,
+          "lat": 41.9300299
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "0:45.105",
+      "driver": "Juan Manuel Fangio II",
+      "car": "Eagle MkIII",
+      "year": 1993
+    },
+    "history": [
+      "Aberto em 1957 no noroeste de Connecticut, mantém o traçado clássico de 7 curvas; em 2008 foi recapeado e ganhou dois complexos opcionais (chicanes na Curva 5/Uphill e na West Bend).",
+      "É uma das pistas mais tradicionais da escola americana de sim racing no iRacing (MX-5, FF1600, GT4 e GT3)."
+    ],
+    "trivia": [
+      "Tem apenas uma curva para a esquerda (Curva 3 — Left Hander) em todo o traçado clássico.",
+      "Os protótipos IMSA GTP de 1993 viraram 43,112 s na classificação (P.J. Jones); em corrida o recorde é 45,105 s — com a volta tão curta, o tráfego é intenso e constante."
+    ]
+  },
+  "notes": "Recorde corrigido: 0:43.112 de P.J. Jones é volta de CLASSIFICAÇÃO (não conta); o recorde oficial em corrida é 0:45.105 de Juan Manuel Fangio II, Eagle MkIII (IMSA GTP), 1993. Comprimento: 1,53 mi (2.462 m) é o histórico; após 2008 a pista mediu ~1,50 mi e a IMSA usa 1,474 mi (2.372 m) — mantido 2.462 m do infobox. Nomes: Big Bend = curvas 1–2 e Left Hander = 3 conferem com a Wikipedia; 'Climbing Turn' (5), 'West Bend' (6) e 'Diving Turn' (7) não foram conferidos curva a curva. Extensão: adotados 2.414 m (1,50 mi, medida após a reforma de 2008); 2.462 m (1,53 mi) é a medida histórica e a IMSA usa 1,474 mi. Reparo das curvas (dez/2026): sentido e curvas conferem com o mapa da Wikipedia; a T3 (Left Hander) estava ~50 m antes do ápice. Nomes passam a ser os do mapa da Wikipedia (The Uphill = 'Climbing Turn' no OSM; The Downhill = 'Diving Turn'). Largada: nó OSM 'S/F Line' (4314687370), 30 m antes do ponto do atlas. PROBLEMA NÃO RESOLVIDO: a linha central do track-atlas passa pela chicane do Uphill (way OSM 'South Chicane', 432403007), não pela curva normal 'Climbing Turn' (até ~30 m de diferença); a T5 está ancorada na primeira direita dessa chicane."
+}

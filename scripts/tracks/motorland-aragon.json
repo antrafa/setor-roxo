@@ -1,0 +1,214 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/MotorLand_Arag%C3%B3n",
+    "https://www.motor.es/noticias/marc-marquez-tendra-propia-curva-motorland-aragon-201848184.html",
+    "https://sportaragon.com/motorland-arrancara-el-gp-de-aragon-el-jueves-con-la-inauguracion-de-la-curva-marc-marquez",
+    "https://www.iracing.com/tracks/motorland-aragon/",
+    "https://www.openstreetmap.org/way/1418983512"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "FIA Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        230261828,
+        1418983514,
+        1418983513,
+        1418983517,
+        1418983512,
+        871207237,
+        1418982615,
+        1418983515,
+        1418983516
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5345,
+      "corners": 17,
+      "lapRecord": {
+        "time": "1:41.376",
+        "driver": "Arthur Pic",
+        "car": "Dallara T12",
+        "year": 2012
+      },
+      "direction": "counterclockwise",
+      "startFinish": [
+        -0.1978147,
+        41.0782894
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -0.200293,
+          "lat": 41.079741
+        },
+        {
+          "number": 2,
+          "lon": -0.201569,
+          "lat": 41.078752
+        },
+        {
+          "number": 3,
+          "lon": -0.204572,
+          "lat": 41.079165
+        },
+        {
+          "number": 4,
+          "lon": -0.205562,
+          "lat": 41.081885
+        },
+        {
+          "number": 5,
+          "lon": -0.207106,
+          "lat": 41.082474
+        },
+        {
+          "number": 6,
+          "lon": -0.207629,
+          "lat": 41.081152
+        },
+        {
+          "number": 7,
+          "lon": -0.209959,
+          "lat": 41.080031
+        },
+        {
+          "number": 8,
+          "lon": -0.210632,
+          "lat": 41.08314
+        },
+        {
+          "number": 9,
+          "lon": -0.20982,
+          "lat": 41.083547
+        },
+        {
+          "number": 10,
+          "name": "Curva Marc Márquez",
+          "lon": -0.2122,
+          "lat": 41.084109
+        },
+        {
+          "number": 11,
+          "lon": -0.21056,
+          "lat": 41.078882
+        },
+        {
+          "number": 12,
+          "lon": -0.208517,
+          "lat": 41.079417
+        },
+        {
+          "number": 13,
+          "lon": -0.206459,
+          "lat": 41.078222
+        },
+        {
+          "number": 14,
+          "lon": -0.206788,
+          "lat": 41.077371
+        },
+        {
+          "number": 15,
+          "lon": -0.19289,
+          "lat": 41.073722
+        },
+        {
+          "number": 16,
+          "lon": -0.19372,
+          "lat": 41.074245
+        },
+        {
+          "number": 17,
+          "lon": -0.194119,
+          "lat": 41.075916
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "MotorLand Aragón",
+    "aka": [
+      "Aragón",
+      "Alcañiz",
+      "Ciudad del Motor de Aragón"
+    ],
+    "countryCode": "ES",
+    "countryNamePt": "Espanha",
+    "city": "Alcañiz",
+    "region": "Aragão",
+    "openedYear": 2009,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "GT3",
+      "Endurance"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito anti-horário de 5,345 km no traçado FIA, desenhado por Hermann Tilke num vale perto de Alcañiz. Tem desníveis marcantes, como o saca-rolhas em descida (T8–T9) e o curvão Marc Márquez (T10), e uma reta de trás de mais de 1 km até o grampo do fim da volta.",
+    "history": [
+      "Inaugurado em 6 de setembro de 2009, foi projetado por Hermann Tilke com o escritório Foster and Partners, e Pedro de la Rosa atuou como consultor técnico.",
+      "Entrou no calendário da MotoGP em 2010, no lugar do Balatonring, e no do Mundial de Superbike em 2011; também recebeu a World Series by Renault de 2009 a 2017.",
+      "Em 2020 sediou duas etapas do WTCR, que voltou à pista até 2022; para essas provas o traçado ganhou chicanes e passou a 5,397 km."
+    ],
+    "trivia": [
+      "Existem dois traçados principais: o FIA, de carros, com 5,345 km, e o FIM, de motos, com 5,078 km, que corta o grampo do fim da reta de trás.",
+      "A T10, o curvão à esquerda depois do saca-rolhas, leva o nome de Marc Márquez desde 2018.",
+      "O complexo, também chamado Ciudad del Motor de Aragón, tem ainda pistas de kart, de terra e de off-road.",
+      "Uma etapa da Volta da Espanha de ciclismo passou pelo circuito em 2012."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio: a reta de trás longa pede pouco arrasto, mas o miolo sinuoso pede carga",
+      "braking": "Alto na T1, depois da reta dos boxes, e no grampo do fim da reta de trás (T15)",
+      "tyreWear": "Médio-alto nos pneus da direita, com maioria de curvas à esquerda",
+      "overtaking": "Melhores pontos no grampo da T15, no fim da reta de trás, e na T1",
+      "weatherNote": "Clima seco do interior de Aragão, com vento forte frequente e grande variação de temperatura entre manhã e tarde."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a volta depende de duas saídas: a do curvão Marc Márquez (T10), que leva ao trecho rápido, e a da T14, que abre a reta de trás até o grampo. No saca-rolhas, frear em linha reta antes da descida evita que a traseira fique leve.",
+      "f1": "Para fórmulas, a reta de trás pede pouco arrasto e o grampo da T15 é a principal freada da volta; o saca-rolhas exige confiança em descida cega."
+    },
+    "commonMistakes": [
+      "Frear com o carro esterçado na entrada do saca-rolhas (T8) e perder a traseira na descida.",
+      "Fazer o ápice cedo no curvão Marc Márquez (T10) e sair largo.",
+      "Errar a freada do grampo da T15, no fim da reta de trás, e passar reto."
+    ],
+    "cornersOverride": {
+      "1": {
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte no fim da reta dos boxes",
+        "kerbAdvice": "Não force a zebra interna; prepare a sequência seguinte.",
+        "drivingTip": "Curva à esquerda depois da reta dos boxes e um bom ponto de ultrapassagem; frear em linha reta e não comprometer a T2."
+      },
+      "8": {
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada antes da descida, com o carro em linha reta",
+        "kerbAdvice": "Evite zebras altas na entrada; o carro fica leve na queda.",
+        "drivingTip": "Entrada do saca-rolhas: a pista cai logo depois do ápice, então chegue com o carro assentado e sem pressa no acelerador."
+      },
+      "10": {
+        "name": "Curva Marc Márquez",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada forte; controle no acelerador",
+        "kerbAdvice": "Use a largura toda da pista na saída.",
+        "drivingTip": "Curvão longo à esquerda depois do saca-rolhas: paciência no meio da curva para acelerar forte no trecho seguinte."
+      },
+      "15": {
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada mais forte da volta, no fim da reta de trás de mais de 1 km",
+        "kerbAdvice": "Use a zebra interna com moderação no ápice.",
+        "drivingTip": "Grampo à esquerda do traçado FIA: principal ponto de ultrapassagem; frear em linha reta e sair alinhado para a T16."
+      }
+    }
+  },
+  "notes": "Traçado FIA Grand Prix (carros), 5,345 km, anti-horário. Comprimento medido no OSM: 5333 m (-0,2%). A geometria usa a reta sem a 'Variante FIA' do OSM: essa chicane soma 56 m e corresponde ao traçado com chicanes do WTCR 2020 (5,397 km). No canto noroeste há dois ways paralelos; usei o par 1418983514+1418983513, cujo comprimento total bate com o oficial (o outro dá 5378 m). Largada no nó OSM 8039699863 (raceway=start-finish) na reta dos boxes, precisão ~10 m; há um segundo nó start-finish no OSM a 400 m do traçado, ignorado. Curvas: 17 (8 direita, 9 esquerda), como nos cartões do iRacing e do RaceRoom; a Wikipedia diz 18 para o traçado FIA. Numeração casada pela geometria. T10 = Curva Marc Márquez (Motor.es/SportAragón, curva 10 depois do saca-rolhas). A Curva Carlos Checa existe, mas as fontes divergem entre curva 3 e 7, então ficou sem nome. Recorde: 1:41.376 de Arthur Pic (Fórmula Renault 3.5, 2012), pela Wikipedia. Dicas curadas sem marcas de frenagem nem marchas. Altitude não verificada."
+}

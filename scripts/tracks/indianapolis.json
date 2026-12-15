@@ -1,0 +1,121 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway",
+    "https://en.wikipedia.org/wiki/Grand_Prix_of_Indianapolis",
+    "https://airaceengineer.com/circuits/indianapolis-motor-speedway-modern-road-course-raceroom?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Road Course (2014–hoje)",
+      "lengthM": 3925,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:09.388",
+        "driver": "Josef Newgarden",
+        "car": "Dallara DW12",
+        "year": 2017
+      },
+      "startFinish": [
+        -86.238871,
+        39.793267
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -86.238713,
+          "lat": 39.799135
+        },
+        {
+          "number": 2,
+          "lon": -86.237698,
+          "lat": 39.799413
+        },
+        {
+          "number": 3,
+          "lon": -86.237436,
+          "lat": 39.800641
+        },
+        {
+          "number": 4,
+          "lon": -86.235799,
+          "lat": 39.801141
+        },
+        {
+          "number": 5,
+          "lon": -86.235443,
+          "lat": 39.799629
+        },
+        {
+          "number": 6,
+          "lon": -86.234998,
+          "lat": 39.799226
+        },
+        {
+          "number": 7,
+          "lon": -86.234887,
+          "lat": 39.792327
+        },
+        {
+          "number": 8,
+          "lon": -86.233248,
+          "lat": 39.792194
+        },
+        {
+          "number": 9,
+          "lon": -86.232694,
+          "lat": 39.791604
+        },
+        {
+          "number": 10,
+          "lon": -86.231348,
+          "lat": 39.791577
+        },
+        {
+          "number": 11,
+          "lon": -86.232031,
+          "lat": 39.788562
+        },
+        {
+          "number": 12,
+          "lon": -86.235195,
+          "lat": 39.788232
+        },
+        {
+          "number": 13,
+          "lon": -86.235478,
+          "lat": 39.789547
+        },
+        {
+          "number": 14,
+          "lon": -86.238161,
+          "lat": 39.789553
+        }
+      ]
+    },
+    "oval": {
+      "lengthM": 4023,
+      "corners": 4,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "0:38.119",
+        "driver": "Eddie Cheever",
+        "car": "Lola T95/00",
+        "year": 1996
+      }
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:09.388",
+      "driver": "Josef Newgarden",
+      "car": "Dallara DW12",
+      "year": 2017
+    },
+    "history": [
+      "Inaugurado em 1909 com piso de pedra britada e piche; no fim daquele ano foi repavimentado com 3,2 milhões de tijolos — daí o apelido 'Brickyard'.",
+      "A faixa de tijolos na linha de chegada foi preservada; hoje o misto recebe IndyCar, IMSA (Battle on the Bricks) e Intercontinental GT Challenge (Indianapolis 8 Hour)."
+    ]
+  },
+  "notes": "Road course: os 3.925 m (2,439 mi) e 14 curvas são o traçado misto reformado para a IndyCar em 2014 (layout 'Grand Prix Road Course 2014–present' da Wikipedia), usado por IndyCar e IMSA, sentido horário. Não é o misto da F1 2000–2007 (13 curvas). Recorde do misto: 1:09.3888 de Josef Newgarden (não Will Power), IndyCar GP 2017, truncado para 3 casas. Oval: 2,5 mi, 4 curvas, anti-horário, recorde em corrida 0:38.119 de Eddie Cheever (Lola T95/00) nas 500 Milhas de 1996. Comprimento 3.925 m citado na Wikipedia como '2.439-mile road course' (artigo Grand Prix of Indianapolis); não conferi no site oficial. Reparo das curvas do misto (dez/2026): posições do track-atlas certas, lado trocado em 5 das 14. Largada e âncoras projetadas do mapa numerado do AI Race Engineer (RaceRoom 'Modern - Road Course', 3,925 km, 14 curvas, ajuste de 3 m em média); 9 direitas e 5 esquerdas como a fonte. Oval não foi mexido. Precisão da largada: ~5 m (faixa de tijolos)."
+}

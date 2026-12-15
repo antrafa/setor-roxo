@@ -1,0 +1,118 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Istanbul_Park",
+    "https://commons.wikimedia.org/wiki/File:Istanbul_park.svg",
+    "https://www.openstreetmap.org/way/179048507",
+    "https://www.openstreetmap.org/node/1893855303"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "way",
+      "osm_id": 179048507,
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5338,
+      "corners": 14,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:24.770",
+        "driver": "Juan Pablo Montoya",
+        "car": "McLaren MP4-20",
+        "year": 2005
+      },
+      "startFinish": [
+        29.406391,
+        40.95222
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 29.40913,
+          "lat": 40.952733
+        },
+        {
+          "number": 2,
+          "lon": 29.409012,
+          "lat": 40.954444
+        },
+        {
+          "number": 3,
+          "lon": 29.414867,
+          "lat": 40.95599
+        },
+        {
+          "number": 4,
+          "lon": 29.414875,
+          "lat": 40.957182
+        },
+        {
+          "number": 5,
+          "lon": 29.416701,
+          "lat": 40.957318
+        },
+        {
+          "number": 6,
+          "lon": 29.416554,
+          "lat": 40.958219
+        },
+        {
+          "number": 7,
+          "lon": 29.411543,
+          "lat": 40.96041
+        },
+        {
+          "number": 8,
+          "lon": 29.417127,
+          "lat": 40.960854
+        },
+        {
+          "number": 9,
+          "lon": 29.409307,
+          "lat": 40.961467
+        },
+        {
+          "number": 10,
+          "lon": 29.409679,
+          "lat": 40.960738
+        },
+        {
+          "number": 11,
+          "lon": 29.407717,
+          "lat": 40.956244
+        },
+        {
+          "number": 12,
+          "lon": 29.399926,
+          "lat": 40.952841
+        },
+        {
+          "number": 13,
+          "lon": 29.400985,
+          "lat": 40.952436
+        },
+        {
+          "number": 14,
+          "lon": 29.400947,
+          "lat": 40.951436
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Projetado por Hermann Tilke e inaugurado em agosto de 2005, recebeu o GP da Turquia de F1 de 2005 a 2011 e voltou ao calendário em 2020 e 2021 com corridas memoráveis.",
+      "A Fórmula 1 anunciou em abril de 2026 a volta do GP da Turquia a Istanbul Park a partir de 2027."
+    ],
+    "trivia": [
+      "A Curva 8 é uma esquerda longa e rápida com quatro pontos de tangência, apelidada por alguns de 'Diabolica'; a carga lateral contínua ali explica o desgaste alto de pneus da pista.",
+      "O traçado passa por quatro níveis de terreno diferentes, com uma reta de largada de mais de 650 m.",
+      "É um dos poucos circuitos do calendário moderno da F1 percorrido no sentido anti-horário."
+    ]
+  },
+  "notes": "O way 468573613 usado antes é o contorno da área do autódromo (5.926 m, sem highway=raceway), não a pista. O certo é o way 179048507 (highway=raceway, oneway=yes, fechado): 5.345 m medidos contra 5.338 m oficiais (+0,1%). Sentido anti-horário pela ordem dos nós (oneway) e pelo mapa da Wikipedia. As 14 âncoras casam um a um com o mapa numerado do Commons (Istanbul park.svg): T1 esq., T2 dir., T3 esq., T4 dir., T5 esq., T6 esq., T7 dir. (grampo), T8 esq. (quatro ápices; a âncora fica no ápice do meio), T9 esq., T10 dir., T11 dir. (dobra na reta oposta), T12 esq. (grampo), T13 dir., T14 esq. As curvas não têm nome oficial; 'Diabolica' é apelido, por isso fica fora do campo name. Largada: nó OSM 1893855303 (raceway=start-finish), bate com a posição da linha no mapa oficial; precisão ±15 m. A afirmação antiga de que a T1 seria o 'S do Senna turco' e a de 'quase 5 segundos de força G' não têm fonte e foram removidas."
+}

@@ -1,0 +1,138 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya",
+    "https://airaceengineer.com/circuits/barcelona-gp-no-chicane",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=2.250,41.562,2.268,41.575",
+    "https://www.openstreetmap.org/way/831804327",
+    "https://www.openstreetmap.org/way/893732520",
+    "https://github.com/tobi/track-atlas (tracks/barcelona: nomes de curva via Lovely-Sim-Racing f12025)"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        831804327,
+        1560896065,
+        1560896066,
+        1560896061,
+        893732520,
+        831804325,
+        990483278
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4657,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:15.743",
+        "driver": "Oscar Piastri",
+        "car": "McLaren MCL39",
+        "year": 2025
+      },
+      "startFinish": [
+        2.2620254,
+        41.570986
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Elf",
+          "lon": 2.256574,
+          "lat": 41.564635
+        },
+        {
+          "number": 2,
+          "lon": 2.255393,
+          "lat": 41.564889
+        },
+        {
+          "number": 3,
+          "name": "Renault",
+          "lon": 2.253136,
+          "lat": 41.56423
+        },
+        {
+          "number": 4,
+          "name": "Repsol",
+          "lon": 2.25455,
+          "lat": 41.56844
+        },
+        {
+          "number": 5,
+          "name": "Seat",
+          "lon": 2.254051,
+          "lat": 41.565439
+        },
+        {
+          "number": 6,
+          "lon": 2.256694,
+          "lat": 41.566144
+        },
+        {
+          "number": 7,
+          "name": "Würth",
+          "lon": 2.257792,
+          "lat": 41.567431
+        },
+        {
+          "number": 8,
+          "lon": 2.257092,
+          "lat": 41.567951
+        },
+        {
+          "number": 9,
+          "name": "Campsa",
+          "lon": 2.255994,
+          "lat": 41.570134
+        },
+        {
+          "number": 10,
+          "name": "La Caixa",
+          "lon": 2.261993,
+          "lat": 41.572875
+        },
+        {
+          "number": 11,
+          "lon": 2.260996,
+          "lat": 41.573373
+        },
+        {
+          "number": 12,
+          "name": "Banc de Sabadell",
+          "lon": 2.258925,
+          "lat": 41.573185
+        },
+        {
+          "number": 13,
+          "name": "Europcar",
+          "lon": 2.260969,
+          "lat": 41.574746
+        },
+        {
+          "number": 14,
+          "name": "New Holland",
+          "lon": 2.263644,
+          "lat": 41.573377
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:15.743",
+      "driver": "Oscar Piastri",
+      "car": "McLaren MCL39",
+      "year": 2025
+    },
+    "history": [
+      "Inaugurado em setembro de 1991, ficou pronto a tempo dos Jogos Olímpicos de Barcelona 1992, quando serviu de largada e chegada do contrarrelógio por equipes do ciclismo. Tornou-se a pista mais conhecida pelos engenheiros de F1 por sediar décadas de testes de pré-temporada.",
+      "Em 2023 a F1 e várias categorias removeram a lenta chicane final antes da reta, restaurando as duas curvas rápidas em descida (T13/T14) rumo à linha de chegada."
+    ]
+  },
+  "notes": "Recorde atualizado: Verstappen 1:16.330 (2023) → Piastri 1:15.743 (GP da Espanha de 2025). History: o circuito não foi construído para a Olimpíada; a obra coincidiu com ela e a pista foi usada no contrarrelógio do ciclismo. O airaceengineer mostra 4,730 km/13 curvas (medida de jogo); usei 4,657 km/14 da Wikipedia. Os nomes de curva com patrocinador (Banc de Sabadell, Europcar, New Holland) não foram conferidos. Geometria (2026-12): refeita direto do OSM com os 7 ways do traçado sem chicane (T10 La Caixa remodelada em 2021 + curvas finais rápidas, way 'AZ' 893732520), substituindo a do track-atlas, que desenhava a chicane 2007–2022 (ways 1560896063/1560896068). Laço medido: 4.661 m (+0,1%). Largada no nó OSM 14202158171 (raceway=finish) sobre a reta, a ~15 m do ponto de largada do track-atlas; precisão estimada ±15 m. Âncoras nos picos de curvatura do laço; lados conferidos contra a descrição da Wikipedia (T1 dir., T2 esq., T3–T4 dir., T5–T7 esq., T8–T9 dir., T10–T11 esq., T12–T14 dir.). Nomes Elf, Renault, Repsol, Seat, Campsa e La Caixa conferidos na Wikipedia; Würth, Banc de Sabadell, Europcar e New Holland vêm do track-atlas/Lovely e não foram conferidos em fonte oficial. As 7 dicas curadas (1, 3, 4, 5, 9, 10, 14) já estavam na numeração de 2023; nenhuma foi movida."
+}

@@ -1,0 +1,257 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez",
+    "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Circuito_N%C2%B0_6_por_Senna.svg",
+    "https://www.lapmeta.com/ru/track/variation/348",
+    "https://www.openstreetmap.org/relation/392558",
+    "https://www.openstreetmap.org/node/9311100671"
+  ],
+  "osmLayouts": [
+    {
+      "id": "galvez",
+      "name": "Circuito Nº 6 com S de Senna",
+      "kind": "ways",
+      "resample": 220,
+      "osm_ids": [
+        48747024,
+        130552390,
+        48747035,
+        130552653,
+        130552647,
+        130552652,
+        130552650,
+        130552649,
+        130552388,
+        130552389,
+        48747037,
+        130552648,
+        130552646,
+        130552651,
+        48747028
+      ],
+      "segments": [
+        [
+          48747024,
+          618682533,
+          618682527
+        ],
+        [
+          48747024,
+          618682527,
+          618653760
+        ],
+        [
+          130552390,
+          618653760,
+          618653765
+        ],
+        [
+          48747035,
+          618653765,
+          618682581
+        ],
+        [
+          130552653,
+          618682581,
+          618682551
+        ],
+        [
+          130552647,
+          618682551,
+          618682593
+        ],
+        [
+          130552652,
+          618682593,
+          618682642
+        ],
+        [
+          130552650,
+          618682642,
+          618682575
+        ],
+        [
+          130552649,
+          618682575,
+          618654721
+        ],
+        [
+          130552388,
+          618654721,
+          618653747
+        ],
+        [
+          130552389,
+          618653747,
+          618682573
+        ],
+        [
+          48747037,
+          618682573,
+          618682661
+        ],
+        [
+          130552648,
+          618682661,
+          618682671
+        ],
+        [
+          130552646,
+          618682671,
+          618682687
+        ],
+        [
+          130552651,
+          618682687,
+          618682561
+        ],
+        [
+          48747028,
+          618682561,
+          618682572
+        ],
+        [
+          130552389,
+          618682572,
+          618682533
+        ]
+      ]
+    }
+  ],
+  "layouts": {
+    "galvez": {
+      "name": "Circuito Nº 6 com S de Senna (F1 1995–1998)",
+      "lengthM": 4259,
+      "corners": 18,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:27.981",
+        "driver": "Gerhard Berger",
+        "car": "Benetton B197",
+        "year": 1997
+      },
+      "startFinish": [
+        -58.461663,
+        -34.694562
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Curva Nº 1",
+          "lon": -58.458882,
+          "lat": -34.691421
+        },
+        {
+          "number": 2,
+          "lon": -58.458373,
+          "lat": -34.692942
+        },
+        {
+          "number": 3,
+          "name": "Confitería",
+          "lon": -58.460041,
+          "lat": -34.694763
+        },
+        {
+          "number": 4,
+          "lon": -58.457394,
+          "lat": -34.693876
+        },
+        {
+          "number": 5,
+          "lon": -58.457616,
+          "lat": -34.693011
+        },
+        {
+          "number": 6,
+          "name": "Curvón Nº 8",
+          "lon": -58.456083,
+          "lat": -34.692047
+        },
+        {
+          "number": 7,
+          "name": "Ascari",
+          "lon": -58.456679,
+          "lat": -34.696519
+        },
+        {
+          "number": 8,
+          "name": "Entrada a los Mixtos",
+          "lon": -58.460219,
+          "lat": -34.697441
+        },
+        {
+          "number": 9,
+          "name": "Viborita",
+          "lon": -58.459141,
+          "lat": -34.69686
+        },
+        {
+          "number": 10,
+          "lon": -58.458713,
+          "lat": -34.696591
+        },
+        {
+          "number": 11,
+          "name": "Ombú",
+          "lon": -58.457748,
+          "lat": -34.696367
+        },
+        {
+          "number": 12,
+          "name": "Cajón",
+          "lon": -58.457797,
+          "lat": -34.695136
+        },
+        {
+          "number": 13,
+          "name": "S de Senna",
+          "lon": -58.461403,
+          "lat": -34.696635
+        },
+        {
+          "number": 14,
+          "lon": -58.46097,
+          "lat": -34.697068
+        },
+        {
+          "number": 15,
+          "lon": -58.461635,
+          "lat": -34.697709
+        },
+        {
+          "number": 16,
+          "name": "Horquilla (Curva de Parga)",
+          "lon": -58.465168,
+          "lat": -34.698049
+        },
+        {
+          "number": 17,
+          "lon": -58.464709,
+          "lat": -34.697407
+        },
+        {
+          "number": 18,
+          "lon": -58.464425,
+          "lat": -34.697534
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Recebeu o Grande Prêmio da Argentina de F1 entre 1953 e 1998, além das míticas provas da Turismo Carretera e TC2000.",
+      "De 1995 a 1998 a F1 usou o Circuito Nº 6 com o S de Senna (4,259 km), o traçado mostrado aqui; nos anos 1970 usava o rápido Circuito Nº 15.",
+      "O autódromo passa por uma grande reforma para receber a MotoGP a partir de 2027, o que pode mudar o desenho dos traçados."
+    ],
+    "trivia": [
+      "Os traçados rápidos (Circuito 12 e 15) usam o Curvón Salotto, uma curva longa de alta velocidade ao redor do lago.",
+      "No Automobilista 2 há diversas configurações históricas e modernas do autódromo."
+    ],
+    "classGuides": {
+      "gt3": "Capriche na saída da Horquilla (Curva de Parga) para embalar a reta principal; na Ascari (T7), mantenha ritmo suave antes da freada forte da Entrada a los Mixtos.",
+      "f1": "Na configuração de F1 (Circuito Nº 6 com S de Senna), a Viborita e o S de Senna exigem boa rotação dianteira."
+    }
+  },
+  "notes": "Escolha do traçado: Circuito Nº 6 com S de Senna, o usado pela F1 de 1995 a 1998 e o que carrega o recorde já no catálogo (Berger, 1:27.981, 1997); é a configuração de referência de F1 nos simuladores que trazem o Gálvez (o AMS2 tem várias). O id continua 'galvez'. A relation 392558 mistura todos os traçados (Recta del Lago, Salotto, Tobogán etc.) e por isso dava 3.948 m e sentido errado. Os ways do OSM não são oneway e vários se cruzam no meio de outros (o S de Senna e a Horquilla saem de nós internos), então o encadeamento pelas pontas não fecha o laço: o campo extra 'segments' lista, em ordem de corrida, [way, nó inicial, nó final] de cada trecho — o gerador precisa usá-lo (ver relatório). Medido: 4.292 m contra 4.259 m da Wikipedia (+0,8%); o mapa do Commons diz 4.322 m. Sentido horário (seta do mapa do Commons e lapmeta.com); o catálogo dizia anti-horário. Curvas: o mapa do Commons numera 18 e a Wikipedia diz 19 (lapmeta diz 16 para outra versão); usamos as 18 do mapa porque dá para casar cada uma com a geometria. Nomes pelo mapa e pelos ways do OSM: 1 Curva Nº 1, 3 Confitería, 6 Curvón Nº 8, 7 Ascari (nome do way no OSM), 8 Entrada a los Mixtos, 9 Viborita, 11 Ombú, 12 Cajón, 13 S de Senna, 16 Horquilla (Curva de Parga). A T17/T18 é a dobra direita-esquerda antes da reta, onde o OSM tem um nó anguloso (bifurcação do pit); a posição das duas âncoras é aproximada (±20 m). Largada: nó OSM 9311100671 (raceway=start-finish); precisão ±15 m. A reforma para a MotoGP 2027 pode alterar o traçado e o OSM ainda não reflete isso. A frase antiga 'Curvón Salotto a mais de 270 km/h' não tinha fonte e virou texto sem número."
+}

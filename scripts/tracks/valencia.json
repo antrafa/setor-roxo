@@ -1,0 +1,201 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_Ricardo_Tormo",
+    "https://es.wikipedia.org/wiki/Circuito_Ricardo_Tormo",
+    "https://airaceengineer.com/circuits",
+    "https://www.openstreetmap.org/way/51765219"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        51765219,
+        1007068425,
+        1336518434
+      ]
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4005,
+      "corners": 14,
+      "lapRecord": {
+        "time": "1:21.244",
+        "driver": "Andreas Zuber",
+        "car": "Dallara GP2/05",
+        "year": 2006
+      },
+      "direction": "counterclockwise",
+      "startFinish": [
+        -0.6291434,
+        39.4845775
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Jorge Martínez Aspar",
+          "lon": -0.626097,
+          "lat": 39.486353
+        },
+        {
+          "number": 2,
+          "name": "Mick Doohan",
+          "lon": -0.627675,
+          "lat": 39.489439
+        },
+        {
+          "number": 3,
+          "lon": -0.628219,
+          "lat": 39.487946
+        },
+        {
+          "number": 4,
+          "name": "Nico Terol",
+          "lon": -0.627111,
+          "lat": 39.486852
+        },
+        {
+          "number": 5,
+          "lon": -0.628946,
+          "lat": 39.486172
+        },
+        {
+          "number": 6,
+          "name": "Ángel Nieto",
+          "lon": -0.629533,
+          "lat": 39.488526
+        },
+        {
+          "number": 7,
+          "lon": -0.63263,
+          "lat": 39.48695
+        },
+        {
+          "number": 8,
+          "name": "Bernat Martínez",
+          "lon": -0.633035,
+          "lat": 39.485039
+        },
+        {
+          "number": 9,
+          "lon": -0.631686,
+          "lat": 39.485725
+        },
+        {
+          "number": 10,
+          "lon": -0.631287,
+          "lat": 39.486792
+        },
+        {
+          "number": 11,
+          "name": "Jaume Masià",
+          "lon": -0.630129,
+          "lat": 39.487286
+        },
+        {
+          "number": 12,
+          "name": "Champi Herreros",
+          "lon": -0.631751,
+          "lat": 39.48456
+        },
+        {
+          "number": 13,
+          "lon": -0.634497,
+          "lat": 39.483888
+        },
+        {
+          "number": 14,
+          "name": "Adrián Campos",
+          "lon": -0.63481,
+          "lat": 39.481599
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Circuit Ricardo Tormo",
+    "aka": [
+      "Valência",
+      "Cheste",
+      "Circuit de la Comunitat Valenciana"
+    ],
+    "countryCode": "ES",
+    "countryNamePt": "Espanha",
+    "city": "Cheste",
+    "region": "Comunidade Valenciana",
+    "openedYear": 1999,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3",
+      "Endurance"
+    ],
+    "simulators": [
+      "ACC"
+    ],
+    "summary": "Circuito anti-horário em forma de estádio, perto de Valência, com 9 das 14 curvas para a esquerda. Mistura um miolo travado e sinuoso, em que é difícil passar, com uma longa esquerda rápida (T13) e o grampo final que abre a reta dos boxes.",
+    "history": [
+      "Inaugurado em 19 de setembro de 1999 em Cheste, leva o nome de Ricardo Tormo, bicampeão mundial de motociclismo morto em 1998.",
+      "Recebe o Grande Prêmio da Comunidade Valenciana de motovelocidade desde 1999, além de passagens de DTM, WTCC, ELMS, GT World Challenge Europe e da pré-temporada da Fórmula E, que fez ali o ePrix de Valência em 2021.",
+      "Em 2024 as enchentes da DANA levaram ao cancelamento da etapa da MotoGP em Valência, substituída pelo GP Solidário de Barcelona; no mesmo ano o circuito sediou os FIA Motorsport Games."
+    ],
+    "trivia": [
+      "As arquibancadas cercam quase todo o traçado e dão a capacidade de 165 mil pessoas, 125 mil sentadas.",
+      "Várias curvas homenageiam pilotos: Jorge Martínez Aspar (T1), Mick Doohan (T2), Nico Terol (T4), Ángel Nieto (T6), Champi Herreros (T12) e Adrián Campos (T14).",
+      "Em 2006 a Fórmula 1 testou no circuito, e Anthony Davidson virou 1:08.54 com a Honda, tempo nunca reconhecido como recorde de corrida.",
+      "Entrou no Assetto Corsa Competizione no pacote do GT World Challenge de 2023."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: o miolo sinuoso pede carga, a reta dos boxes pede pouca",
+      "braking": "Médio, com freadas fortes na T1 (fim da reta) e nos grampos T2, T8 e T11",
+      "tyreWear": "Alto nos pneus da direita, pelas longas curvas à esquerda em apoio, sobretudo a T13",
+      "overtaking": "Difícil; as chances reais são a T1 depois da reta dos boxes e a T2",
+      "weatherNote": "Clima mediterrâneo; o calor de verão aumenta o desgaste no pneu dianteiro direito."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a volta depende da saída da T14: o grampo final abre a reta mais longa e define o ataque na T1. No miolo, priorize a tração nas saídas dos grampos em vez da velocidade de entrada.",
+      "f1": "Para fórmulas, a longa esquerda da T13 é de alta velocidade e carrega o pneu dianteiro direito; no miolo, o carro precisa girar bem em baixa."
+    },
+    "commonMistakes": [
+      "Frear tarde demais na T1 e comprometer a T2, que vem logo depois.",
+      "Acelerar forte demais na T13 e chegar abrindo na freada da T14.",
+      "Fazer o ápice cedo na T14 e perder tração na saída para a reta dos boxes."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Jorge Martínez Aspar",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte no fim da reta dos boxes",
+        "kerbAdvice": "Entre aberto, usando a largura toda da pista.",
+        "drivingTip": "Principal ponto de ultrapassagem; a linha certa aqui prepara a freada da T2."
+      },
+      "2": {
+        "name": "Mick Doohan",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta logo após a T1",
+        "kerbAdvice": "Use a zebra interna com moderação no ápice.",
+        "drivingTip": "Grampo à esquerda: ápice tardio para sair alinhado rumo à T3."
+      },
+      "13": {
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada forte; controle no acelerador",
+        "kerbAdvice": "Mantenha o carro longe das zebras externas; a curva é longa e o carro vai carregado.",
+        "drivingTip": "Longa esquerda rápida que castiga o pneu dianteiro direito: entrada suave e acelerador constante."
+      },
+      "14": {
+        "name": "Adrián Campos",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada forte saindo da T13, ainda com o carro em apoio",
+        "kerbAdvice": "Use a zebra de saída para abrir o raio na reta dos boxes.",
+        "drivingTip": "Grampo final à esquerda: sacrifique a entrada, ápice tardio e acelere cedo; a reta dos boxes inteira depende daqui."
+      }
+    }
+  },
+  "notes": "Comprimento medido no OSM: 4000 m (oficial 4005 m). A largada não está marcada no OSM: foi posta na reta dos boxes, na projeção do centro do prédio dos boxes (way 556948363) sobre o traçado; precisão estimada de ±100 m. Sentido anti-horário, 14 curvas (5 direita, 9 esquerda), conferidas com a página da MotoGP e o AIRE. Números e nomes das curvas homenageadas vêm da Wikipedia em espanhol; T3, T5, T7, T9, T10 e T13 não têm nome. A T13 é uma esquerda longa; a âncora está no meio dela. Recorde de corrida: 1:21.244 de Andreas Zuber (GP2, 2006), pela Wikipedia. Dicas curadas sem marcas de frenagem nem marchas (sem fonte por curva). Altitude não verificada."
+}

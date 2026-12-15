@@ -1,0 +1,111 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_Paul_Ricard",
+    "https://airaceengineer.com/circuits/f1-circuit-paul-ricard?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Traçado 1A-V2 (sem chicane do Mistral)",
+      "lengthM": 5770,
+      "corners": 13,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:40.139",
+        "driver": "Nyck de Vries",
+        "car": "Aurus 01 (LMP2)",
+        "year": 2020
+      },
+      "startFinish": [
+        5.7930593,
+        43.251187
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": 5.786828,
+          "lat": 43.254568
+        },
+        {
+          "number": 2,
+          "name": "Verrerie",
+          "lon": 5.785589,
+          "lat": 43.254127
+        },
+        {
+          "number": 3,
+          "name": "Hôtel",
+          "lon": 5.779721,
+          "lat": 43.256757
+        },
+        {
+          "number": 4,
+          "lon": 5.779642,
+          "lat": 43.257454
+        },
+        {
+          "number": 5,
+          "name": "Camp",
+          "lon": 5.778245,
+          "lat": 43.257583
+        },
+        {
+          "number": 6,
+          "name": "Sainte-Baume",
+          "lon": 5.778688,
+          "lat": 43.258589
+        },
+        {
+          "number": 7,
+          "name": "Mistral",
+          "lon": 5.780769,
+          "lat": 43.257163
+        },
+        {
+          "number": 8,
+          "name": "Signes",
+          "lon": 5.803231,
+          "lat": 43.25099
+        },
+        {
+          "number": 9,
+          "name": "Beausset",
+          "lon": 5.80241,
+          "lat": 43.247035
+        },
+        {
+          "number": 10,
+          "name": "Bendor",
+          "lon": 5.802537,
+          "lat": 43.250157
+        },
+        {
+          "number": 11,
+          "name": "Garlaban",
+          "lon": 5.799002,
+          "lat": 43.249925
+        },
+        {
+          "number": 12,
+          "name": "Lac",
+          "lon": 5.796525,
+          "lat": 43.250511
+        },
+        {
+          "number": 13,
+          "name": "Pont",
+          "lon": 5.79624,
+          "lat": 43.249493
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:40.139",
+      "driver": "Nyck de Vries",
+      "car": "Aurus 01 (LMP2)",
+      "year": 2020
+    }
+  },
+  "notes": "A geometria do track-atlas é o traçado 1A-V2, SEM a chicane do Mistral (5.770 m, 13 curvas, nenhum ponto entre a curva 7 e Signes), e não o traçado da F1 1C-V2 (5.842 m, 15 curvas). Por isso os 13 pontos estão certos para o desenho; o erro era o nome e o recorde: 1:32.740 de Vettel (2019) é do 1C-V2. Recorde do 1A-V2 (Wikipedia): 1:40.139, Nyck de Vries, Aurus 01 LMP2, 4 Horas de Le Castellet 2020. Se o orquestrador preferir mostrar o traçado da F1, precisa trocar a geometria. Nomes das curvas NÃO conferidos (nenhuma fonte acessível com a lista numerada); suspeito: 'Virage de Saint Baume' (4) e 'Virage de la Sainte-Baume' (7) duplicados. racingcircuits.info devolveu 403. Não verificado: 'Signes perto de 280 km/h em GT3'. Reparo das curvas (track-atlas): a largada do atlas estava ~75 m antes da linha e os pontos 1, 2, 4 e 5 estavam deslocados (o 1 caía na direita da Verrerie em vez da esquerda). Largada: nó OSM 2255501646 (raceway=start-finish), precisão ~5 m. Âncoras casadas com o mapa da Wikipedia 'Le Castellet circuit map Formula One 2019 no chicane' (13 curvas); nomes tirados do mapa da F1 2019 com nomes ('…with corner names June 2021.svg'), convertendo a numeração com chicane (15) para sem chicane (13): 8 Signes, 9 Beausset, 10 Bendor, 11 Garlaban, 12 Lac, 13 Pont. Curvas 1 e 4 sem nome claro no mapa. A Beausset (dupla direita) foi marcada no meio do arco."
+}

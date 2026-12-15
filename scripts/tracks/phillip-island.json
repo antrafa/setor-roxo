@@ -1,0 +1,219 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Phillip_Island_Grand_Prix_Circuit",
+    "https://www.iracing.com/tracks/phillip-island-circuit/",
+    "https://bikereview.com.au/track-guide-phillip-island-corner-corner-andrew-pitt/",
+    "https://speedcafe.com/phillip-islands-turn-3-renamed-stoner-corner/",
+    "https://speedcafe.com/phillip-islands-turn-4-renamed-to-honour-jack-miller/",
+    "https://api.openstreetmap.org/api/0.6/way/43598473/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "way",
+      "osm_id": 43598473,
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Grand Prix Circuit",
+      "lengthM": 4448,
+      "corners": 12,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:24.061",
+        "driver": "Tim Slade",
+        "car": "Brabham BT62",
+        "year": 2022
+      },
+      "startFinish": [
+        145.231872,
+        -38.50207
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Doohan Corner",
+          "lon": 145.233664,
+          "lat": -38.507832
+        },
+        {
+          "number": 2,
+          "name": "Southern Loop",
+          "lon": 145.231462,
+          "lat": -38.510532
+        },
+        {
+          "number": 3,
+          "name": "Stoner Corner",
+          "lon": 145.235733,
+          "lat": -38.507449
+        },
+        {
+          "number": 4,
+          "name": "Miller Corner (Honda)",
+          "lon": 145.235594,
+          "lat": -38.504555
+        },
+        {
+          "number": 5,
+          "lon": 145.236485,
+          "lat": -38.505371
+        },
+        {
+          "number": 6,
+          "name": "Siberia",
+          "lon": 145.237564,
+          "lat": -38.506467
+        },
+        {
+          "number": 7,
+          "name": "Hayshed",
+          "lon": 145.237164,
+          "lat": -38.502209
+        },
+        {
+          "number": 8,
+          "name": "Lukey Heights",
+          "lon": 145.237924,
+          "lat": -38.499561
+        },
+        {
+          "number": 9,
+          "name": "Lukey Heights",
+          "lon": 145.237452,
+          "lat": -38.499127
+        },
+        {
+          "number": 10,
+          "name": "MG Corner",
+          "lon": 145.234624,
+          "lat": -38.499039
+        },
+        {
+          "number": 11,
+          "lon": 145.234914,
+          "lat": -38.497722
+        },
+        {
+          "number": 12,
+          "lon": 145.230681,
+          "lat": -38.498426
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Phillip Island Grand Prix Circuit",
+    "aka": [
+      "Phillip Island"
+    ],
+    "countryCode": "AU",
+    "countryNamePt": "Austrália",
+    "city": "Ventnor (Phillip Island)",
+    "region": "Victoria",
+    "openedYear": 1952,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "GT3",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito anti-horário de 4,448 km e 12 curvas à beira do Estreito de Bass, no sul da Austrália. Rápido e fluido: reta Gardner, a longa Southern Loop, descida até o hairpin Miller (ex-Honda) e subida cega de Lukey Heights até o MG. O vento do mar muda as referências de frenagem de uma sessão para outra.",
+    "history": [
+      "As corridas na ilha começaram em 1928 num circuito de estradas públicas, palco da 100 Miles Road Race, hoje considerada o primeiro Grande Prêmio da Austrália.",
+      "O circuito permanente atual abriu em 1952 e recebeu a Armstrong 500 de 1960 a 1962; os estragos da edição de 1962 fecharam a pista e a corrida foi para Bathurst. Fechado em 1978, só reabriu em dezembro de 1988, após reforma.",
+      "Desde 1989 recebe o Mundial de Motovelocidade (GP da Austrália) e, desde 1990, o Mundial de Superbike; os Supercars também correm lá."
+    ],
+    "trivia": [
+      "A Curva 1 homenageia Mick Doohan; a 3 virou Stoner Corner em 2012 e a 4, conhecida por décadas como Honda, foi rebatizada Miller Corner em 2022, em homenagem a Jack Miller.",
+      "Len Lukey comprou o circuito em 1964; a subida das Curvas 8 e 9 leva o nome dele (Lukey Heights).",
+      "Segundo o piloto Andrew Pitt, o vento pode mover a referência de frenagem do hairpin da Curva 4 em 30 a 50 m.",
+      "O recorde absoluto em corrida é de um Brabham BT62 (1:24.0607, Tim Slade, 2022); o dos Supercars é de Scott McLaughlin, 1:30.9508, em 2019."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto: curvas longas e rápidas (Southern Loop, Stoner, a curva final) pedem carga sem sacrificar a reta Gardner.",
+      "braking": "Baixo a médio — freadas fortes só no hairpin Miller (4) e no MG (10).",
+      "tyreWear": "Alto nos pneus do lado direito, castigados pelas curvas longas à esquerda (Southern Loop e a sequência final).",
+      "overtaking": "Na freada da Doohan (1) após a reta Gardner, no hairpin Miller (4) e no MG (10).",
+      "weatherNote": "Vento forte e frio vindo do Estreito de Bass e tempo que muda rápido: o vento altera velocidade final e pontos de frenagem."
+    },
+    "classGuides": {
+      "gt3": "Velocidade de curva manda. Na Southern Loop, de duplo ápice, segure o carro com acelerador parcial e paciência até o segundo ápice; na descida para o Miller, frear reto e cedo. A curva final define toda a reta Gardner.",
+      "f1": "Com carro de fórmula de alta carga, a Doohan e a sequência final viram quase pé embaixo; o desafio é a confiança nas curvas cegas de Lukey Heights e a frenagem curta para o MG, onde a saída vale mais que a entrada."
+    },
+    "commonMistakes": [
+      "Abrir demais na saída da Curva 1 e chegar torto à Southern Loop, perdendo o segundo ápice.",
+      "Frear no ponto de sempre no hairpin Miller sem considerar o vento do dia.",
+      "Carregar velocidade demais na entrada do MG em vez de priorizar a saída para a Curva 11."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Doohan Corner",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem moderada no fim da reta Gardner, sem exagerar no pedal: é uma curva rápida.",
+        "kerbAdvice": "Use o ápice interno à direita e não abra demais na saída.",
+        "drivingTip": "Curva rápida à direita no fim da reta mais longa. Saia sem jogar o carro para a direita, porque a Southern Loop vem logo em seguida."
+      },
+      "2": {
+        "name": "Southern Loop",
+        "apexType": "Duplo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem frenagem forte; apenas ajuste de velocidade herdado da Doohan.",
+        "kerbAdvice": "Fique perto da zebra interna nos dois ápices.",
+        "drivingTip": "Esquerda longa de duplo ápice: carregue o carro com acelerador parcial e paciência; acelerar cedo faz o carro sair de frente."
+      },
+      "3": {
+        "name": "Stoner Corner",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Alívio curto antes da entrada; o asfalto cai e o carro chega leve.",
+        "kerbAdvice": "Evite a zebra externa na saída com o carro carregado.",
+        "drivingTip": "Esquerda rápida em descida, com vento lateral do mar; entre com o carro estável porque a frente alivia na entrada."
+      },
+      "4": {
+        "name": "Miller Corner (Honda)",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem forte em descida; o vento pode antecipar ou atrasar a referência em 30–50 m.",
+        "kerbAdvice": "Toque a zebra interna à direita e priorize a tração de saída.",
+        "drivingTip": "O ponto mais lento da volta e uma das melhores chances de ultrapassagem. Confira a biruta: com vento de cauda, freie antes."
+      },
+      "6": {
+        "name": "Siberia",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem curta na aproximação, logo após a Curva 5.",
+        "kerbAdvice": "Use a zebra interna esquerda para fechar a curva.",
+        "drivingTip": "Esquerda média depois de uma aproximação curta: frear sem reduzir demais e já preparar a sequência rumo ao Hayshed."
+      },
+      "8": {
+        "name": "Lukey Heights",
+        "apexType": "Duplo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Redução de uma marcha na entrada, em subida.",
+        "kerbAdvice": "Use o ápice interno nos dois trechos da curva.",
+        "drivingTip": "Esquerda de duplo ápice em subida e cega: entre firme, porque a subida segura o carro, e prepare a descida para o MG."
+      },
+      "10": {
+        "name": "MG Corner",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem forte logo após a descida de Lukey Heights.",
+        "kerbAdvice": "Ápice tardio na zebra interna à direita.",
+        "drivingTip": "Direita lenta e fechada: sair rápido vale mais do que carregar velocidade no meio, porque a Curva 11 e a reta vêm em seguida."
+      }
+    }
+  },
+  "notes": "Sentido anti-horário conferido na geometria: a Curva 1 (Doohan, à direita) e os nós OSM 'Doohan Corner', 'Stoner Corner', 'Honda corner' e 'MG Corner' caem a menos de 15 m das âncoras. Numeração por fontes secundárias (Andrew Pitt, bikereview; Speedcafe): 5 e 6 = aproximação e Siberia, 7 = Hayshed, 8–9 = Lukey Heights (duplo ápice), 10 = MG, 11 e 12 sem nome oficial. As Curvas 5, 7 e 11 são as menos seguras (±40 m). Ano de abertura: a Wikipédia dá 15/12/1952 para o circuito moderno; o iRacing fala na primeira corrida em 1956 — usamos 1952. Largada estimada no meio do pit lane do OSM (precisão ~±50 m). Recorde: melhor volta absoluta em corrida (Brabham BT62, categoria sports car), Wikipédia. As dicas de frenagem vêm de um guia de motociclismo adaptado e não trazem metragem; altitude não verificada."
+}

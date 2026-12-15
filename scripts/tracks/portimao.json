@@ -1,0 +1,153 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Algarve_International_Circuit",
+    "https://airaceengineer.com/circuits/f1-aut-dromo-internacional-do-algarve?lang=en",
+    "https://www.openstreetmap.org/relation/7509968"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4653,
+      "corners": 15,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:18.750",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes W11",
+        "year": 2020
+      },
+      "startFinish": [
+        -8.6299791,
+        37.2298018
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -8.632052,
+          "lat": 37.235563
+        },
+        {
+          "number": 2,
+          "lon": -8.63046,
+          "lat": 37.23648
+        },
+        {
+          "number": 3,
+          "name": "Curva Lagos",
+          "lon": -8.628868,
+          "lat": 37.236075
+        },
+        {
+          "number": 4,
+          "lon": -8.630057,
+          "lat": 37.23519
+        },
+        {
+          "number": 5,
+          "name": "Curva Torre VIP",
+          "lon": -8.628183,
+          "lat": 37.230299
+        },
+        {
+          "number": 6,
+          "lon": -8.627848,
+          "lat": 37.232325
+        },
+        {
+          "number": 7,
+          "lon": -8.628871,
+          "lat": 37.234254
+        },
+        {
+          "number": 8,
+          "name": "Curva Samsung",
+          "lon": -8.62792,
+          "lat": 37.235176
+        },
+        {
+          "number": 9,
+          "name": "Curva Craig Jones",
+          "lon": -8.627022,
+          "lat": 37.232286
+        },
+        {
+          "number": 10,
+          "name": "Curva Portimão",
+          "lon": -8.624758,
+          "lat": 37.230985
+        },
+        {
+          "number": 11,
+          "lon": -8.624378,
+          "lat": 37.230299
+        },
+        {
+          "number": 12,
+          "lon": -8.62644,
+          "lat": 37.2296
+        },
+        {
+          "number": 13,
+          "lon": -8.626796,
+          "lat": 37.227592
+        },
+        {
+          "number": 14,
+          "name": "Curva Sagres",
+          "lon": -8.625276,
+          "lat": 37.228766
+        },
+        {
+          "number": 15,
+          "name": "Curva Galp",
+          "lon": -8.626945,
+          "lat": 37.226109
+        }
+      ]
+    }
+  },
+  "notes": "Geometria: os 34 ways da relation OSM 7509968, que formam um laço único do traçado GP (4.648 m medidos × 4.653 oficiais); não há variante curta nem pit lane na relation. Largada/chegada: nó OSM 5006070798 (raceway=finish), a ~11 m da posição projetada do mapa do airaceengineer; precisão estimada ±15 m. O nó raceway=start (5006082198) marca o grid, ~260 m adiante, e não foi usado. Âncoras: numeração e posição do mapa do airaceengineer (ajuste de 1,4 m médio sobre a linha OSM); nas curvas fechadas (1, 3, 5, 8, 11, 13, 14) o ápice foi levado ao pico de curvatura da linha OSM, que tem nós esparsos (erro de 10–40 m). Lados conferidos pela geometria: D D D E E E D D E D D E E D D. Nomes de curva: só a marcação dos ways no OSM (fonte declarada: desenho do Wikimedia Commons), não confirmados em fonte oficial; o OSM usa outra numeração (pula a curva 2 da F1) e o way 'Curva Portimão' cobre as curvas 10 e 11 — o nome ficou na 10. Inauguração (2/11/2008), F1 2020-2021 e recorde conferidos.",
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        363133199,
+        511858148,
+        363133200,
+        157736307,
+        511858151,
+        511858149,
+        511858150,
+        511858549,
+        363133201,
+        511858548,
+        511858547,
+        363133187,
+        511858546,
+        511859284,
+        363133194,
+        511858536,
+        363133190,
+        511858533,
+        511858543,
+        511858539,
+        511859291,
+        511859290,
+        511859289,
+        363133193,
+        511859287,
+        511859288,
+        511859286,
+        363133197,
+        511859285,
+        511859282,
+        363133196,
+        511859283,
+        363133198,
+        363133195
+      ],
+      "resample": 240
+    }
+  ]
+}

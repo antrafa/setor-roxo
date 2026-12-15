@@ -1,0 +1,153 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hockenheimring",
+    "https://commons.wikimedia.org/wiki/File:Hockenheim2012.svg",
+    "https://commons.wikimedia.org/wiki/File:Circuit_Hockenheimring-2002.svg",
+    "https://airaceengineer.com/circuits/f1-hockenheimring?lang=en",
+    "https://www.skysports.com/f1/gallery/12737/7553608/hockenheim-track-guide",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=8.560,49.322,8.590,49.337"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Traçado GP",
+      "kind": "ways",
+      "osm_ids": [
+        117568833,
+        117568830,
+        1386056979,
+        117568831,
+        117570493,
+        446193573,
+        117570506,
+        117570503,
+        117570502,
+        117570507,
+        15444543,
+        117570511,
+        117570513,
+        117570496,
+        117570499,
+        117568832
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4574,
+      "corners": 17,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:13.780",
+        "driver": "Kimi Räikkönen",
+        "car": "McLaren MP4-19B",
+        "year": 2004
+      },
+      "startFinish": [
+        8.5658357,
+        49.3277648
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Nordkurve",
+          "lon": 8.564212,
+          "lat": 49.329897
+        },
+        {
+          "number": 2,
+          "lon": 8.569172,
+          "lat": 49.333817
+        },
+        {
+          "number": 3,
+          "lon": 8.569585,
+          "lat": 49.333474
+        },
+        {
+          "number": 4,
+          "lon": 8.569745,
+          "lat": 49.33277
+        },
+        {
+          "number": 5,
+          "name": "Parabolika",
+          "lon": 8.577288,
+          "lat": 49.331145
+        },
+        {
+          "number": 6,
+          "name": "Spitzkehre",
+          "lon": 8.584326,
+          "lat": 49.332526
+        },
+        {
+          "number": 7,
+          "lon": 8.579532,
+          "lat": 49.330336
+        },
+        {
+          "number": 8,
+          "name": "Mercedes-Arena",
+          "lon": 8.575518,
+          "lat": 49.330559
+        },
+        {
+          "number": 9,
+          "lon": 8.575617,
+          "lat": 49.329641
+        },
+        {
+          "number": 10,
+          "lon": 8.576,
+          "lat": 49.329221
+        },
+        {
+          "number": 11,
+          "name": "Mobil 1 Kurve",
+          "lon": 8.571372,
+          "lat": 49.326852
+        },
+        {
+          "number": 12,
+          "name": "Sachs-Kurve",
+          "lon": 8.567425,
+          "lat": 49.32865
+        },
+        {
+          "number": 13,
+          "lon": 8.567698,
+          "lat": 49.327512
+        },
+        {
+          "number": 14,
+          "lon": 8.568572,
+          "lat": 49.327168
+        },
+        {
+          "number": 15,
+          "lon": 8.569417,
+          "lat": 49.326361
+        },
+        {
+          "number": 16,
+          "name": "Südkurve",
+          "lon": 8.567951,
+          "lat": 49.325595
+        },
+        {
+          "number": 17,
+          "lon": 8.567197,
+          "lat": 49.32595
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Criado em 1932 e famoso pelas longas retas na floresta até 2001; em 2002 foi encurtado para o formato atual de 4,574 km, mantendo o histórico estádio do Motodrom."
+    ]
+  },
+  "notes": "A relation 2215776 é o multipolígono da área (sports_centre), não a pista. Agora: 16 ways highway=raceway do GP (sem Boxengasse, Kurzanbindung, Schikanenvariante, rallycross e quarter-mile); medido 4.565 m (-0,2%), horário. Largada: nó OSM 395005281 'Start-Ziel' (raceway=start-finish), precisão ~10 m. Curvas: o mapa da Wikimedia (Hockenheim2012.svg) numera 16 e põe a Südkurve como 16; a F1 conta 17 e (Sky Sports) a 16 é a primeira parte da curva final e a 17 a fecha — dividi a Südkurve em 16 e 17 (dois picos de curvatura). Nomes só onde o mapa da Wikimedia dá: Nordkurve, Parabolika, Spitzkehre (Hairpin), Mercedes(-Arena), Mobil 1, Sachs, Südkurve. O OSM chama a T1 de 'Ravenol-Kurve' e a T2 de 'Bernie-Ecclestone-Kurve' (nomes de patrocínio, não usei). Âncoras 3 e 9 são curvas suaves (pico fraco de curvatura), posição aproximada. elevationM (148) não verificado."
+}

@@ -1,0 +1,127 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Virginia_International_Raceway",
+    "https://racer.com/2013/08/23/vir-bids-goodbye-to-the-oak-tree/",
+    "https://www.autoblog.com/2013/07/03/virs-famed-oak-tree-falls/",
+    "https://nnjr-pca.com/wp-content/uploads/2019/10/VIR-Turn-by-Turn-2019.pdf"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5262,
+      "corners": 17,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:36.112",
+        "driver": "Lucas Luhr",
+        "car": "HPD ARX-03a",
+        "year": 2012
+      },
+      "startFinish": [
+        -79.2063041,
+        36.5688019
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -79.2021907,
+          "lat": 36.5683573
+        },
+        {
+          "number": 2,
+          "lon": -79.2050092,
+          "lat": 36.5682713
+        },
+        {
+          "number": 3,
+          "name": "NASCAR Bend",
+          "lon": -79.2063248,
+          "lat": 36.5678467
+        },
+        {
+          "number": 4,
+          "lon": -79.2057711,
+          "lat": 36.5660858
+        },
+        {
+          "number": 5,
+          "lon": -79.2045315,
+          "lat": 36.5659036
+        },
+        {
+          "number": 6,
+          "name": "Snake",
+          "lon": -79.2045001,
+          "lat": 36.5641348
+        },
+        {
+          "number": 7,
+          "lon": -79.2048697,
+          "lat": 36.5596451
+        },
+        {
+          "number": 8,
+          "lon": -79.2046315,
+          "lat": 36.5586707
+        },
+        {
+          "number": 9,
+          "lon": -79.2046189,
+          "lat": 36.556975
+        },
+        {
+          "number": 10,
+          "name": "South Bend",
+          "lon": -79.2053627,
+          "lat": 36.5550431
+        },
+        {
+          "number": 11,
+          "lon": -79.2043589,
+          "lat": 36.5523802
+        },
+        {
+          "number": 12,
+          "name": "Oak Tree",
+          "lon": -79.2050794,
+          "lat": 36.5519145
+        },
+        {
+          "number": 13,
+          "lon": -79.2112867,
+          "lat": 36.5617517
+        },
+        {
+          "number": 14,
+          "name": "Roller Coaster",
+          "lon": -79.2119996,
+          "lat": 36.5624219
+        },
+        {
+          "number": 15,
+          "lon": -79.2114351,
+          "lat": 36.5631157
+        },
+        {
+          "number": 16,
+          "lon": -79.2119977,
+          "lat": 36.5647843
+        },
+        {
+          "number": 17,
+          "name": "Hog Pen",
+          "lon": -79.2126004,
+          "lat": 36.566394
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:36.112",
+      "driver": "Lucas Luhr",
+      "car": "HPD ARX-03a",
+      "year": 2012
+    }
+  },
+  "notes": "Recorde corrigido: 1:35.803 de Colin Braun (2013) não confere como recorde em corrida; o oficial é 1:36.112 de Lucas Luhr (HPD ARX-03a, LMP1), ALMS 2012. Âncoras das curvas (reparo de dez/2026): o track-atlas numerava subdivisões como curvas (Left Hook 4, Snake 7, South Bend 12, Oak Tree 13) e não tinha a curva 13. Refeitas as 17 âncoras pela numeração do guia 'VIR Turn by Turn' do NNJR-PCA (2019): 1 direita, 2 esquerda, 3 NASCAR Bend, 4 (4a/4b, âncora na 4a), 5 (5a/5b), 6 Snake (6a/6b), 7–9 Climbing Esses (âncora da 8 na 8a), 10 South Bend, 11–12 Oak Tree (o guia diz que a curva 12 ainda se chama Oak Tree), 13–15 Roller Coaster, 16 (16a/16b, âncora na 16a) e 17 Hog Pen. A Wikipedia põe Oak Tree na 11 e Roller Coaster na 14; usei o guia, que descreve curva por curva. Horseshoe e Left Hook do atlas ficaram sem nome por falta de fonte que os numere. Largada: ponto start_finish do track-atlas, precisão ~50 m. Queda da Oak Tree em julho de 2013 confere; reabertura em 2000 confere."
+}

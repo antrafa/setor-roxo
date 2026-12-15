@@ -1,0 +1,183 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Portland_International_Raceway",
+    "https://www.iracing.com/tracks/portland-international-raceway/",
+    "https://api.openstreetmap.org/api/0.6/way/5529392/full.json",
+    "https://api.openstreetmap.org/api/0.6/way/1315957510/full.json",
+    "https://api.openstreetmap.org/api/0.6/way/1315957509/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Grand Prix Circuit",
+      "kind": "ways",
+      "osm_ids": [
+        5529392,
+        1315957510,
+        1315957509
+      ],
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Grand Prix Circuit (com chicane)",
+      "lengthM": 3166,
+      "corners": 12,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "0:58.740",
+        "driver": "Carlos Muñoz",
+        "car": "Dallara IR-18 (IndyCar)",
+        "year": 2018
+      },
+      "startFinish": [
+        -122.692942,
+        45.594599
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Shelton Chicane",
+          "lon": -122.698209,
+          "lat": 45.596023
+        },
+        {
+          "number": 2,
+          "name": "Shelton Chicane",
+          "lon": -122.698162,
+          "lat": 45.596623
+        },
+        {
+          "number": 3,
+          "lon": -122.699752,
+          "lat": 45.596446
+        },
+        {
+          "number": 4,
+          "lon": -122.702931,
+          "lat": 45.597401
+        },
+        {
+          "number": 5,
+          "lon": -122.701844,
+          "lat": 45.598746
+        },
+        {
+          "number": 6,
+          "lon": -122.700252,
+          "lat": 45.59793
+        },
+        {
+          "number": 7,
+          "lon": -122.699282,
+          "lat": 45.599954
+        },
+        {
+          "number": 8,
+          "lon": -122.697545,
+          "lat": 45.599558
+        },
+        {
+          "number": 9,
+          "lon": -122.696113,
+          "lat": 45.599466
+        },
+        {
+          "number": 10,
+          "lon": -122.689584,
+          "lat": 45.595396
+        },
+        {
+          "number": 11,
+          "lon": -122.688608,
+          "lat": 45.595081
+        },
+        {
+          "number": 12,
+          "lon": -122.687913,
+          "lat": 45.593822
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Portland International Raceway",
+    "aka": [
+      "PIR",
+      "Grand Prix of Portland"
+    ],
+    "countryCode": "US",
+    "countryNamePt": "Estados Unidos",
+    "city": "Portland",
+    "region": "Oregon",
+    "openedYear": 1961,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "Indy",
+      "Stock Car"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito horário e plano de 3,166 km e 12 curvas no West Delta Park, em Portland. A longa reta dos boxes termina na Shelton Chicane, iniciada por uma direita forte que costuma causar confusão na largada; depois vêm curvas médias, uma reta oposta levemente curva e a longa direita final. Superfície mista de asfalto e concreto.",
+    "history": [
+      "A área era a cidade de Vanport, destruída pela enchente de 30 de maio de 1948. As primeiras corridas, em 1961, usaram as ruas que sobraram, durante o Rose Festival — origem da Rose Cup.",
+      "A CART/Champ Car correu lá de 1984 a 2007 (com a primeira vitória de Al Unser Jr. em 1984), e a IndyCar voltou em 2018 com o Grand Prix of Portland.",
+      "A reforma de 2007–2008 repavimentou a pista e mexeu nas Curvas 4 a 7; a 7 ficou mais fechada para reduzir a velocidade antes da reta oposta."
+    ],
+    "trivia": [
+      "Em 1986, Mario Andretti venceu o filho Michael por 0,070 s, então a chegada mais apertada da história da Indy.",
+      "Em 1997, Mark Blundell venceu numa chegada de três carros lado a lado, 0,027 s à frente de Gil de Ferran.",
+      "A Shelton Chicane homenageia Monte Shelton, ídolo local das corridas de Vanport.",
+      "A pista recebeu a Fórmula E em 2023 e 2024 e a NASCAR Xfinity de 2022 a 2025."
+    ],
+    "technicalProfile": {
+      "downforce": "Baixo a médio: pista plana, com retas longas.",
+      "braking": "Alto na Shelton Chicane, ao fim da reta dos boxes, e na Curva 7.",
+      "tyreWear": "Médio; a superfície mista de asfalto e concreto muda a aderência ao longo da volta.",
+      "overtaking": "Na freada da Shelton Chicane, sobretudo na largada e nas relargadas.",
+      "weatherNote": "A IndyCar corre lá no fim do verão; fora dessa época, a chuva do noroeste americano é frequente."
+    },
+    "classGuides": {
+      "gt3": "A volta gira em torno da Shelton Chicane: frear reto, aceitar a primeira direita e sair alinhado da esquerda. Depois, a Curva 7 decide a velocidade em toda a reta oposta.",
+      "f1": "Com carro de fórmula (referência IndyCar, voltas abaixo de 1 minuto), a chicane e a Curva 7 são as freadas que valem tempo; a reta oposta, levemente curva, é feita com o acelerador no fundo."
+    },
+    "commonMistakes": [
+      "Frear tarde na Shelton Chicane na largada e causar (ou sofrer) um acidente: a primeira perna é uma direita forte.",
+      "Cortar demais as zebras da chicane e desestabilizar o carro para a perna seguinte.",
+      "Errar a Curva 7, a última antes da reta oposta, e perder velocidade em toda a reta."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Shelton Chicane",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem forte em linha reta no fim da reta dos boxes.",
+        "kerbAdvice": "Não salte a zebra interna com o carro ainda freando.",
+        "drivingTip": "Direita forte que abre a chicane e costuma gerar confusão na largada. Garanta a freada reta e pense na saída da perna seguinte."
+      },
+      "2": {
+        "name": "Shelton Chicane",
+        "apexType": "Precoce",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem nova frenagem; mudança de direção.",
+        "kerbAdvice": "Use a zebra de saída com moderação.",
+        "drivingTip": "Segunda perna, à esquerda: sacrifique a entrada para acelerar cedo e reto."
+      },
+      "7": {
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem antes de apontar; a curva foi fechada na reforma de 2008 justamente para reduzir a velocidade.",
+        "kerbAdvice": "Ápice tardio na zebra interna à direita.",
+        "drivingTip": "Última curva antes da reta oposta: cada km/h a mais na saída aparece até o fim da reta."
+      }
+    }
+  },
+  "notes": "Geometria: ways OSM 5529392 (reta e grampo final), 1315957510 ('Shelton Chicane') e 1315957509; mede 3159 m (-0,2%). O way 1184207349 é o atalho sem chicane e ficou de fora. Numeração casada por curvatura: 1–3 chicane (direita, esquerda, direita), 4–5 a longa direita do fundo (dois ápices), 6 esquerda, 7 direita fechada antes da reta oposta, 8–9 dobras leves na reta oposta, 10–11 esquerda-direita e 12 a longa direita final. As Curvas 4, 5, 8, 9 e 12 não foram conferidas num mapa oficial (±40 m). O nome 'Festival Curves', comum em transmissões, não aparece nas fontes lidas e ficou de fora. Largada estimada no meio do pit lane do OSM (precisão ~±60 m). Recorde: Carlos Muñoz, IndyCar 2018, Wikipédia (0:58.7403). Altitude não verificada."
+}

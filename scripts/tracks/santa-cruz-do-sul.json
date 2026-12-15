@@ -1,0 +1,215 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_de_Santa_Cruz_do_Sul",
+    "https://pt.wikipedia.org/wiki/Autódromo_Internacional_de_Santa_Cruz_do_Sul",
+    "https://commons.wikimedia.org/wiki/File:Autódromo_Internacional_de_Santa_Cruz_do_Sul.svg",
+    "https://www.openstreetmap.org/way/281440036",
+    "https://www.openstreetmap.org/way/563034487",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (imagem de satélite, posição do grid e da linha)"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Completo",
+      "kind": "way",
+      "osm_id": 281440036
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito Completo",
+      "lengthM": 3531,
+      "corners": 14,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:10.468",
+        "driver": "Pedro Piquet",
+        "car": "Dallara F309",
+        "year": 2015
+      },
+      "startFinish": [
+        -52.434372,
+        -29.80143
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -52.432503,
+          "lat": -29.796922
+        },
+        {
+          "number": 2,
+          "lon": -52.434278,
+          "lat": -29.796712
+        },
+        {
+          "number": 3,
+          "lon": -52.43464,
+          "lat": -29.796953
+        },
+        {
+          "number": 4,
+          "lon": -52.435879,
+          "lat": -29.79694
+        },
+        {
+          "number": 5,
+          "lon": -52.437888,
+          "lat": -29.796512
+        },
+        {
+          "number": 6,
+          "lon": -52.439003,
+          "lat": -29.796059
+        },
+        {
+          "number": 7,
+          "lon": -52.438383,
+          "lat": -29.797002
+        },
+        {
+          "number": 8,
+          "lon": -52.435631,
+          "lat": -29.799581
+        },
+        {
+          "number": 9,
+          "lon": -52.434936,
+          "lat": -29.799494
+        },
+        {
+          "number": 10,
+          "lon": -52.4354,
+          "lat": -29.800451
+        },
+        {
+          "number": 11,
+          "lon": -52.437354,
+          "lat": -29.799236
+        },
+        {
+          "number": 12,
+          "lon": -52.438068,
+          "lat": -29.802053
+        },
+        {
+          "number": 13,
+          "lon": -52.438718,
+          "lat": -29.802686
+        },
+        {
+          "number": 14,
+          "lon": -52.435706,
+          "lat": -29.80382
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Autódromo Internacional de Santa Cruz do Sul",
+    "aka": [
+      "Santa Cruz do Sul",
+      "Santa Cruz"
+    ],
+    "countryCode": "BR",
+    "countryNamePt": "Brasil",
+    "city": "Santa Cruz do Sul",
+    "region": "RS",
+    "openedYear": 2005,
+    "elevationM": 69,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "Stock Car",
+      "GT3",
+      "Endurance"
+    ],
+    "simulators": [
+      "AMS2"
+    ],
+    "summary": "Circuito gaúcho de 3,531 km e 14 curvas no sentido anti-horário, com curvas de altíssima, média e baixa velocidade: um grampo apertado no alto da pista, um gancho no miolo e uma sequência longa de curvas à esquerda até a reta principal.",
+    "history": [
+      "Inaugurado em 12 de junho de 2005 na região central do Rio Grande do Sul, recebeu a Stock Car já no ano de abertura.",
+      "Foi palco da F3 Sul-Americana, da F3 Brasil, da Fórmula Truck, da Copa Truck, da NASCAR Brasil e do Império Endurance Brasil.",
+      "Em 26 de junho de 2015, Pedro Piquet cravou 1min10s468 com um F3, volta com média acima de 180 km/h que segue como recorde da pista."
+    ],
+    "trivia": [
+      "O Esse, a Ferradura e os esses de alta são citados entre as curvas mais desafiadoras do automobilismo brasileiro.",
+      "Metade das 14 curvas é à esquerda, e as mais longas (T6, T11 e T13) castigam os pneus do lado direito.",
+      "O grid fica em frente aos boxes, no início da longa reta que leva à Curva 1."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto (muitas curvas de média e alta no segundo e no terceiro setor)",
+      "braking": "Médio — freada mais forte na T1, no fim da reta principal",
+      "tyreWear": "Alto nos pneus direitos pelas longas curvas à esquerda (T6, T11 e T13)",
+      "overtaking": "Na freada da T1 com vácuo da reta principal; segunda chance na T9",
+      "weatherNote": "Interior gaúcho: inverno frio e chuvoso, verão quente que derruba a aderência à tarde."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a T1 é a grande freada da volta. Do grampo da T6 até o gancho da T9–T10, ritmo e tração contam mais que a freada; nas longas T11 e T13, carregue velocidade com o volante suave.",
+      "f1": "Com fórmulas, a carga aerodinâmica aparece nas curvas longas à esquerda do terceiro setor; a saída da T14 define a velocidade em toda a reta principal."
+    },
+    "commonMistakes": [
+      "Frear tarde na T1 e sair largo, perdendo a linha da sequência T2–T3.",
+      "Entrar rápido demais no grampo da T6 e escorregar de frente na saída.",
+      "Acelerar cedo na T13 e não conseguir fechar a T14, perdendo a reta principal."
+    ],
+    "cornersOverride": {
+      "1": {
+        "apexType": "Tardio",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada mais forte da volta, no fim da reta principal de cerca de 800 m.",
+        "kerbAdvice": "Use a zebra interna à esquerda sem exagero.",
+        "drivingTip": "Principal ponto de ultrapassagem. Freie com o carro reto e aponte tarde para sair alinhado rumo ao S da T2–T3."
+      },
+      "6": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada moderada depois da T5, na entrada do grampo.",
+        "kerbAdvice": "Zebra interna à esquerda ajuda no ápice; evite a externa na saída.",
+        "drivingTip": "Grampo longo à esquerda no ponto mais alto do mapa. Paciência: o ápice vem tarde e a saída abre a descida para a T7."
+      },
+      "9": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada no fim da diagonal que desce da T7.",
+        "kerbAdvice": "Zebra interna à direita curta; cuidado com a saída para a T10.",
+        "drivingTip": "Gancho fechado à direita, emendado na T10. Sacrifique a T9 para sair bem da T10."
+      },
+      "11": {
+        "apexType": "Geométrico",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "4ª–5ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada leve ou só redução na entrada.",
+        "kerbAdvice": "Mantenha o carro longe da zebra externa no meio da curva.",
+        "drivingTip": "Curva longa à esquerda, de quase 180°. Volante constante e acelerador progressivo."
+      },
+      "13": {
+        "apexType": "Geométrico",
+        "gearGt3": "4ª",
+        "gearF1": "5ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freada forte; alivie e reduza uma marcha.",
+        "kerbAdvice": "Zebra interna à esquerda ajuda a fechar.",
+        "drivingTip": "Segunda curva longa à esquerda; prepare a posição para a T14."
+      },
+      "14": {
+        "apexType": "Precoce",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem freada.",
+        "kerbAdvice": "Use toda a zebra de saída.",
+        "drivingTip": "Última curva, à esquerda, que abre a reta principal: a saída vale a volta inteira."
+      }
+    }
+  },
+  "notes": "Extensão (3.531 m) e 14 curvas pelas Wikipédias en e pt; OSM mede 3.459 m (−2,0%, dentro do limite). Sentido anti-horário pelo mapa do Commons (as fontes não dizem em texto); a numeração do mapa bate em ordem e lado com as curvas medidas (T4 é uma curva leve à direita). Recorde: 1:10.468, Pedro Piquet, F3 2015 (Wikipédia en e pt; a ficha da pt ainda mostra 1:11.912 de 2007, desatualizado). Largada posta no fim do grid pintado, em frente à torre, visto no satélite (precisão ~±15 m). Nomes oficiais não verificados: a Wikipédia pt cita o Esse, a Ferradura e os esses de alta sem dizer quais curvas são, então nenhuma âncora leva nome. Altitude 69 m pelo modelo SRTM. Marchas de GT3 e F1 nas dicas são estimativas pelo raio medido na geometria (nenhum F1 correu aqui); pontos de frenagem descrevem a posição na volta, sem placa de distância."
+}

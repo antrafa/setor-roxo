@@ -1,0 +1,132 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_of_the_Americas",
+    "https://airaceengineer.com/circuits/f1-circuit-of-the-americas?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5513,
+      "corners": 20,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:36.169",
+        "driver": "Charles Leclerc",
+        "car": "Ferrari SF90",
+        "year": 2019
+      },
+      "startFinish": [
+        -97.6422581,
+        30.1335239
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -97.6371107,
+          "lat": 30.130101
+        },
+        {
+          "number": 2,
+          "lon": -97.6373174,
+          "lat": 30.1320224
+        },
+        {
+          "number": 3,
+          "lon": -97.6353465,
+          "lat": 30.1334558
+        },
+        {
+          "number": 4,
+          "lon": -97.6348002,
+          "lat": 30.1342024
+        },
+        {
+          "number": 5,
+          "lon": -97.6340983,
+          "lat": 30.1346272
+        },
+        {
+          "number": 6,
+          "lon": -97.6336776,
+          "lat": 30.1353992
+        },
+        {
+          "number": 7,
+          "lon": -97.6314398,
+          "lat": 30.1358351
+        },
+        {
+          "number": 8,
+          "lon": -97.6300227,
+          "lat": 30.1365783
+        },
+        {
+          "number": 9,
+          "lon": -97.6292498,
+          "lat": 30.1363952
+        },
+        {
+          "number": 10,
+          "lon": -97.6272828,
+          "lat": 30.1364794
+        },
+        {
+          "number": 11,
+          "lon": -97.6245472,
+          "lat": 30.139145
+        },
+        {
+          "number": 12,
+          "lon": -97.6363297,
+          "lat": 30.1373909
+        },
+        {
+          "number": 13,
+          "lon": -97.6354882,
+          "lat": 30.1358463
+        },
+        {
+          "number": 14,
+          "lon": -97.6360696,
+          "lat": 30.1355292
+        },
+        {
+          "number": 15,
+          "lon": -97.6374794,
+          "lat": 30.136605
+        },
+        {
+          "number": 16,
+          "lon": -97.636889,
+          "lat": 30.1350733
+        },
+        {
+          "number": 17,
+          "lon": -97.6372835,
+          "lat": 30.1339197
+        },
+        {
+          "number": 18,
+          "lon": -97.6389044,
+          "lat": 30.133795
+        },
+        {
+          "number": 19,
+          "lon": -97.6403984,
+          "lat": 30.1353346
+        },
+        {
+          "number": 20,
+          "lon": -97.6432192,
+          "lat": 30.1346391
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Inaugurado em 2012 para devolver a Fórmula 1 aos Estados Unidos, com traçado concebido por Tavo Hellmund e Kevin Schwantz e projetado por Hermann Tilke.",
+      "Sedia F1, WEC (Lone Star Le Mans), MotoGP e GT World Challenge America."
+    ]
+  },
+  "notes": "Extensão oficial 5.513 m (o catálogo mostrava 5.515 m, medido). Projeto: a Wikipedia credita Hellmund e Schwantz com Tilke; o texto citava só Tilke e Hellmund. WEC: Lone Star Le Mans 2013-2017, 2020 e 2024 em diante (Wikipedia). Não verificado: 'mais de 40 m de subida na Curva 1' e ondulações na reta oposta. Reparo de curvas (dez/2026): o track-atlas punha as curvas 15 e 16 no mesmo grampo à esquerda e só duas marcas no trecho de três curvas à direita (16-17-18, inspirado na curva 8 de Istambul). Agora 15 = grampo à esquerda, 16-17-18 = a sequência à direita, 19 e 20 = as duas à esquerda antes da reta (Wikipedia). Curvas 1-14 e 19-20 já estavam no ápice; foram recolocadas nos picos de curvatura. Largada: ponto start_finish do atlas, que coincide com o nó OSM raceway=finish 13826373967 (linha de chegada); o OSM tem outro nó raceway=start-finish ~300 m adiante na reta, provavelmente a linha de largada do grid, não usado. Ápices de 17 (curva de vários ápices) e 6 (curva longa) são aproximados."
+}

@@ -1,0 +1,102 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bahrain_International_Circuit",
+    "https://airaceengineer.com/circuits/f1-bahrain-international-circuit?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5412,
+      "corners": 15,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:31.447",
+        "driver": "Pedro de la Rosa",
+        "car": "McLaren MP4-20",
+        "year": 2005
+      },
+      "startFinish": [
+        50.5104896,
+        26.0323861
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Michael Schumacher",
+          "lon": 50.510752,
+          "lat": 26.036886
+        },
+        {
+          "number": 2,
+          "lon": 50.51152,
+          "lat": 26.036359
+        },
+        {
+          "number": 3,
+          "lon": 50.512633,
+          "lat": 26.036609
+        },
+        {
+          "number": 4,
+          "lon": 50.518335,
+          "lat": 26.035592
+        },
+        {
+          "number": 5,
+          "lon": 50.516612,
+          "lat": 26.033855
+        },
+        {
+          "number": 6,
+          "lon": 50.516155,
+          "lat": 26.033142
+        },
+        {
+          "number": 7,
+          "lon": 50.514949,
+          "lat": 26.033096
+        },
+        {
+          "number": 8,
+          "lon": 50.513251,
+          "lat": 26.031482
+        },
+        {
+          "number": 9,
+          "lon": 50.513468,
+          "lat": 26.03474
+        },
+        {
+          "number": 10,
+          "lon": 50.512827,
+          "lat": 26.03532
+        },
+        {
+          "number": 11,
+          "lon": 50.51242,
+          "lat": 26.028849
+        },
+        {
+          "number": 12,
+          "lon": 50.515019,
+          "lat": 26.030678
+        },
+        {
+          "number": 13,
+          "lon": 50.517476,
+          "lat": 26.029665
+        },
+        {
+          "number": 14,
+          "lon": 50.510661,
+          "lat": 26.026086
+        },
+        {
+          "number": 15,
+          "lon": 50.510256,
+          "lat": 26.026923
+        }
+      ]
+    }
+  },
+  "notes": "Tudo conferido (extensão, curvas, sentido, recorde, abertura em 2004). Não verificado: afirmações de trivia sobre a curva 10 e degradação de pneus (opinião técnica). Reparo da geometria do track-atlas: a linha do atlas começava na saída da curva 13 e os pontos de curva estavam fora das curvas reais (5 de 15 com o lado certo). Agora: 15 âncoras na numeração oficial casadas pela curvatura (D-E-D-D-E-D-E-D-E-E-E-D-D-D-D), sentido horário (confere com o atlas), largada projetada na reta dos boxes em frente ao centro da arquibancada principal (OSM way 187123419). O OSM não tem nó de largada: precisão da largada ±100 m. A curva 5 é uma dobra rápida de pouca curvatura na linha do atlas; âncora com precisão de ±20 m."
+}

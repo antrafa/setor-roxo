@@ -1,0 +1,161 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
+    "https://airaceengineer.com/circuits/f1-circuit-de-monaco?lang=en",
+    "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 3337,
+      "corners": 19,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:12.909",
+        "driver": "Lewis Hamilton",
+        "car": "Mercedes W12",
+        "year": 2021
+      },
+      "startFinish": [
+        7.4212652,
+        43.7350269
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Sainte Dévote",
+          "lon": 7.421513,
+          "lat": 43.736912
+        },
+        {
+          "number": 2,
+          "name": "Beau Rivage",
+          "lon": 7.424939,
+          "lat": 43.737452
+        },
+        {
+          "number": 3,
+          "name": "Massenet",
+          "lon": 7.427854,
+          "lat": 43.738684
+        },
+        {
+          "number": 4,
+          "name": "Casino",
+          "lon": 7.427177,
+          "lat": 43.739448
+        },
+        {
+          "number": 5,
+          "name": "Mirabeau Haute",
+          "lon": 7.428888,
+          "lat": 43.741103
+        },
+        {
+          "number": 6,
+          "name": "Fairmont Hairpin",
+          "lon": 7.429689,
+          "lat": 43.740226
+        },
+        {
+          "number": 7,
+          "name": "Mirabeau Bas",
+          "lon": 7.429302,
+          "lat": 43.740824
+        },
+        {
+          "number": 8,
+          "name": "Portier",
+          "lon": 7.430289,
+          "lat": 43.741079
+        },
+        {
+          "number": 9,
+          "name": "Tunnel",
+          "lon": 7.429661,
+          "lat": 43.738843
+        },
+        {
+          "number": 10,
+          "name": "Nouvelle Chicane",
+          "lon": 7.425538,
+          "lat": 43.737236
+        },
+        {
+          "number": 11,
+          "name": "Nouvelle Chicane",
+          "lon": 7.425333,
+          "lat": 43.737008
+        },
+        {
+          "number": 12,
+          "name": "Tabac",
+          "lon": 7.422144,
+          "lat": 43.736711
+        },
+        {
+          "number": 13,
+          "name": "Piscine",
+          "lon": 7.421824,
+          "lat": 43.735464
+        },
+        {
+          "number": 14,
+          "name": "Piscine",
+          "lon": 7.422168,
+          "lat": 43.735212
+        },
+        {
+          "number": 15,
+          "name": "Piscine",
+          "lon": 7.422472,
+          "lat": 43.73408
+        },
+        {
+          "number": 16,
+          "name": "Piscine",
+          "lon": 7.422209,
+          "lat": 43.733848
+        },
+        {
+          "number": 17,
+          "lon": 7.422905,
+          "lat": 43.732907
+        },
+        {
+          "number": 18,
+          "name": "La Rascasse",
+          "lon": 7.423498,
+          "lat": 43.732565
+        },
+        {
+          "number": 19,
+          "name": "Antony Noghès",
+          "lon": 7.422548,
+          "lat": 43.732375
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "cornersOverride": {
+      "5": {
+        "name": "Mirabeau Haute"
+      },
+      "7": {
+        "name": "Mirabeau Bas"
+      },
+      "18": {
+        "name": "La Rascasse",
+        "gearGt3": "1ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Logo ao sair da Piscina",
+        "kerbAdvice": "Abrace o apex à direita, colado ao guard-rail.",
+        "drivingTip": "Prepara Anthony Noghès para abrir a reta principal."
+      },
+      "17": null
+    }
+  },
+  "notes": "Reparado (geometria do track-atlas): a linha do atlas começava na saída do túnel e corria no sentido anti-horário; os pontos de curva do atlas estavam deslocados (faltava a curva 17 e a Rascasse vinha como 17). Agora: largada no nó OSM 4937755860 (raceway=start-finish, 'Depart Grand Prix de Monaco', <1 m da linha), sentido horário, 19 âncoras na numeração oficial (formula1.com) casadas pela curvatura da linha central: 1 Sainte Dévote, 2 Beau Rivage, 3 Massenet, 4 Casino, 5 Mirabeau Haute, 6 Fairmont, 7 Mirabeau Bas, 8 Portier, 9 Túnel (meio do arco), 10-11 Nouvelle Chicane, 12 Tabac, 13-16 Piscine, 17 dobra à esquerda sem nome, 18 La Rascasse, 19 Antony Noghès. Dica curada da Rascasse movida de 17 para 18 e 'apex esquerdo' corrigido para direita (a Rascasse é à direita). Precisão das âncoras: ±10 m (pico de curvatura da linha do atlas). Não verificado: 'mais de 3.000 trocas de marcha' e 'abaixo de 50 km/h' no hairpin; mês típico 'Maio' (a edição de 2026 foi em junho, não conferido em fonte)."
+}

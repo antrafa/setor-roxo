@@ -1,0 +1,107 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_Bull_Ring",
+    "https://airaceengineer.com/circuits/red-bull-ring"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4318,
+      "corners": 10,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:05.619",
+        "driver": "Carlos Sainz Jr.",
+        "car": "McLaren MCL35",
+        "year": 2020
+      },
+      "startFinish": [
+        14.766346,
+        47.220226
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Niki Lauda Kurve",
+          "lon": 14.7609789,
+          "lat": 47.2192568
+        },
+        {
+          "number": 2,
+          "lon": 14.7565528,
+          "lat": 47.2242642
+        },
+        {
+          "number": 3,
+          "name": "Remus Kurve",
+          "lon": 14.7540487,
+          "lat": 47.2261663
+        },
+        {
+          "number": 4,
+          "name": "Schlossgold",
+          "lon": 14.764575,
+          "lat": 47.2256184
+        },
+        {
+          "number": 5,
+          "lon": 14.7632704,
+          "lat": 47.2244736
+        },
+        {
+          "number": 6,
+          "name": "Rauch Kurve",
+          "lon": 14.7587882,
+          "lat": 47.2242596
+        },
+        {
+          "number": 7,
+          "name": "Würth Kurve",
+          "lon": 14.7604912,
+          "lat": 47.2220477
+        },
+        {
+          "number": 8,
+          "lon": 14.7620487,
+          "lat": 47.2227876
+        },
+        {
+          "number": 9,
+          "name": "Jochen-Rindt-Kurve",
+          "lon": 14.7696177,
+          "lat": 47.2229425
+        },
+        {
+          "number": 10,
+          "name": "Red Bull Mobile Kurve",
+          "lon": 14.7706056,
+          "lat": 47.2213367
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "cornersOverride": {
+      "2": {
+        "name": "Curva 2",
+        "gearGt3": "Sem troca",
+        "gearF1": "Sem troca",
+        "apexType": "Geométrico",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem frenagem",
+        "kerbAdvice": "Sem zebra de referência; mantenha o carro reto na subida.",
+        "drivingTip": "Dobra leve na subida feita de pé embaixo, a caminho da freada da Remus (T3)."
+      },
+      "3": {
+        "name": "Remus Kurve (T3)",
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 100 m no topo da subida",
+        "kerbAdvice": "Morda o apex interno direito e deixe o carro abrir na descida.",
+        "drivingTip": "Maior ponto de ultrapassagem da pista. Se defender o interno, garanta tração limpa na saída."
+      }
+    }
+  },
+  "notes": "Corrigido: a dica curada da Remus (T3) estava presa à curva 2 desenhada, que é a dobra da subida; movi a dica para a curva 3 e escrevi para a curva 2 uma dica curta de dobra de pé embaixo. A Wikipedia separa um traçado '2025–presente' de 4,326 km com recorde de Piastri (1:07.924), mas a própria nota diz que o traçado é o mesmo e só mudou a medição; mantive 4,318 km (F1/airaceengineer) e o recorde de Sainz 1:05.619 de 2020. Atenção: o track-atlas desenha a curva 10 como esquerda; T9 e T10 são direitas, conferir a geometria. Não verificado: '60 m de subida da T1 à T3'. Âncoras das curvas (reparo de dez/2026): a numeração do atlas confere com a oficial, mas a curva 10 estava marcada como esquerda e os pontos fora do ápice; refeitas no ápice medido. Pela linha central do atlas a curva 2 (dobra na subida) é uma leve esquerda. A curva 9 (Jochen Rindt) tem dois trechos de curvatura; a âncora fica entre eles. Largada: ponto start_finish do track-atlas, precisão ~50 m."
+}

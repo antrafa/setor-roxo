@@ -1,0 +1,89 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Canadian_Tire_Motorsport_Park",
+    "https://www.racingsportscars.com/race/Mosport-2008-08-24.html",
+    "https://grassrootsmotorsports.com/articles/go-faster-laguna-seca-sebring-vir-road-atlanta-mos/",
+    "https://api.openstreetmap.org/api/0.6/map.json?bbox=-78.6780,44.0505,-78.6700,44.0555"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 3957,
+      "corners": 10,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:05.823",
+        "driver": "Marco Werner",
+        "car": "Audi R10 TDI",
+        "year": 2008
+      },
+      "startFinish": [
+        -78.6739218,
+        44.054306
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -78.6721295,
+          "lat": 44.0537162
+        },
+        {
+          "number": 2,
+          "name": "Clayton Corner",
+          "lon": -78.6735947,
+          "lat": 44.0490722
+        },
+        {
+          "number": 3,
+          "lon": -78.6689563,
+          "lat": 44.0476227
+        },
+        {
+          "number": 4,
+          "lon": -78.6728417,
+          "lat": 44.0440944
+        },
+        {
+          "number": 5,
+          "name": "Moss Corner",
+          "lon": -78.6733233,
+          "lat": 44.0421062
+        },
+        {
+          "number": 6,
+          "lon": -78.6741611,
+          "lat": 44.04335
+        },
+        {
+          "number": 7,
+          "lon": -78.6794492,
+          "lat": 44.0489179
+        },
+        {
+          "number": 8,
+          "lon": -78.6803868,
+          "lat": 44.0525651
+        },
+        {
+          "number": 9,
+          "lon": -78.6777674,
+          "lat": 44.0534787
+        },
+        {
+          "number": 10,
+          "name": "Whites Corner",
+          "lon": -78.6768721,
+          "lat": 44.0547864
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:05.823",
+      "driver": "Marco Werner",
+      "car": "Audi R10 TDI",
+      "year": 2008
+    }
+  },
+  "notes": "Recorde corrigido: 1:04.094 não é recorde oficial em corrida (foi a pole de Rinaldo Capello em 2008); o recorde em corrida é 1:05.823 de Marco Werner (Audi R10 TDI, ALMS 2008). Âncoras das curvas (reparo de dez/2026): a numeração do track-atlas estava deslocada uma curva (a 'curva 10' dele é a curva 1 real, Clayton estava no ponto 1, Whites no 9b) e a largada ficava depois da curva 1. Largada: nó OSM 430997730 'Start' na reta dos boxes, sobre a linha central (precisão ~10 m). Numeração: Wikipedia (legendas: Clayton = curva 2, Moss = 5a/5b, curva 8 antes dos Esses, Whites = curva 10; o way OSM 'Whites Corner' cobre a direita antes da reta) e Grassroots Motorsports (1 direita, 2 esquerda de duplo ápice em descida, 3 direita cega, 4 esquerda, 8 direita no fim da reta de trás, 9 esquerda, 10 direita). Âncoras de menor confiança: 6 (esquerda na subida após a Moss, que a Wikipedia talvez chame de 5c) e 7 (dobra leve à direita na reta Mario Andretti). 'Quebec Corner' do atlas não tem fonte e foi descartado. cornersShown removido: são 10 âncoras."
+}

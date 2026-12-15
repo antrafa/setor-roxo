@@ -1,0 +1,235 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps",
+    "https://airaceengineer.com/circuits/spa",
+    "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 7004,
+      "corners": 19,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:44.701",
+        "driver": "Sergio Pérez",
+        "car": "Red Bull RB20",
+        "year": 2024
+      },
+      "startFinish": [
+        5.965163,
+        50.444064
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "La Source",
+          "lon": 5.9633584,
+          "lat": 50.4461947
+        },
+        {
+          "number": 2,
+          "name": "Eau Rouge",
+          "lon": 5.9704345,
+          "lat": 50.4425356
+        },
+        {
+          "number": 3,
+          "name": "Raidillon",
+          "lon": 5.9715938,
+          "lat": 50.4419574
+        },
+        {
+          "number": 4,
+          "name": "Raidillon",
+          "lon": 5.9720729,
+          "lat": 50.4408801
+        },
+        {
+          "number": 5,
+          "name": "Les Combes",
+          "lon": 5.9775293,
+          "lat": 50.4313804
+        },
+        {
+          "number": 6,
+          "name": "Les Combes",
+          "lon": 5.9767666,
+          "lat": 50.4308749
+        },
+        {
+          "number": 7,
+          "name": "Malmedy",
+          "lon": 5.9769931,
+          "lat": 50.4295098
+        },
+        {
+          "number": 8,
+          "name": "Bruxelles",
+          "lon": 5.9723355,
+          "lat": 50.4278605
+        },
+        {
+          "number": 9,
+          "name": "Jacky Ickx",
+          "lon": 5.9742785,
+          "lat": 50.4293022
+        },
+        {
+          "number": 10,
+          "name": "Pouhon",
+          "lon": 5.9724623,
+          "lat": 50.4339447
+        },
+        {
+          "number": 11,
+          "name": "Pouhon",
+          "lon": 5.9696653,
+          "lat": 50.4340292
+        },
+        {
+          "number": 12,
+          "name": "Fagnes",
+          "lon": 5.9665553,
+          "lat": 50.4304318
+        },
+        {
+          "number": 13,
+          "name": "Fagnes",
+          "lon": 5.9645643,
+          "lat": 50.4306994
+        },
+        {
+          "number": 14,
+          "name": "Campus",
+          "lon": 5.962037,
+          "lat": 50.4287797
+        },
+        {
+          "number": 15,
+          "name": "Paul Frère",
+          "lon": 5.959638,
+          "lat": 50.429898
+        },
+        {
+          "number": 16,
+          "name": "Blanchimont",
+          "lon": 5.9662869,
+          "lat": 50.4343489
+        },
+        {
+          "number": 17,
+          "name": "Blanchimont",
+          "lon": 5.9680753,
+          "lat": 50.4367252
+        },
+        {
+          "number": 18,
+          "name": "Bus Stop",
+          "lon": 5.9664339,
+          "lat": 50.4414915
+        },
+        {
+          "number": 19,
+          "name": "Bus Stop",
+          "lon": 5.9672177,
+          "lat": 50.4415881
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "trivia": [
+      "Eau Rouge/Raidillon é uma subida íngreme logo depois do fundo do vale: o carro comprime forte embaixo e fica leve no topo, já entrando na reta Kemmel.",
+      "Pouhon é feita em duas tangências rápidas de esquerda em descida onde um erro de 5 km/h custa meio segundo até Campus.",
+      "Por ter 7 km, frequentemente chove em La Source enquanto Blanchimont está completamente seco.",
+      "A chicane final continua sendo chamada de Bus Stop. Na reforma de 2007 ela foi recuada em direção a Blanchimont para dar espaço ao novo pit lane."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "La Source",
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 100 m (ou início da zebra à esquerda)",
+        "kerbAdvice": "Não suba na zebra externa alta na saída; abrace o apex interno curto.",
+        "drivingTip": "Hairpin que abre a maior zona de aceleração da pista. Saída limpa aqui vale mais que frear 5 metros mais tarde."
+      },
+      "2": {
+        "name": "Eau Rouge",
+        "gearGt3": "5ª–6ª",
+        "gearF1": "7ª–8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Pé embaixo (ou leve alívio com tanque cheio/pneu frio em GT3)",
+        "kerbAdvice": "Roce a zebra esquerda suavemente sem montar o degrau alto.",
+        "drivingTip": "Olhe para o alto do Raidillon antes de entrar na compressão; movimentos bruscos de volante na subida tiram o carro de traseira."
+      },
+      "3": null,
+      "4": {
+        "name": "Raidillon",
+        "gearGt3": "5ª–6ª",
+        "gearF1": "8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem frenagem; mantenha volante suave sobre o topo cego",
+        "kerbAdvice": "Cuidado com limite de pista à esquerda no topo.",
+        "drivingTip": "Como a carga vertical cai no topo cego, evite corrigir direção abruptamente ao cruzar a crista."
+      },
+      "5": {
+        "name": "Les Combes (Entrada)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 100 m no fim da reta Kemmel",
+        "kerbAdvice": "Use bastante a zebra interna direita para girar o carro na chicane.",
+        "drivingTip": "Principal ponto de ultrapassagem da pista. Sacrifique levemente a direita para atacar bem a perna esquerda seguinte."
+      },
+      "7": null,
+      "8": {
+        "name": "Bruxelles (Rivage)",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Antes da faixa de asfalto mais escuro na descida",
+        "kerbAdvice": "Abrace a parte interna longa com inclinação favorável.",
+        "drivingTip": "A pista cai para fora na saída; use trail braking longo para segurar a frente no apex."
+      },
+      "10": {
+        "name": "Pouhon",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª–7ª",
+        "apexType": "Duplo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Toque curto de freio / redução de 1 marcha na entrada da descida",
+        "kerbAdvice": "Evite a zebra externa verde de saída onde muitos simuladores dão off-track.",
+        "drivingTip": "Duplo apex de alta à esquerda. Deixe o carro abrir um pouco entre o primeiro e o segundo apex para carregar velocidade."
+      },
+      "12": null,
+      "17": {
+        "name": "Blanchimont",
+        "gearGt3": "6ª",
+        "gearF1": "8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Pé embaixo em F1; leve alívio ou pé embaixo no limite em GT3",
+        "kerbAdvice": "Cuidado com a área de escape à direita na saída.",
+        "drivingTip": "Curva de altíssima velocidade antes da freada forte da Bus Stop; aponte cedo para evitar espalhar na saída."
+      },
+      "18": {
+        "name": "Bus Stop Chicane",
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m (GT3 ~115 m, F1 ~90 m)",
+        "kerbAdvice": "Evite o 'salsichão' interno da primeira perna à direita para não quicar na perna esquerda.",
+        "drivingTip": "Freada brutal após Blanchimont. Saia colado à esquerda e mire bem o apex final para acelerar reto."
+      },
+      "19": null
+    }
+  },
+  "notes": "Âncoras das curvas (reparo de dez/2026): o track-atlas desenhava 20 pontos (dois que não são curvas: uma dobra entre La Source e Eau Rouge e outra na reta Kemmel) e Pouhon como um ponto só. Refeitas as 19 âncoras na numeração oficial do formula1.com: T1 La Source; T2–T4 Eau Rouge/Raidillon; T5–T6 Les Combes; T7 Malmedy; T8 Bruxelles (antiga Rivage); T9 Jacky Ickx; T10–T11 Pouhon; T12–T13 Fagnes; T14–T15 Campus e Paul Frère (Campus é a antiga Stavelot; a atribuição Campus=14 e Paul Frère=15 segue a ordem do texto do F1, não um mapa); T16–T17 Blanchimont; T18–T19 Bus Stop. Dicas curadas movidas para a numeração oficial: Eau Rouge 3→2, Raidillon 5→4, Les Combes 7→5, Bruxelles 10→8, Pouhon 12→10, Blanchimont 18→17, Bus Stop 19→18; removidos os nomes provisórios das antigas 11, 14 e 17. Largada: ponto start_finish do track-atlas (meio da reta dos boxes; o OSM não marca a linha), precisão ~100 m. Trivia: removido o número de desnível de 40 m (sem fonte) e corrigida a frase da Bus Stop (a chicane foi recuada em 2007, não removida)."
+}

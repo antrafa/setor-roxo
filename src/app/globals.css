@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --surface-elevated: #edf1f7;
+  --border: #d6dde8;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #d97706;
+  --accent-soft: rgba(217, 119, 6, 0.12);
+  --sector-1: #e11d48;
+  --sector-2: #0284c7;
+  --sector-3: #9333ea;
+  --track-halo: rgba(15, 23, 42, 0.1);
+}
+
+.dark {
+  --bg: #0b0e14;
+  --surface: #121722;
+  --surface-elevated: #19202e;
+  --border: #252f42;
+  --text: #eef2f7;
+  --muted: #8b98ae;
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+  --sector-1: #ff3b5c;
+  --sector-2: #00d2ff;
+  --sector-3: #b366ff;
+  --track-halo: rgba(255, 255, 255, 0.08);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono-telemetry {
+  font-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes apexPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+}
+
+.apex-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: apexPulse 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Halo da miniatura do card no próprio traço: um path só no HTML em vez de dois. */
+.track-thumb {
+  filter: drop-shadow(0 0 2px var(--track-halo)) drop-shadow(0 0 2px var(--track-halo));
+}
+
+/* Grid sutil estilo blueprint/telemetria para o fundo do mapa */
+.telemetry-grid {
+  background-image:
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

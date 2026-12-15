@@ -1,0 +1,143 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Autódromo_Internacional_de_Tarumã",
+    "https://pt.wikipedia.org/wiki/Autódromo_Internacional_de_Tarumã",
+    "https://www.racingcircuits.info/south-america/brazil/taruma.html",
+    "https://commons.wikimedia.org/wiki/File:Autódromo_Internacional_de_Tarumã_track_map.svg",
+    "https://www.openstreetmap.org/relation/15868753"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Internacional",
+      "kind": "ways",
+      "osm_ids": [
+        260695368,
+        260695358,
+        260695357,
+        260695362,
+        260695315,
+        260695318,
+        260695325,
+        260695352,
+        260695312,
+        260695359,
+        112022834,
+        260695376,
+        260695322,
+        260695350,
+        260695320,
+        260695361,
+        260695327
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito Internacional",
+      "lengthM": 3039,
+      "corners": 9,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "0:56.822",
+        "driver": "Rodrigo González",
+        "car": "Dallara F309 (Fórmula 3 Sul-Americana)",
+        "year": 2012
+      },
+      "startFinish": [
+        -51.017626,
+        -30.050743
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Curva 1",
+          "lon": -51.015331,
+          "lat": -30.049961
+        },
+        {
+          "number": 2,
+          "name": "Curva 2",
+          "lon": -51.015915,
+          "lat": -30.047001
+        },
+        {
+          "number": 3,
+          "name": "Curva 3",
+          "lon": -51.019735,
+          "lat": -30.046779
+        },
+        {
+          "number": 4,
+          "name": "Curva do Laço",
+          "lon": -51.022251,
+          "lat": -30.04637
+        },
+        {
+          "number": 5,
+          "name": "Curva 5",
+          "lon": -51.021814,
+          "lat": -30.046525
+        },
+        {
+          "number": 6,
+          "name": "Curva 6",
+          "lon": -51.018562,
+          "lat": -30.047813
+        },
+        {
+          "number": 7,
+          "name": "Tala Larga",
+          "lon": -51.01845,
+          "lat": -30.049029
+        },
+        {
+          "number": 8,
+          "name": "Curva 8",
+          "lon": -51.02188,
+          "lat": -30.049054
+        },
+        {
+          "number": 9,
+          "name": "Curva 9",
+          "lon": -51.023086,
+          "lat": -30.050758
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "0:56.822",
+      "driver": "Rodrigo González (Fórmula 3 Sul-Americana)",
+      "car": "Dallara F309",
+      "year": 2012
+    },
+    "summary": "Clássico gaúcho anti-horário de alta velocidade pura: 3,039 km e 9 curvas, famoso pela Curva 1 rápida, pelo Laço (Curva 4), pela Tala Larga (Curva 7) e pela ultrarrápida Curva 9 antes da reta.",
+    "history": [
+      "Inaugurado em 8 de novembro de 1970 em Viamão (Região Metropolitana de Porto Alegre) pelo Automóvel Clube do Rio Grande do Sul, sediou em 1979 a primeira corrida da história da Stock Car e é palco das 12 Horas de Tarumã."
+    ],
+    "trivia": [
+      "A Curva 1 e a Curva 9 são as mais rápidas e exigem coragem; na Curva 1 o túnel de acesso passa por baixo da pista e limita a área de escape.",
+      "A Tala Larga (Curva 7) é um cotovelo em descida que dá nome também ao restaurante do autódromo.",
+      "O traçado anti-horário exige muito do lado direito dos pneus."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto",
+      "braking": "Baixo-médio — a freada mais forte é a do Laço",
+      "tyreWear": "Alto nos pneus direitos",
+      "overtaking": "Limitado; a melhor chance aparece na freada do Laço (Curva 4)",
+      "weatherNote": "Vento frio e pista úmida no inverno gaúcho."
+    },
+    "classGuides": {
+      "gt3": "Na Curva 9, mire a entrada cedo para não espalhar na saída antes da reta dos boxes.",
+      "f1": "Curva 1 e Curva 9 exigem confiança absoluta no equilíbrio aerodinâmico."
+    },
+    "commonMistakes": [
+      "Espalhar na saída da Curva 9 e perder velocidade em toda a reta dos boxes.",
+      "Exagerar na velocidade de entrada da Curva do Laço."
+    ]
+  },
+  "notes": "Fatos: 9 curvas, sentido anti-horário e nomes vêm do mapa numerado do Commons (dados de 2009), da racingcircuits.info e dos próprios ways OSM, que têm name/official_name \"Curva 1\"…\"Curva 9\" (Laço = Curva 4, Tala Larga = Curva 7). Extensão: 3.039 m é a da cronometragem oficial (Fastcrono, NASCAR Brasil 2024, citada pela Wikipedia en); racingcircuits.info diz 3.016 m e a Wikipedia pt mistura 3,39 km/3.016 m. Geometria: os 17 ways da relation OSM 15868753 medem 3.024 m (−0,5%). Este é o Circuito Internacional, sem a chicane da Curva 3 usada pela Stock Car desde 2014 (3.069 m, way OSM 677321320) — esse traçado não é desenhado. O way 260695301 usado antes é a cerca do terreno, não a pista. Largada: reta dos boxes, a ~75% da reta a partir da Curva 9 (mapas do Commons e da racingcircuits.info coincidem) — precisão estimada ±40 m. Âncoras: ponto de maior curvatura dentro de cada way OSM nomeado; a Curva 5 é uma dobra leve e a âncora fica no início do way \"Curva 5\". Correção: o texto antigo chamava a Curva 9 de Tala Larga — a Tala Larga é a 7. Recorde: F3 Sul-Americana 2012 (Wikipedia en, Motor Sport Magazine). Elevação (40 m) não conferida."
+}

@@ -1,0 +1,51 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Daytona_International_Speedway",
+    "https://airaceengineer.com/circuits/daytona-road",
+    "https://airaceengineer.com/circuits/daytona-tri-oval",
+    "https://www.imsa.com/news/2022/01/28/chicanes-at-daytona-le-mans-renamed-in-symbol-of-unity/"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 5729,
+      "corners": 12,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:33.724",
+        "driver": "Álex Palou",
+        "car": "Cadillac DPi-V.R",
+        "year": 2022
+      }
+    },
+    "oval": {
+      "lengthM": 4023,
+      "corners": 4,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "0:43.682",
+        "driver": "Erik Jones",
+        "car": "Toyota Camry",
+        "year": 2020
+      }
+    }
+  },
+  "editorial": {
+    "lapRecord": {
+      "time": "1:33.724",
+      "driver": "Álex Palou",
+      "car": "Cadillac DPi-V.R",
+      "year": 2022
+    },
+    "trivia": [
+      "As curvas do anel oval têm inclinação (banking) de até 31 graus — você sente o carro ser empurrado contra o chão em velocidade máxima.",
+      "A chicane da reta oposta, chamada pelos pilotos de 'Bus Stop', foi rebatizada oficialmente de 'Le Mans Chicane' em 2022; em troca, a primeira chicane de Hunaudières, em Le Mans, virou 'Chicane Daytona'.",
+      "Na T1 do Road Course, você sai de mais de 280 km/h em curva inclinada e freia já inclinando o carro para dentro — receita clássica de travamento de freio."
+    ],
+    "cornersOverride": {
+      "6": {
+        "name": "Turn 6 (NASCAR 1)"
+      }
+    }
+  },
+  "notes": "Recorde do road course: o 1:33.685 de Oliver Jarvis (Mazda, 2019) do catálogo é volta de classificação (pole); o recorde em corrida na Wikipedia é 1:33.724, Álex Palou, Cadillac DPi-V.R, 24h de 2022. Oval: recorde em corrida 0:43.682 de Erik Jones no Daytona 500 de 2020 (Wikipedia; não achei segunda fonte). Curva 6 desenhada é só NASCAR 1 (a NASCAR 2 é a curva 7), então o nome 'NASCAR 1 & 2' foi corrigido."
+}

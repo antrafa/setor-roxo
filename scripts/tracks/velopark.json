@@ -1,0 +1,190 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Velopark_(Brazil)",
+    "https://pt.wikipedia.org/wiki/Velopark",
+    "https://commons.wikimedia.org/wiki/File:Velopark.svg",
+    "https://abcdoabc.com.br/stock-light-no-velopark/",
+    "https://www.openstreetmap.org/way/412134875",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer (imagem de satélite, posição da linha)"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Completo",
+      "kind": "way",
+      "osm_id": 412134875
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito Completo",
+      "lengthM": 2278,
+      "corners": 11,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "0:48.668",
+        "driver": "Pedro Piquet",
+        "car": "Dallara F309",
+        "year": 2015
+      },
+      "startFinish": [
+        -51.320836,
+        -29.823647
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -51.321052,
+          "lat": -29.826293
+        },
+        {
+          "number": 2,
+          "lon": -51.321455,
+          "lat": -29.826488
+        },
+        {
+          "number": 3,
+          "lon": -51.32181,
+          "lat": -29.827963
+        },
+        {
+          "number": 4,
+          "lon": -51.320348,
+          "lat": -29.82746
+        },
+        {
+          "number": 5,
+          "lon": -51.320071,
+          "lat": -29.826178
+        },
+        {
+          "number": 6,
+          "lon": -51.318906,
+          "lat": -29.825758
+        },
+        {
+          "number": 7,
+          "lon": -51.318407,
+          "lat": -29.820318
+        },
+        {
+          "number": 8,
+          "lon": -51.318865,
+          "lat": -29.820271
+        },
+        {
+          "number": 9,
+          "lon": -51.319174,
+          "lat": -29.81987
+        },
+        {
+          "number": 10,
+          "lon": -51.320865,
+          "lat": -29.819867
+        },
+        {
+          "number": 11,
+          "lon": -51.320624,
+          "lat": -29.820256
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Autódromo Internacional Velopark",
+    "aka": [
+      "Velopark",
+      "Nova Santa Rita"
+    ],
+    "countryCode": "BR",
+    "countryNamePt": "Brasil",
+    "city": "Nova Santa Rita",
+    "region": "RS",
+    "openedYear": 2010,
+    "elevationM": 12,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Intermediário",
+    "categories": [
+      "Stock Car",
+      "GT3"
+    ],
+    "simulators": [
+      "AMS2"
+    ],
+    "summary": "Pista gaúcha curtíssima, de 2,278 km e 11 curvas: duas retas longas e paralelas ligadas por dois miolos travados. Volta abaixo de um minuto, tráfego constante e freadas fortes no fim das duas retas.",
+    "history": [
+      "O complexo Velopark, em Nova Santa Rita, a cerca de 32 km de Porto Alegre e junto à BR-386, foi aberto em 2008; o circuito completo de 2,278 km entrou em uso em 2010.",
+      "Recebe a Stock Car desde 2010 e já teve Porsche Cup, GT Brasil, F3 Sul-Americana, F3 Brasil, TCR e Fórmula Truck.",
+      "Além do circuito completo, existe um traçado de testes original de 2,153 km com 10 curvas, também usado pela Stock Car em 2010."
+    ],
+    "trivia": [
+      "É o circuito mais curto do calendário da Stock Car.",
+      "A reta principal corre lado a lado com a pista de arrancada do complexo.",
+      "O recorde de volta é de Pedro Piquet, 48s668 com um F3 Dallara em 2015 — média acima de 165 km/h numa pista de 2,3 km."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio (duas retas longas, mas os miolos pedem tração e frente na mão)",
+      "braking": "Alto — freadas fortes no fim da reta principal (T1) e da reta oposta (T7)",
+      "tyreWear": "Médio; tração traseira sofre nas saídas dos grampos T3 e T10",
+      "overtaking": "Na freada da T1 e da T7, com vácuo das duas retas",
+      "weatherNote": "Planície da região metropolitana de Porto Alegre: vento lateral nas retas e chuva frequente no inverno."
+    },
+    "classGuides": {
+      "gt3": "Em GT3, a volta é curta e o tráfego aparece logo: ganhe tempo saindo bem dos grampos T3 e T10, que abrem as retas. Na T1 e na T7, freie em linha reta e só então aponte.",
+      "f1": "Com fórmulas, a pista vira uma sequência de retas e grampos: tração na saída da T10 e da T3 é o que define a volta."
+    },
+    "commonMistakes": [
+      "Frear tarde na T1 e perder a linha da T2, que vem logo em seguida.",
+      "Acelerar cedo demais na saída do grampo da T10 e escorregar a traseira antes da T11.",
+      "Chegar rápido demais à T7 no fim da reta oposta e travar a roda interna."
+    ],
+    "cornersOverride": {
+      "1": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da reta principal.",
+        "kerbAdvice": "Zebra interna curta; não morda demais para não desequilibrar antes da T2.",
+        "drivingTip": "Ponto principal de ultrapassagem. A T1 à direita e a T2 à esquerda formam um S: sacrifique um pouco a T1 para entrar alinhado na T2."
+      },
+      "3": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta antes do grampo à esquerda.",
+        "kerbAdvice": "Use a zebra de saída com moderação.",
+        "drivingTip": "Grampo fechado. Atrase o ápice para sair alinhado rumo à T4."
+      },
+      "7": {
+        "apexType": "Tardio",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada forte no fim da reta oposta.",
+        "kerbAdvice": "Zebra interna à esquerda ajuda a fechar a curva.",
+        "drivingTip": "Segundo ponto de ultrapassagem. A T7, a T8 e a T9 vêm em sequência: priorize a posição para a T8."
+      },
+      "10": {
+        "apexType": "Tardio",
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta antes do grampo mais fechado da pista.",
+        "kerbAdvice": "Evite a zebra interna alta.",
+        "drivingTip": "Curva mais lenta da volta. Paciência no acelerador: a saída leva à T11 e à reta principal."
+      },
+      "11": {
+        "apexType": "Precoce",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Sem freada; só ajuste de acelerador.",
+        "kerbAdvice": "Use toda a zebra externa de saída.",
+        "drivingTip": "Leve curva à direita que abre a reta principal: o ganho aqui se carrega até a T1."
+      }
+    }
+  },
+  "notes": "Extensão e número de curvas do circuito completo pela Wikipédia en (2.278 m, 11 curvas; o texto da pt fala em 2,153 km e 9 curvas, que são do traçado de testes). OSM mede 2.269 m (−0,4%). Sentido anti-horário pela seta do mapa do Commons; a numeração das 11 curvas bate uma a uma, em ordem e lado, com o mapa. Recorde: 0:48.668, Pedro Piquet, F3 2015 (Wikipédia en). Largada: marca branca na faixa do circuito vista no satélite, coerente com a bandeira no meio da reta no mapa do Commons (precisão ~±40 m). Nomes oficiais das curvas não encontrados. Abertura: 2008 para o complexo, 2 de maio de 2010 para o circuito (Wikipédia en); usei 2010. Marchas de GT3 e F1 nas dicas são estimativas pelo raio medido na geometria (nenhum F1 correu aqui); pontos de frenagem descrevem a posição na volta, sem placa de distância."
+}

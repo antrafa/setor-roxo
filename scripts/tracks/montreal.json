@@ -1,0 +1,98 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve",
+    "https://airaceengineer.com/circuits/gilles-villeneuve?lang=en"
+  ],
+  "layouts": {
+    "gp": {
+      "lengthM": 4361,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:13.078",
+        "driver": "Valtteri Bottas",
+        "car": "Mercedes W10",
+        "year": 2019
+      },
+      "startFinish": [
+        -73.5227086,
+        45.500082
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -73.522753,
+          "lat": 45.49785
+        },
+        {
+          "number": 2,
+          "name": "Virage Senna",
+          "lon": -73.521969,
+          "lat": 45.497336
+        },
+        {
+          "number": 3,
+          "lon": -73.526052,
+          "lat": 45.498595
+        },
+        {
+          "number": 4,
+          "lon": -73.525923,
+          "lat": 45.499031
+        },
+        {
+          "number": 5,
+          "lon": -73.527612,
+          "lat": 45.500401
+        },
+        {
+          "number": 6,
+          "lon": -73.52822,
+          "lat": 45.502753
+        },
+        {
+          "number": 7,
+          "lon": -73.529026,
+          "lat": 45.502755
+        },
+        {
+          "number": 8,
+          "lon": -73.529128,
+          "lat": 45.508643
+        },
+        {
+          "number": 9,
+          "lon": -73.528485,
+          "lat": 45.508784
+        },
+        {
+          "number": 10,
+          "name": "L'Épingle",
+          "lon": -73.527508,
+          "lat": 45.514288
+        },
+        {
+          "number": 11,
+          "lon": -73.527071,
+          "lat": 45.513296
+        },
+        {
+          "number": 12,
+          "lon": -73.525237,
+          "lat": 45.510037
+        },
+        {
+          "number": 13,
+          "lon": -73.523463,
+          "lat": 45.50405
+        },
+        {
+          "number": 14,
+          "lon": -73.523793,
+          "lat": 45.503754
+        }
+      ]
+    }
+  },
+  "notes": "Conferidos: abertura 1978, rebatizado em 1982, Muro dos Campeões em 1999 (Hill, Schumacher, J. Villeneuve). Não verificado: 'cinco freadas pesadas'. Reparo das curvas (track-atlas): a largada do atlas ficava antes da chicane final (curvas 13–14) e os lados estavam invertidos em quase todas as curvas, com 8 pontos em trecho reto. Largada: nó OSM 5775641515 'Salut Gilles (starting line)' na reta dos boxes, conferido com a bandeira do mapa da Wikipedia (Circuit Gilles Villeneuve.svg), precisão ~20 m. Âncoras casadas com o mapa numerado da Wikipedia (lados 1E 2D 3D 4E 5D 6E 7D 8D 9E 10D 11E 12D 13D 14E)."
+}

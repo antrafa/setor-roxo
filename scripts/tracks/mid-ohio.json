@@ -1,0 +1,196 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mid-Ohio_Sports_Car_Course",
+    "https://www.iracing.com/tracks/mid-ohio-sports-car-course/",
+    "https://nnjr-pca.com/wp-content/uploads/2021/07/MidOhio-Turn-by-Turn.pdf",
+    "https://api.openstreetmap.org/api/0.6/way/444205375/full.json"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Road Course sem chicane",
+      "kind": "ways",
+      "osm_ids": [
+        444205375,
+        1315957511,
+        1315957512,
+        1315957513,
+        1315957514,
+        1315957515
+      ],
+      "resample": 260
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Road Course sem chicane (2,258 mi)",
+      "lengthM": 3634,
+      "corners": 13,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:05.260",
+        "driver": "Will Power",
+        "car": "Dallara DW12 (IndyCar)",
+        "year": 2016
+      },
+      "startFinish": [
+        -82.637488,
+        40.689565
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -82.63915,
+          "lat": 40.689046
+        },
+        {
+          "number": 2,
+          "name": "Keyhole",
+          "lon": -82.639588,
+          "lat": 40.683882
+        },
+        {
+          "number": 3,
+          "lon": -82.640277,
+          "lat": 40.688316
+        },
+        {
+          "number": 4,
+          "lon": -82.638234,
+          "lat": 40.692354
+        },
+        {
+          "number": 5,
+          "lon": -82.63636,
+          "lat": 40.69223
+        },
+        {
+          "number": 6,
+          "lon": -82.636158,
+          "lat": 40.693626
+        },
+        {
+          "number": 7,
+          "lon": -82.634993,
+          "lat": 40.69366
+        },
+        {
+          "number": 8,
+          "lon": -82.63388,
+          "lat": 40.694472
+        },
+        {
+          "number": 9,
+          "lon": -82.632436,
+          "lat": 40.694542
+        },
+        {
+          "number": 10,
+          "lon": -82.632062,
+          "lat": 40.692083
+        },
+        {
+          "number": 11,
+          "lon": -82.633008,
+          "lat": 40.69076
+        },
+        {
+          "number": 12,
+          "name": "Carousel",
+          "lon": -82.632639,
+          "lat": 40.688773
+        },
+        {
+          "number": 13,
+          "lon": -82.633586,
+          "lat": 40.689348
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Mid-Ohio Sports Car Course",
+    "aka": [
+      "Mid-Ohio"
+    ],
+    "countryCode": "US",
+    "countryNamePt": "Estados Unidos",
+    "city": "Lexington",
+    "region": "Ohio",
+    "openedYear": 1962,
+    "trackType": "Autódromo permanente",
+    "difficulty": "Avançado",
+    "categories": [
+      "Indy",
+      "IMSA",
+      "Clássicos"
+    ],
+    "simulators": [
+      "iRacing"
+    ],
+    "summary": "Circuito horário de 3,634 km e 13 curvas (traçado sem a chicane, o da IndyCar e do IMSA) no interior de Ohio. Abre com a Curva 1, cega e acima de 160 km/h, desce para o Keyhole, tem a reta mais longa até a freada da Curva 4 e fecha com o sobe-e-desce do miolo e o Carousel, de quase 360 graus.",
+    "history": [
+      "Aberto em 1962 por Les Griebling e empresários da região de Mansfield; o traçado de 15 curvas estreou em 1963 e a primeira corrida de carros esporte foi vencida por Ken Miles.",
+      "Jim Trueman, fundador da Red Roof Inns, comprou a pista em 1982 e a modernizou. A versão sem a chicane, de 2,258 milhas e 13 curvas, é a usada por CART/IndyCar, IMSA e NASCAR.",
+      "Johnny Rutherford venceu a primeira corrida da CART ali, em 1980; desde 2011 a pista pertence à Green Savoree Racing Promotions."
+    ],
+    "trivia": [
+      "Scott Dixon é o maior vencedor da pista, com sete vitórias.",
+      "Em 2015, Graham Rahal venceu ali 30 anos depois da primeira vitória do pai, Bobby Rahal, no mesmo circuito.",
+      "A área de escape da Curva 4 é chamada de China Beach; na reforma de 2024 a inclinação da curva caiu de 4 para 2 graus.",
+      "A reta em descida Thunder Valley substituiu, em 1963, as curvas que existiam ali (Oak Tree Bend)."
+    ],
+    "technicalProfile": {
+      "downforce": "Alto: poucas retas e muitas curvas médias encadeadas.",
+      "braking": "Médio — freadas fortes no Keyhole e na Curva 4, ao fim da reta mais longa.",
+      "tyreWear": "Médio; o Carousel, longo e à direita, castiga o pneu dianteiro esquerdo.",
+      "overtaking": "Difícil; as chances aparecem na freada da Curva 4 e no Keyhole.",
+      "weatherNote": "A IndyCar corre lá no verão; calor e umidade do meio-oeste americano mexem na aderência ao longo do dia."
+    },
+    "classGuides": {
+      "gt3": "A Curva 1 é cega e rápida: aproxime pelo lado direito da pista, aponte perto da base da ponte e faça um ápice tardio. No Keyhole, frear forte e priorizar a saída, que define a reta inteira. No Carousel há várias linhas; escolha a que deixa o carro reto mais cedo.",
+      "f1": "Com carro de fórmula (referência IndyCar), a Curva 1 passa de 160 km/h às cegas e o miolo vira uma sequência de mudanças de direção; para ultrapassar, saia melhor do Keyhole e ataque na freada da Curva 4."
+    },
+    "commonMistakes": [
+      "Apontar cedo na Curva 1, que é cega, sem inclinação a favor e com um mergulho no meio, e escapar na saída.",
+      "Errar a saída do Keyhole e perder velocidade em toda a reta até a Curva 4.",
+      "Fechar cedo demais no Carousel e ter de aliviar na saída para a reta dos boxes."
+    ],
+    "cornersOverride": {
+      "1": {
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Curva muito rápida: aproxime pelo lado direito e aponte perto da base da ponte.",
+        "kerbAdvice": "Ápice tardio, a 3/4 da zebra interna.",
+        "drivingTip": "Esquerda cega e muito rápida, com inclinação contrária e um mergulho no meio. Aproxime pelo lado direito e só aponte quando enxergar a base da ponte."
+      },
+      "2": {
+        "name": "Keyhole",
+        "apexType": "Tardio",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Principal zona de frenagem do início da volta, em linha reta e em descida.",
+        "kerbAdvice": "Mantenha o carro perto da zebra interna no longo trecho de raio constante.",
+        "drivingTip": "Hairpin longo à direita que abre a maior reta da pista: segure a linha com acelerador até passar a ondulação e só então busque o ápice de saída."
+      },
+      "4": {
+        "apexType": "Tardio",
+        "gearGt3": "3ª",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem forte ao fim da reta mais longa, em descida.",
+        "kerbAdvice": "A curva tem boa inclinação a favor: dá para carregar velocidade sem montar na zebra.",
+        "drivingTip": "Melhor ponto de ultrapassagem. Freie forte pelo lado esquerdo da pista; a inclinação favorável segura o carro no meio da curva."
+      },
+      "12": {
+        "name": "Carousel",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem curta na entrada; depois, acelerador sustentado.",
+        "kerbAdvice": "Use o ápice longo pela zebra interna.",
+        "drivingTip": "Curva de quase 360 graus com várias linhas possíveis; escolha a que deixa o carro reto mais cedo para a esquerda final e a reta dos boxes."
+      }
+    }
+  },
+  "notes": "Traçado escolhido: o sem chicane (2,258 mi, 13 curvas), usado por IndyCar, IMSA e NASCAR. Geometria: ways OSM 444205375, 1315957511 (The Keyhole), 1315957512, 1315957513, 1315957514 (Carousel) e 1315957515 (Thunder Valley); mede 3616 m (-0,5%). A numeração de 13 curvas não tem mapa oficial conferido: usamos 1 = esquerda rápida após a reta, 2 = Keyhole, 3 = dobra na reta oposta, 4 = freada forte (China Beach), 5–8 = miolo (Madness/esses), 9 = direita para Thunder Valley, 10 = dobra em Thunder Valley, 11 = esquerda rápida, 12 = Carousel, 13 = esquerda final. Isso é coerente com o guia do NNJR/PCA (que usa a numeração do traçado completo, de 15 curvas, com a chicane como 2–3), mas as Curvas 3 a 10 podem estar deslocadas em relação à numeração oficial. As dicas das Curvas 1, 2 e 4 vêm desse guia, escrito para a numeração do traçado completo (lá: 1, 4–5 e 7). Largada estimada no meio do pit lane do OSM (precisão ~±60 m). Recorde: Will Power na IndyCar 2016, Wikipédia. Altitude não verificada."
+}

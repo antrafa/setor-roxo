@@ -1,0 +1,395 @@
+{
+  "sources": [
+    "https://airaceengineer.com/circuits/nurburgring-gp?lang=en",
+    "https://airaceengineer.com/circuits/nurburgring-nordschleife?lang=en",
+    "https://airaceengineer.com/circuits/nurburgring-24h?lang=en",
+    "https://en.wikipedia.org/wiki/N%C3%BCrburgring",
+    "https://de.wikipedia.org/wiki/N%C3%BCrburgring",
+    "https://commons.wikimedia.org/wiki/File:Circuit_N%C3%BCrburgring-2026-GP.svg",
+    "https://commons.wikimedia.org/wiki/File:Circuit_N%C3%BCrburgring-2013.svg",
+    "https://www.nuerburgring-langstrecken-serie.de/language/en/the-nurburgring/",
+    "https://www.redbull.com/de-de/nuerburgring-nordschleife-kurven",
+    "https://www.openstreetmap.org/relation/38567",
+    "https://www.openstreetmap.org/relation/38566",
+    "https://www.openstreetmap.org/node/3099078401",
+    "https://www.openstreetmap.org/node/344795876"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "GP-Strecke (com Mercedes-Arena)",
+      "kind": "relation",
+      "osm_id": 38567,
+      "resample": 220
+    },
+    {
+      "id": "nordschleife",
+      "name": "Nordschleife (20,832 km)",
+      "kind": "relation",
+      "osm_id": 38566,
+      "resample": 380
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "GP-Strecke (com Mercedes-Arena)",
+      "lengthM": 5148,
+      "corners": 16,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:28.139",
+        "driver": "Max Verstappen",
+        "car": "Red Bull Racing RB16",
+        "year": 2020
+      },
+      "startFinish": [
+        6.945293,
+        50.333997
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "RAVENOL-S",
+          "lon": 6.941032,
+          "lat": 50.331759
+        },
+        {
+          "number": 2,
+          "lon": 6.941669,
+          "lat": 50.33305
+        },
+        {
+          "number": 3,
+          "name": "AMG-Arena",
+          "lon": 6.938606,
+          "lat": 50.332946
+        },
+        {
+          "number": 4,
+          "lon": 6.939889,
+          "lat": 50.332658
+        },
+        {
+          "number": 5,
+          "lon": 6.939889,
+          "lat": 50.331689
+        },
+        {
+          "number": 6,
+          "lon": 6.938694,
+          "lat": 50.328448
+        },
+        {
+          "number": 7,
+          "name": "PAGID Racing Kurve",
+          "lon": 6.940487,
+          "lat": 50.327472
+        },
+        {
+          "number": 8,
+          "name": "Goodyear-Kehre",
+          "lon": 6.934835,
+          "lat": 50.323952
+        },
+        {
+          "number": 9,
+          "name": "Michael-Schumacher-S",
+          "lon": 6.937197,
+          "lat": 50.326468
+        },
+        {
+          "number": 10,
+          "lon": 6.937094,
+          "lat": 50.327789
+        },
+        {
+          "number": 11,
+          "name": "Xiaomi Kurve",
+          "lon": 6.938738,
+          "lat": 50.331509
+        },
+        {
+          "number": 12,
+          "name": "BILSTEIN-Kurve",
+          "lon": 6.936495,
+          "lat": 50.332306
+        },
+        {
+          "number": 13,
+          "name": "Falkenbogen",
+          "lon": 6.940043,
+          "lat": 50.335617
+        },
+        {
+          "number": 14,
+          "name": "Veedol-Schikane",
+          "lon": 6.946447,
+          "lat": 50.3368
+        },
+        {
+          "number": 15,
+          "lon": 6.946743,
+          "lat": 50.337207
+        },
+        {
+          "number": 16,
+          "name": "Hyundai N Kurve",
+          "lon": 6.949873,
+          "lat": 50.33753
+        }
+      ]
+    },
+    "nordschleife": {
+      "name": "Nordschleife (20,832 km)",
+      "lengthM": 20832,
+      "corners": 73,
+      "cornersShown": 32,
+      "cornersShownReason": "A Nordschleife é conhecida pelos trechos nomeados, não pela numeração das 73 curvas oficiais (33 à esquerda, 40 à direita). Marcamos os 32 trechos nomeados principais, numerados em sequência a partir da linha da T13; o número no mapa é a ordem do trecho, não o número oficial da curva.",
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "6:25.910",
+        "driver": "Stefan Bellof",
+        "car": "Porsche 956",
+        "year": 1983
+      },
+      "startFinish": [
+        6.950746,
+        50.337814
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Sabine-Schmitz-Kurve",
+          "lon": 6.948444,
+          "lat": 50.33932
+        },
+        {
+          "number": 2,
+          "name": "Hatzenbach",
+          "lon": 6.939046,
+          "lat": 50.337936
+        },
+        {
+          "number": 3,
+          "name": "Hocheichen",
+          "lon": 6.933699,
+          "lat": 50.340338
+        },
+        {
+          "number": 4,
+          "name": "Quiddelbacher Höhe",
+          "lon": 6.929233,
+          "lat": 50.343045
+        },
+        {
+          "number": 5,
+          "name": "Flugplatz",
+          "lon": 6.926076,
+          "lat": 50.345471
+        },
+        {
+          "number": 6,
+          "name": "Schwedenkreuz",
+          "lon": 6.923613,
+          "lat": 50.356165
+        },
+        {
+          "number": 7,
+          "name": "Aremberg",
+          "lon": 6.920112,
+          "lat": 50.357613
+        },
+        {
+          "number": 8,
+          "name": "Fuchsröhre",
+          "lon": 6.929332,
+          "lat": 50.362558
+        },
+        {
+          "number": 9,
+          "name": "Adenauer Forst",
+          "lon": 6.931648,
+          "lat": 50.366245
+        },
+        {
+          "number": 10,
+          "name": "Metzgesfeld",
+          "lon": 6.937689,
+          "lat": 50.371417
+        },
+        {
+          "number": 11,
+          "name": "Kallenhard",
+          "lon": 6.933619,
+          "lat": 50.37439
+        },
+        {
+          "number": 12,
+          "name": "Wehrseifen",
+          "lon": 6.942803,
+          "lat": 50.37615
+        },
+        {
+          "number": 13,
+          "name": "Breidscheid",
+          "lon": 6.94952,
+          "lat": 50.376572
+        },
+        {
+          "number": 14,
+          "name": "Ex-Mühle",
+          "lon": 6.950389,
+          "lat": 50.378227
+        },
+        {
+          "number": 15,
+          "name": "Lauda-Links",
+          "lon": 6.957459,
+          "lat": 50.379714
+        },
+        {
+          "number": 16,
+          "name": "Bergwerk",
+          "lon": 6.960684,
+          "lat": 50.380899
+        },
+        {
+          "number": 17,
+          "name": "Kesselchen",
+          "lon": 6.975174,
+          "lat": 50.373813
+        },
+        {
+          "number": 18,
+          "name": "Klostertal",
+          "lon": 6.984534,
+          "lat": 50.374083
+        },
+        {
+          "number": 19,
+          "name": "Steilstrecke",
+          "lon": 6.989095,
+          "lat": 50.374555
+        },
+        {
+          "number": 20,
+          "name": "Karussell",
+          "lon": 6.985531,
+          "lat": 50.371863
+        },
+        {
+          "number": 21,
+          "name": "Hohe Acht",
+          "lon": 6.995055,
+          "lat": 50.376885
+        },
+        {
+          "number": 22,
+          "name": "Wippermann",
+          "lon": 7.000222,
+          "lat": 50.375335
+        },
+        {
+          "number": 23,
+          "name": "Eschbach",
+          "lon": 7.002801,
+          "lat": 50.371729
+        },
+        {
+          "number": 24,
+          "name": "Brünnchen",
+          "lon": 7.00548,
+          "lat": 50.369014
+        },
+        {
+          "number": 25,
+          "name": "Pflanzgarten",
+          "lon": 6.999629,
+          "lat": 50.36388
+        },
+        {
+          "number": 26,
+          "name": "Stefan-Bellof-S",
+          "lon": 6.993569,
+          "lat": 50.359867
+        },
+        {
+          "number": 27,
+          "name": "Schwalbenschwanz",
+          "lon": 6.984018,
+          "lat": 50.358929
+        },
+        {
+          "number": 28,
+          "name": "Kleines Karussell",
+          "lon": 6.981264,
+          "lat": 50.357938
+        },
+        {
+          "number": 29,
+          "name": "Galgenkopf",
+          "lon": 6.986192,
+          "lat": 50.354092
+        },
+        {
+          "number": 30,
+          "name": "Döttinger Höhe",
+          "lon": 6.973587,
+          "lat": 50.348984
+        },
+        {
+          "number": 31,
+          "name": "Antoniusbuche",
+          "lon": 6.959401,
+          "lat": 50.343257
+        },
+        {
+          "number": 32,
+          "name": "Tiergarten / Hohenrain",
+          "lon": 6.953243,
+          "lat": 50.338145
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "history": [
+      "Inaugurado em 1927 nas montanhas de Eifel como um circuito de montanha gigantesco, mais tarde batizado por Jackie Stewart de 'Inferno Verde' (Nordschleife).",
+      "Desde 1983 a Nordschleife tem 20,832 km; em 1984 a moderna GP-Strecke foi aberta ao lado da reta dos boxes e, em 2002, ganhou a Mercedes-Arena (hoje AMG-Arena), chegando aos 5,148 km atuais.",
+      "Nas 24 Horas de Nürburgring os dois traçados são unidos: a GP-Strecke sem a Mercedes-Arena mais a Nordschleife inteira formam uma volta de 25,378 km, o maior desafio de resistência e memorização do sim racing."
+    ],
+    "trivia": [
+      "A Nordschleife tem 20,832 km, 73 curvas pela contagem oficial e cerca de 300 m de desnível, com cristas cegas onde o carro decola (Flugplatz, Pflanzgarten).",
+      "O Karussell é uma curva inclinada pavimentada com placas de concreto onde você mergulha no fundo da canaleta.",
+      "Por ficar acima de 600 metros nas montanhas de Eifel, o clima é famoso por neblina densa e chuva localizada em um setor enquanto outro está seco.",
+      "No traçado GP, o Michael-Schumacher-S (T9/T10) e a Veedol-Schikane (T14/T15) antes da reta principal decidem o tempo de volta."
+    ],
+    "majorEvents": [
+      {
+        "id": "24h-nurburgring",
+        "name": "24 Horas de Nürburgring",
+        "layoutId": "nordschleife",
+        "category": "Endurance",
+        "durationOrDistance": "24 horas (volta de 25,378 km)",
+        "typicalMonth": "Maio / Junho",
+        "series": "ADAC 24h / IGTC",
+        "description": "A prova mais brutal do planeta para carros GT3 e turismo. Atenção: a corrida real não usa só a Nordschleife mostrada aqui — o traçado combina a GP-Strecke sem a Mercedes-Arena com a Nordschleife inteira, numa volta de 25,378 km, com clima imprevisível nas montanhas de Eifel.",
+        "simHighlight": "Evento Especial lendário no iRacing (Nürburgring 24h) e destaque máximo no ACC e AMS2."
+      }
+    ],
+    "technicalProfile": {
+      "braking": "Alto — RAVENOL-S (T1), Goodyear-Kehre (T8) e Veedol-Schikane (T14) no GP; freadas em piso ondulado em Aremberg, Adenauer Forst e Wehrseifen na Nordschleife",
+      "overtaking": "Bom na T1, na Goodyear-Kehre e na Veedol-Schikane no GP; na Nordschleife concentra-se em Döttinger Höhe e Schwedenkreuz"
+    },
+    "classGuides": {
+      "gt3": "No GP, tenha paciência na AMG-Arena para sair forte rumo à descida da T5–T7. Na Nordschleife, respeite os 85% de ritmo seguro nas cristas cegas (Flugplatz, Pflanzgarten) e use altura de solo suficiente para não bater o fundo plano no Karussell.",
+      "f1": "No GP, o Michael-Schumacher-S é praticamente pé embaixo em classificação; o maior ganho vem da freada tardia na T1 e na Goodyear-Kehre (antiga Dunlop-Kehre)."
+    },
+    "commonMistakes": [
+      "Travar as rodas na freada em descida leve da T1 do GP ou na entrada de Aremberg na Nordschleife.",
+      "Entrar rápido demais na crista cega de Flugplatz ou Pflanzgarten e perder contato com o solo.",
+      "Cortar agressivo na Veedol-Schikane e desestabilizar o carro antes da última curva."
+    ]
+  },
+  "notes": "GP: geometria da relation OSM 38567 (GP completo com Mercedes-Arena, 5.115 m medidos, −0,6% do oficial). As 16 curvas e os nomes seguem o mapa de 2026 do Wikimedia Commons (Circuit Nürburgring-2026-GP.svg) e o airaceengineer (16 curvas); a Wikipedia em inglês ainda diz 15. Os nomes de patrocinador mudam com frequência (a Goodyear-Kehre já foi Dunlop-Kehre; a Veedol-Schikane já foi NGK-Schikane, nome que o OSM ainda usa). A T5 não aparece como curva na geometria do OSM (é uma inflexão suave após a T4); a âncora foi posta ~110 m depois da T4, pela posição relativa no mapa oficial — precisão baixa (±40 m ao longo da pista). Largada: nó OSM 3099078401 (raceway=start-finish), coincide com a posição da bandeira quadriculada no mapa oficial; precisão estimada ±15 m. Recorde: Verstappen 1:28.139 no GP de Eifel de 2020 (Wikipedia). Nordschleife: relation OSM 38566 (20.745 m medidos, −0,4%). 73 curvas oficiais (33 esq./40 dir.) segundo o site da NLS, Red Bull e ÖAMTC; a Wikipedia inglesa conta 154 e o airaceengineer 68 — contagens diferentes. Linha de largada da Nordschleife avulsa: local 'Start-Ziel T13' do OSM (nó 344795876, ~10 m fora do eixo, projetado na pista), usada nas voltas de 20,832 km; precisão ±50 m. Nas 24h e na NLS a cronometragem é a da GP-Strecke, não esta. Döttinger Höhe é uma reta: a âncora 30 marca o meio do trecho, não um ápice. 'Tiergarten / Hohenrain' marca a chicane de Hohenrain. Recorde da Nordschleife: 6:25.91 de Stefan Bellof (Porsche 956) nos 1000 km de 1983, volta mais rápida em corrida (Wikipedia); a volta de 6:11.13 dele foi no treino e os 5:19.546 do Porsche 919 Evo (2018) não foram em corrida. O lapRecord do topo do editorial (o do GP) não foi alterado."
+}
