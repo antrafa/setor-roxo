@@ -213,15 +213,10 @@ export function CornerGuide({
               className={cn(
                 "inline-flex shrink-0 items-center gap-1 rounded px-2 py-1 font-mono-telemetry text-[11px] font-semibold transition-colors cursor-pointer",
                 active
-<<<<<<< Updated upstream
                   ? "bg-[var(--accent)] text-[var(--accent-foreground)]"
-                  : "bg-[var(--surface-elevated)] text-[var(--muted)] hover:text-[var(--text)]"
-=======
-                  ? "bg-[var(--accent)] text-slate-950"
                   : c.isPriority
                     ? "border border-[var(--accent)]/40 bg-[var(--surface-elevated)] text-[var(--text)] hover:border-[var(--accent)]"
                     : "bg-[var(--surface-elevated)] text-[var(--muted)] hover:text-[var(--text)]"
->>>>>>> Stashed changes
               )}
               title={c.isPriority ? `${c.name} (Curva-chave)` : c.name}
             >
@@ -230,7 +225,7 @@ export function CornerGuide({
                 <Star
                   className={cn(
                     "h-2.5 w-2.5 fill-current",
-                    active ? "text-slate-950" : "text-[var(--accent)]"
+                    active ? "text-[var(--accent-foreground)]" : "text-[var(--accent)]"
                   )}
                 />
               )}

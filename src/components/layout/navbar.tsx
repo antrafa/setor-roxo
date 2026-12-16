@@ -27,14 +27,7 @@ export function Navbar() {
             href="/"
             className="flex items-center gap-2 font-display text-base font-bold tracking-tight"
           >
-<<<<<<< Updated upstream
-            <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--accent)] text-[var(--accent-foreground)]">
-              <Flag className="h-4 w-4" />
-            </span>
-            <span>
-              SETOR<span className="text-[var(--accent)]">//</span>ROXO
-=======
-            <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--sector-3)] text-white shadow-xs">
+            <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--accent)] text-[var(--accent-foreground)] shadow-xs">
               <svg
                 viewBox="0 0 24 24"
                 className="h-4 w-4"
@@ -47,12 +40,11 @@ export function Navbar() {
                   strokeWidth="3.2"
                   strokeLinecap="round"
                 />
-                <circle cx="9.2" cy="9.2" r="2.3" fill="#0b0e14" stroke="currentColor" strokeWidth="1.5" />
+                <circle cx="9.2" cy="9.2" r="2.3" fill="var(--accent)" stroke="currentColor" strokeWidth="1.5" />
               </svg>
             </span>
             <span>
-              SETOR<span className="text-[var(--sector-3)]">//</span>ROXO
->>>>>>> Stashed changes
+              SETOR<span className="text-[var(--accent)]">//</span>ROXO
             </span>
           </Link>
 

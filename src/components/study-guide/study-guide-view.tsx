@@ -310,7 +310,7 @@ export function StudyGuideView() {
                 className={cn(
                   "rounded px-3 py-1 font-semibold transition-colors cursor-pointer",
                   activeLevel === lvl.id
-                    ? "bg-[var(--accent)] text-slate-950"
+                    ? "bg-[var(--accent)] text-[var(--accent-foreground)]"
                     : "text-[var(--muted)] hover:text-[var(--text)]"
                 )}
               >

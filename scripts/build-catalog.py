@@ -96,11 +96,7 @@ def fetch_bytes(url: str, cache_name: Optional[str] = None) -> bytes:
             return cache_file.read_bytes()
 
     req = urllib.request.Request(
-<<<<<<< Updated upstream
         url, headers={"User-Agent": "SetorRoxo-OSM-CatalogBuilder/1.1 (+https://github.com/antrafa/setor-roxo)"}
-=======
-        url, headers={"User-Agent": "SetorRoxo-OSM-CatalogBuilder/1.1 (contato@setorroxo.local)"}
->>>>>>> Stashed changes
     )
     for attempt in range(4):
         try:
