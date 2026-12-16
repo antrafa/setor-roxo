@@ -12,8 +12,9 @@ import type {
   TrackStudyRecord,
 } from "@/types/track";
 
-const STORAGE_KEY = "linha_ideal_state_v1";
-const STORAGE_EVENT = "linha-ideal-storage";
+const STORAGE_KEY = "setor_roxo_state_v1";
+const LEGACY_STORAGE_KEY = "linha_ideal_state_v1";
+const STORAGE_EVENT = "setor-roxo-storage";
 
 const EMPTY_STATE: LocalStudyState = {
   studies: {},
@@ -56,7 +57,19 @@ export function loadStudyState(): LocalStudyState {
     return EMPTY_STATE;
   }
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    let raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) {
+      const legacy = window.localStorage.getItem(LEGACY_STORAGE_KEY);
+      if (legacy) {
+        raw = legacy;
+        try {
+          window.localStorage.setItem(STORAGE_KEY, legacy);
+          window.localStorage.removeItem(LEGACY_STORAGE_KEY);
+        } catch {
+          // Mantém leitura do legado se o navegador bloquear escrita.
+        }
+      }
+    }
     if (!raw) return EMPTY_STATE;
     const parsed = JSON.parse(raw) as Partial<LocalStudyState>;
     return {
@@ -217,7 +230,7 @@ export function importBackupJson(rawText: string): {
     !Array.isArray(obj.customTracks)
   ) {
     throw new Error(
-      "O JSON não contém estudos, notas de curva ou pistas importadas do LinhaIdeal."
+      "O JSON não contém estudos, notas de curva ou pistas importadas do Setor Roxo."
     );
   }
 

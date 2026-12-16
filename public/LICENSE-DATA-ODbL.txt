@@ -3,7 +3,7 @@ OPEN DATABASE LICENSE (ODbL) v1.0 — RESUMO E ATRIBUIÇÃO DE DADOS
 
 1. ORIGEM DOS DADOS GEOMÉTRICOS
 Os traçados vetoriais e coordenadas geográficas distribuídos neste projeto em
-`public/data/tracks-odbl.json` e renderizados no aplicativo LinhaIdeal são
+`public/data/tracks-odbl.json` e renderizados no aplicativo Setor Roxo são
 Obras Produzidas / Bancos de Dados Derivados obtidos a partir do OpenStreetMap:
 
   © OpenStreetMap contributors
@@ -21,5 +21,5 @@ Você é livre para compartilhar, criar obras derivadas e adaptar o dataset
 
 3. CÓDIGO-FONTE E CONTEÚDO EDITORIAL
 Os textos autorais em português (história, curiosidades, dicas de pilotagem),
-bem como o código da aplicação LinhaIdeal, são independentes do banco de dados
+bem como o código da aplicação Setor Roxo, são independentes do banco de dados
 geográfico ODbL e não contêm dados de repositórios sem licença.

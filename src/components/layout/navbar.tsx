@@ -25,11 +25,11 @@ export function Navbar() {
             href="/"
             className="flex items-center gap-2 font-display text-base font-bold tracking-tight"
           >
-            <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--accent)] text-slate-950">
+            <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--accent)] text-[var(--accent-foreground)]">
               <Flag className="h-4 w-4" />
             </span>
             <span>
-              LINHA<span className="text-[var(--accent)]">//</span>IDEAL
+              SETOR<span className="text-[var(--accent)]">//</span>ROXO
             </span>
           </Link>
 

@@ -621,7 +621,7 @@ export function TrackStudyView({
                     href={youtubeSearchUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[var(--accent)] px-4 py-2 text-xs font-semibold text-slate-950 hover:brightness-110 transition-all"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[var(--accent)] px-4 py-2 text-xs font-semibold text-[var(--accent-foreground)] hover:brightness-110 transition-all"
                   >
                     Buscar Track Guide ({videoSim}) no YouTube
                     <ExternalLink className="h-3.5 w-3.5" />

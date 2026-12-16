@@ -9,11 +9,12 @@
   --border: #d6dde8;
   --text: #0f172a;
   --muted: #475569;
-  --accent: #d97706;
-  --accent-soft: rgba(217, 119, 6, 0.12);
+  --accent: #7e22ce;
+  --accent-foreground: #ffffff;
+  --accent-soft: rgba(126, 34, 206, 0.11);
   --sector-1: #e11d48;
   --sector-2: #0284c7;
-  --sector-3: #9333ea;
+  --sector-3: #d97706;
   --track-halo: rgba(15, 23, 42, 0.1);
   --backdrop-veil: linear-gradient(rgba(244, 246, 249, 0.9), rgba(244, 246, 249, 0.9));
   --backdrop-photo: url("/img/box-telemetria.webp");
@@ -26,11 +27,12 @@
   --border: #252f42;
   --text: #eef2f7;
   --muted: #8b98ae;
-  --accent: #f59e0b;
-  --accent-soft: rgba(245, 158, 11, 0.14);
+  --accent: #b366ff;
+  --accent-foreground: #0b0e14;
+  --accent-soft: rgba(179, 102, 255, 0.14);
   --sector-1: #ff3b5c;
   --sector-2: #00d2ff;
-  --sector-3: #b366ff;
+  --sector-3: #f59e0b;
   --track-halo: rgba(255, 255, 255, 0.08);
   --backdrop-veil: linear-gradient(rgba(11, 14, 20, 0.76), rgba(11, 14, 20, 0.76));
 }

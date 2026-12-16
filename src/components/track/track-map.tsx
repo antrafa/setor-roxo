@@ -148,7 +148,7 @@ export function TrackMap({
                 className={cn(
                   "rounded px-2 py-0.5 font-medium transition-colors cursor-pointer",
                   labelMode === opt.id
-                    ? "bg-[var(--accent)] text-slate-950 font-semibold"
+                    ? "bg-[var(--accent)] text-[var(--accent-foreground)] font-semibold"
                     : "text-[var(--muted)] hover:text-[var(--text)]"
                 )}
               >
@@ -365,7 +365,11 @@ export function TrackMap({
                     fontWeight="700"
                     className="font-mono-telemetry pointer-events-none"
                     fill={
-                      isSelected || showSectors ? "#0b0e14" : "var(--text)"
+                      isSelected
+                        ? "var(--accent-foreground)"
+                        : showSectors
+                          ? "#0b0e14"
+                          : "var(--text)"
                     }
                   >
                     {corner.code}

@@ -26,7 +26,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 ROOT = Path(__file__).resolve().parent.parent
 EDITORIAL_PATH = ROOT / "scripts" / "editorial-ptbr.json"
-TRACKS_DIR = Path(os.environ.get("LINHA_IDEAL_TRACKS_DIR") or ROOT / "scripts" / "tracks")
+TRACKS_DIR = Path(os.environ.get("SETOR_ROXO_TRACKS_DIR") or os.environ.get("LINHA_IDEAL_TRACKS_DIR") or ROOT / "scripts" / "tracks")
 OUT_PATH = ROOT / "src" / "data" / "tracks.json"
 PUBLIC_ODBL_PATH = ROOT / "public" / "data" / "tracks-odbl.json"
 # Versionado de propósito: o build roda sem rede e não quebra se o OSM apagar um traçado (ex.: Curitiba, demolida).
@@ -96,7 +96,7 @@ def fetch_bytes(url: str, cache_name: Optional[str] = None) -> bytes:
             return cache_file.read_bytes()
 
     req = urllib.request.Request(
-        url, headers={"User-Agent": "LinhaIdeal-OSM-CatalogBuilder/1.1 (contato@linhaideal.local)"}
+        url, headers={"User-Agent": "SetorRoxo-OSM-CatalogBuilder/1.1 (+https://github.com/antrafa/setor-roxo)"}
     )
     for attempt in range(4):
         try:

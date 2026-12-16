@@ -1,4 +1,4 @@
-# LINHA//IDEAL — Guia de Pistas e Traçados para Sim Racing
+# SETOR//ROXO — Guia de Pistas e Traçados para Sim Racing
 
 Aplicação web em português (pt-BR) para estudo técnico de circuitos de automobilismo voltada para **Sim Racing** (iRacing, ACC, Le Mans Ultimate, Automobilista 2, F1, Assetto Corsa, Gran Turismo 7 e rFactor 2).
 

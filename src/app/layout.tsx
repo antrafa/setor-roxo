@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LINHA//IDEAL — Guia de Pistas e Traçados para Sim Racing",
+  title: "SETOR//ROXO — Guia de Pistas e Traçados para Sim Racing",
   description:
     "Guia brasileiro de pistas de automobilismo para Sim Racing: mapas reais OpenStreetMap (ODbL), setores, estudo curva a curva para GT3, Stock Car e F1, comparador e caderno local no navegador.",
 };

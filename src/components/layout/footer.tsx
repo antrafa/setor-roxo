@@ -4,7 +4,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <div className="space-y-1">
           <p className="font-mono-telemetry">
-            LINHA//IDEAL — Guia de pistas e traçados para Sim Racing.
+            SETOR//ROXO — Guia de pistas e traçados para Sim Racing.
           </p>
           <p>
             Seu caderno, notas de curva e tempos ficam salvos{" "}

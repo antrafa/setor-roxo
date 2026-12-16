@@ -202,7 +202,7 @@ export function TrackCatalog({
       <div className="mb-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
           <div className="mb-1 inline-flex items-center gap-2 rounded border border-[var(--accent)]/30 bg-[var(--accent-soft)] px-2 py-0.5 text-[11px] font-mono-telemetry font-semibold uppercase tracking-wider text-[var(--accent)]">
-            LinhaIdeal // Geometria OpenStreetMap (ODbL)
+            Setor Roxo // Geometria OpenStreetMap (ODbL)
           </div>
           <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
             Guia de Pistas e Traçados para Sim Racing

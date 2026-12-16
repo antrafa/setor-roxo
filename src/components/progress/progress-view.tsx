@@ -80,7 +80,7 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
     const a = document.createElement("a");
     const today = new Date().toISOString().slice(0, 10);
     a.href = url;
-    a.download = `linha-ideal-backup-${today}.json`;
+    a.download = `setor-roxo-backup-${today}.json`;
     a.click();
     URL.revokeObjectURL(url);
     setBackupMessage("Backup exportado com sucesso.");

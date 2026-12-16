@@ -177,7 +177,7 @@ export function CornerGuide({
             className={cn(
               "rounded px-2.5 py-0.5 font-semibold transition-colors cursor-pointer",
               carClass === "gt3"
-                ? "bg-[var(--accent)] text-slate-950"
+                ? "bg-[var(--accent)] text-[var(--accent-foreground)]"
                 : "text-[var(--muted)] hover:text-[var(--text)]"
             )}
           >
@@ -189,7 +189,7 @@ export function CornerGuide({
             className={cn(
               "rounded px-2.5 py-0.5 font-semibold transition-colors cursor-pointer",
               carClass === "f1"
-                ? "bg-[var(--accent)] text-slate-950"
+                ? "bg-[var(--accent)] text-[var(--accent-foreground)]"
                 : "text-[var(--muted)] hover:text-[var(--text)]"
             )}
           >
@@ -210,7 +210,7 @@ export function CornerGuide({
               className={cn(
                 "shrink-0 rounded px-2 py-1 font-mono-telemetry text-[11px] font-semibold transition-colors cursor-pointer",
                 active
-                  ? "bg-[var(--accent)] text-slate-950"
+                  ? "bg-[var(--accent)] text-[var(--accent-foreground)]"
                   : "bg-[var(--surface-elevated)] text-[var(--muted)] hover:text-[var(--text)]"
               )}
               title={c.name}
