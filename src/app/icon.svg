@@ -1,24 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <defs>
-    <linearGradient id="sr-curve" x1="12" y1="50" x2="52" y2="14" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#9333ea" />
-      <stop offset="100%" stop-color="#c084fc" />
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0b0e14" stroke="#2e2248" stroke-width="2" />
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#181a1d" stroke="#2a2e35" stroke-width="2" />
   <path
     d="M 15 48 C 15 24 26 16 49 16"
-    stroke="url(#sr-curve)"
-    stroke-width="8"
+    stroke="#eff1f4"
+    stroke-width="7.5"
     stroke-linecap="round"
   />
-  <circle cx="24.5" cy="24.5" r="7.5" fill="#a855f7" fill-opacity="0.32" />
-  <circle cx="24.5" cy="24.5" r="4.2" fill="#f5f3ff" />
+  <circle cx="24.5" cy="24.5" r="7.5" fill="#a974ff" fill-opacity="0.28" />
+  <circle cx="24.5" cy="24.5" r="4.2" fill="#a974ff" />
   <path
     d="M 42 48 L 46 37 M 49 48 L 53 37"
-    stroke="#c084fc"
-    stroke-width="2.6"
+    stroke="#a974ff"
+    stroke-width="2.8"
     stroke-linecap="round"
-    stroke-opacity="0.85"
   />
 </svg>

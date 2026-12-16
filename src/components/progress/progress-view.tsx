@@ -152,13 +152,13 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
       </div>
 
       {backupMessage && (
-        <div className="mb-4 flex items-center gap-2 rounded-md border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-700 dark:text-emerald-300">
+        <div className="mb-4 flex items-center gap-2 rounded-lg border border-[var(--status-ok-border)] bg-[var(--status-ok-bg)] px-3 py-2 text-xs text-[var(--status-ok)]">
           <Check className="h-4 w-4 shrink-0" />
           <span>{backupMessage}</span>
         </div>
       )}
       {backupError && (
-        <div className="mb-4 flex items-center gap-2 rounded-md border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs text-rose-500">
+        <div className="mb-4 flex items-center gap-2 rounded-lg border border-[var(--status-danger-border)] bg-[var(--status-danger-bg)] px-3 py-2 text-xs text-[var(--status-danger)]">
           <AlertCircle className="h-4 w-4 shrink-0" />
           <span>{backupError}</span>
         </div>
@@ -170,9 +170,9 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
           <CardContent className="p-4">
             <div className="flex items-center justify-between text-xs text-[var(--muted)]">
               <span>Pistas Dominadas</span>
-              <CheckCircle2 className="h-4 w-4 text-emerald-500" />
+              <CheckCircle2 className="h-4 w-4 text-[var(--status-ok)]" />
             </div>
-            <div className="mt-1 font-mono-telemetry text-2xl font-bold text-emerald-500">
+            <div className="mt-1 font-mono-telemetry text-2xl font-bold text-[var(--status-ok)]">
               {hydrated ? masteredCount : "—"}
             </div>
           </CardContent>
@@ -181,9 +181,9 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
           <CardContent className="p-4">
             <div className="flex items-center justify-between text-xs text-[var(--muted)]">
               <span>Em Estudo</span>
-              <Gauge className="h-4 w-4 text-amber-500" />
+              <Gauge className="h-4 w-4 text-[var(--status-study)]" />
             </div>
-            <div className="mt-1 font-mono-telemetry text-2xl font-bold text-amber-500">
+            <div className="mt-1 font-mono-telemetry text-2xl font-bold text-[var(--status-study)]">
               {hydrated ? studyingCount : "—"}
             </div>
           </CardContent>
@@ -192,9 +192,9 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
           <CardContent className="p-4">
             <div className="flex items-center justify-between text-xs text-[var(--muted)]">
               <span>Curvas para Treinar</span>
-              <BookmarkCheck className="h-4 w-4 text-rose-500" />
+              <BookmarkCheck className="h-4 w-4 text-[var(--status-danger)]" />
             </div>
-            <div className="mt-1 font-mono-telemetry text-2xl font-bold text-rose-500">
+            <div className="mt-1 font-mono-telemetry text-2xl font-bold text-[var(--status-danger)]">
               {hydrated ? toTrainCount : "—"}
             </div>
           </CardContent>
@@ -214,7 +214,7 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
         {/* Tabela de pistas em estudo/dominadas */}
-        <Card className="lg:col-span-7">
+        <Card className="notebook-surface lg:col-span-7">
           <CardHeader>
             <CardTitle>Circuitos no Meu Caderno</CardTitle>
           </CardHeader>
@@ -284,7 +284,7 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
         </Card>
 
         {/* Lista de curvas marcadas / anotadas */}
-        <Card className="lg:col-span-5">
+        <Card className="notebook-surface lg:col-span-5">
           <CardHeader>
             <CardTitle>Curvas Anotadas & Pontos de Atenção</CardTitle>
           </CardHeader>
@@ -321,7 +321,7 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
                           {track.name}
                         </span>
                         {note.focus_flag === 1 && (
-                          <span className="rounded bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-rose-500">
+                          <span className="rounded-full border border-[var(--status-danger-border)] bg-[var(--status-danger-bg)] px-2 py-0.5 text-[10px] font-semibold text-[var(--status-danger)]">
                             Treinar
                           </span>
                         )}

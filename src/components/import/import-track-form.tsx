@@ -462,7 +462,7 @@ export function ImportTrackForm({ baseSlugs }: { baseSlugs: string[] }) {
           </div>
 
           {submitError && (
-            <div className="flex items-center gap-2 rounded-md border border-rose-500/40 bg-rose-500/10 px-3 py-2 text-xs text-rose-500">
+            <div className="flex items-center gap-2 rounded-lg border border-[var(--status-danger-border)] bg-[var(--status-danger-bg)] px-3 py-2 text-xs text-[var(--status-danger)]">
               <AlertCircle className="h-4 w-4 shrink-0" />
               <span>{submitError}</span>
             </div>
@@ -492,7 +492,7 @@ export function ImportTrackForm({ baseSlugs }: { baseSlugs: string[] }) {
               para visualizar a projeção do traçado e as curvas detectadas.
             </div>
           ) : preview.error ? (
-            <div className="flex h-64 items-center justify-center rounded-md border border-rose-500/30 bg-rose-500/10 p-6 text-center text-xs text-rose-500">
+            <div className="flex h-64 items-center justify-center rounded-lg border border-[var(--status-danger-border)] bg-[var(--status-danger-bg)] p-6 text-center text-xs text-[var(--status-danger)]">
               {preview.error}
             </div>
           ) : preview.data ? (
@@ -588,7 +588,7 @@ export function ImportTrackForm({ baseSlugs }: { baseSlugs: string[] }) {
                 </div>
               </div>
 
-              <div className="flex items-center gap-1.5 text-xs text-emerald-600 dark:text-emerald-400">
+              <div className="flex items-center gap-1.5 text-xs font-medium text-[var(--status-ok)]">
                 <CheckCircle2 className="h-4 w-4" />
                 <span>
                   Traçado válido pronto para salvar neste navegador.

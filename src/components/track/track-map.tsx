@@ -3,7 +3,6 @@
 import * as React from "react";
 import {
   Crosshair,
-  Layers,
   Maximize2,
   RotateCcw,
   ZoomIn,
@@ -90,7 +89,6 @@ export function TrackMap({
 
     const rect = container.getBoundingClientRect();
     const targetZoom = 1.9;
-    // Escala efetiva do SVG dentro do box preservando aspect ratio
     const scale = Math.min(rect.width / vbW, rect.height / vbH);
     const dxSvg = vbW / 2 - corner.x;
     const dySvg = vbH / 2 - corner.y;
@@ -116,28 +114,37 @@ export function TrackMap({
 
   const isDense = layout.corners.length > 20;
   const baseNodeR = isDense ? 8.5 : 11;
-  const activeNodeR = isDense ? 12 : 14;
+  const activeNodeR = isDense ? 12.5 : 14.5;
   const baseFontSize = isDense ? "8.5" : "9.5";
   const hasPriorityCorners = layout.corners.some((c) => c.isPriority);
   const bounds = layout.sectorBounds;
   const fmtPct = (v: number) => `${Math.round(v * 100)}%`;
 
   return (
-    <div className="flex flex-col rounded-lg border border-[var(--border)] bg-[var(--surface)] overflow-hidden">
-      {/* Barra de controles do mapa */}
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] bg-[var(--surface-elevated)]/60 px-3 py-2">
+    <div className="flex flex-col rounded-xl border border-[var(--border)] bg-[var(--surface)] overflow-hidden">
+      {/* Barra de instrumentos do mapa */}
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] bg-[var(--surface-elevated)] px-3 py-2">
         <div className="flex flex-wrap items-center gap-1.5">
-          <Button
-            variant={showSectors ? "default" : "outline"}
-            size="sm"
+          <button
+            type="button"
             onClick={() => setShowSectors((v) => !v)}
-            className="h-7 px-2.5 text-xs"
+            aria-pressed={showSectors}
+            className={cn(
+              "inline-flex h-7 items-center gap-1.5 rounded-md border px-2.5 text-xs font-semibold transition-colors cursor-pointer",
+              showSectors
+                ? "border-[var(--border-strong)] bg-[var(--surface)] text-[var(--text)]"
+                : "border-[var(--border)] bg-transparent text-[var(--muted)] hover:text-[var(--text)]"
+            )}
           >
-            <Layers className="h-3.5 w-3.5" />
-            Setores
-          </Button>
+            <span className="inline-flex items-center gap-0.5" aria-hidden="true">
+              <span className="h-2 w-2 rounded-full bg-[var(--sector-1)]" />
+              <span className="h-2 w-2 rounded-full bg-[var(--sector-2)]" />
+              <span className="h-2 w-2 rounded-full bg-[var(--sector-3)]" />
+            </span>
+            <span>Setores</span>
+          </button>
 
-          <div className="inline-flex rounded-md border border-[var(--border)] bg-[var(--surface)] p-0.5 text-[11px]">
+          <div className="inline-flex rounded-md border border-[var(--border)] bg-[var(--surface)] p-0.5 text-xs">
             {(
               [
                 { id: "numbered", label: "Números" },
@@ -149,9 +156,9 @@ export function TrackMap({
                 type="button"
                 onClick={() => setLabelMode(opt.id)}
                 className={cn(
-                  "rounded px-2 py-0.5 font-medium transition-colors cursor-pointer",
+                  "rounded px-2 py-0.5 font-semibold transition-colors cursor-pointer",
                   labelMode === opt.id
-                    ? "bg-[var(--accent)] text-[var(--accent-foreground)] font-semibold"
+                    ? "bg-[var(--accent)] text-[var(--accent-foreground)]"
                     : "text-[var(--muted)] hover:text-[var(--text)]"
                 )}
               >
@@ -165,10 +172,10 @@ export function TrackMap({
             size="sm"
             onClick={focusSelectedCorner}
             className="h-7 px-2.5 text-xs"
-            title="Dar zoom na curva selecionada"
+            title="Centralizar e ampliar na curva ativa"
           >
-            <Crosshair className="h-3.5 w-3.5 text-[var(--accent)]" />
-            Focar curva
+            <Crosshair className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
+            <span>Focar curva</span>
           </Button>
         </div>
 
@@ -182,9 +189,9 @@ export function TrackMap({
             }
             aria-label="Diminuir zoom"
           >
-            <ZoomOut className="h-3.5 w-3.5" />
+            <ZoomOut className="h-3.5 w-3.5" aria-hidden="true" />
           </Button>
-          <span className="w-11 text-center font-mono-telemetry text-[11px] text-[var(--muted)]">
+          <span className="w-12 text-center font-mono-telemetry text-xs font-medium text-[var(--muted-strong)]">
             {Math.round(zoom * 100)}%
           </span>
           <Button
@@ -196,7 +203,7 @@ export function TrackMap({
             }
             aria-label="Aumentar zoom"
           >
-            <ZoomIn className="h-3.5 w-3.5" />
+            <ZoomIn className="h-3.5 w-3.5" aria-hidden="true" />
           </Button>
           <Button
             variant="outline"
@@ -207,9 +214,9 @@ export function TrackMap({
             title="Centralizar mapa"
           >
             {zoom === 1 && pan.x === 0 && pan.y === 0 ? (
-              <Maximize2 className="h-3.5 w-3.5" />
+              <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
             ) : (
-              <RotateCcw className="h-3.5 w-3.5" />
+              <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
             )}
           </Button>
         </div>
@@ -223,7 +230,7 @@ export function TrackMap({
         onPointerUp={handlePointerUp}
         onPointerLeave={handlePointerUp}
         className={cn(
-          "telemetry-grid relative h-[380px] sm:h-[460px] w-full overflow-hidden select-none touch-none bg-[var(--bg)]",
+          "telemetry-grid relative h-[380px] sm:h-[460px] lg:h-[510px] w-full overflow-hidden select-none touch-none",
           dragging ? "cursor-grabbing" : "cursor-grab"
         )}
       >
@@ -244,12 +251,12 @@ export function TrackMap({
               d={layout.svgPath}
               fill="none"
               stroke="var(--track-halo)"
-              strokeWidth="26"
+              strokeWidth="25"
               strokeLinejoin="round"
               strokeLinecap="round"
             />
 
-            {/* Linha principal ou setores coloridos */}
+            {/* Traçado principal ou setores S1/S2/S3 */}
             {showSectors ? (
               <>
                 <path
@@ -281,15 +288,14 @@ export function TrackMap({
               <path
                 d={layout.svgPath}
                 fill="none"
-                stroke="currentColor"
-                className="text-slate-700 dark:text-slate-200"
+                stroke="var(--track-asphalt)"
                 strokeWidth="9"
                 strokeLinejoin="round"
                 strokeLinecap="round"
               />
             )}
 
-            {/* Marcador de Start / Finish e direção */}
+            {/* Marcador de Start / Finish e sentido */}
             <g
               transform={`translate(${layout.startFinish.x}, ${layout.startFinish.y}) rotate(${layout.startFinish.angleDeg})`}
             >
@@ -304,7 +310,7 @@ export function TrackMap({
               <polygon
                 points="18,0 6,-7 6,7"
                 fill="var(--accent)"
-                stroke="var(--bg)"
+                stroke="var(--map-canvas)"
                 strokeWidth="1.5"
               />
             </g>
@@ -319,6 +325,7 @@ export function TrackMap({
               );
               const flipBelow = corner.y < 75;
               const labelOffsetY = flipBelow ? 28 : -20;
+              const badgeOffset = isDense ? 8.5 : 11;
 
               return (
                 <g
@@ -354,7 +361,7 @@ export function TrackMap({
                     />
                   )}
 
-                  {/* Área de clique ampliada transparente */}
+                  {/* Área de toque ampliada */}
                   <circle cx={corner.x} cy={corner.y} r="20" fill="transparent" />
 
                   <circle
@@ -368,7 +375,13 @@ export function TrackMap({
                           ? sectorColor(corner.sector)
                           : "var(--surface)"
                     }
-                    stroke={isSelected ? "var(--bg)" : "var(--text)"}
+                    stroke={
+                      isSelected
+                        ? "var(--map-canvas)"
+                        : showSectors
+                          ? "var(--map-canvas)"
+                          : "var(--track-asphalt)"
+                    }
                     strokeWidth={isSelected ? 2.5 : 1.5}
                   />
 
@@ -383,40 +396,51 @@ export function TrackMap({
                       isSelected
                         ? "var(--accent-foreground)"
                         : showSectors
-                          ? "#0b0e14"
+                          ? "var(--sector-ink)"
                           : "var(--text)"
                     }
                   >
                     {corner.code}
                   </text>
 
-                  {/* Indicador de curva marcada para treinar / com nota */}
-                  {(hasFocus || hasNote) && (
-                    <circle
-                      cx={corner.x + (isDense ? 8.5 : 11)}
-                      cy={corner.y - (isDense ? 8.5 : 11)}
-                      r="4.2"
-                      fill={hasFocus ? "#ef4444" : "#10b981"}
-                      stroke="var(--bg)"
+                  {/* Marcador pessoal com forma distinta: Losango = Treinar, Quadrado = Nota */}
+                  {hasFocus && (
+                    <polygon
+                      points={`0,-5 5,0 0,5 -5,0`}
+                      transform={`translate(${corner.x + badgeOffset}, ${corner.y - badgeOffset})`}
+                      fill="var(--status-danger)"
+                      stroke="var(--map-canvas)"
+                      strokeWidth="1.5"
+                    />
+                  )}
+                  {!hasFocus && hasNote && (
+                    <rect
+                      x={corner.x + badgeOffset - 3.8}
+                      y={corner.y - badgeOffset - 3.8}
+                      width="7.6"
+                      height="7.6"
+                      rx="1.5"
+                      fill="var(--status-ok)"
+                      stroke="var(--map-canvas)"
                       strokeWidth="1.5"
                     />
                   )}
 
-                  {/* Rótulo da curva ativa com flip inteligente no topo */}
+                  {/* Tooltip da curva selecionada */}
                   {isSelected && (
                     <g
                       transform={`translate(${Math.min(910, Math.max(90, corner.x))}, ${corner.y + labelOffsetY})`}
                       className="pointer-events-none"
                     >
                       <rect
-                        x="-80"
+                        x="-82"
                         y="-15"
-                        width="160"
-                        height="19"
-                        rx="4"
+                        width="164"
+                        height="20"
+                        rx="5"
                         fill="var(--surface)"
                         stroke="var(--accent)"
-                        strokeWidth="1.2"
+                        strokeWidth="1.4"
                       />
                       <text
                         x="0"
@@ -435,55 +459,65 @@ export function TrackMap({
             })}
           </svg>
         </div>
+      </div>
 
-        {/* Legenda de setores e fonte */}
-        <div className="pointer-events-none absolute bottom-2.5 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-[11px]">
-          <div className="pointer-events-auto flex flex-wrap items-center gap-3 rounded-md border border-[var(--border)] bg-[var(--surface)]/90 px-2.5 py-1 backdrop-blur-xs">
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-1)]" />
-              {bounds ? `S1 ${fmtPct(bounds[0][0])}–${fmtPct(bounds[0][1])}` : "S1"}
+      {/* Legenda de setores e marcadores abaixo do canvas (nunca cobre curvas no sul da pista) */}
+      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] bg-[var(--surface-elevated)] px-3.5 py-2 text-xs">
+        <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1">
+          <span className="inline-flex items-center gap-1.5 font-mono-telemetry text-[var(--text)]">
+            <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-1)]" />
+            {bounds ? `S1 ${fmtPct(bounds[0][0])}–${fmtPct(bounds[0][1])}` : "S1"}
+          </span>
+          <span className="inline-flex items-center gap-1.5 font-mono-telemetry text-[var(--text)]">
+            <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-2)]" />
+            {bounds ? `S2 ${fmtPct(bounds[1][0])}–${fmtPct(bounds[1][1])}` : "S2"}
+          </span>
+          <span className="inline-flex items-center gap-1.5 font-mono-telemetry text-[var(--text)]">
+            <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-3)]" />
+            {bounds ? `S3 ${fmtPct(bounds[2][0])}–${fmtPct(bounds[2][1])}` : "S3"}
+          </span>
+
+          {hasPriorityCorners && (
+            <span className="inline-flex items-center gap-1 text-[var(--muted-strong)]">
+              <span className="h-2.5 w-2.5 rounded-full border border-dashed border-[var(--accent)]" />
+              Chave
             </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-2)]" />
-              {bounds ? `S2 ${fmtPct(bounds[1][0])}–${fmtPct(bounds[1][1])}` : "S2"}
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-3)]" />
-              {bounds ? `S3 ${fmtPct(bounds[2][0])}–${fmtPct(bounds[2][1])}` : "S3"}
-            </span>
-            {hasPriorityCorners && (
-              <span className="inline-flex items-center gap-1 text-[var(--muted)]">
-                <span className="h-2.5 w-2.5 rounded-full border border-dashed border-[var(--accent)]" />
-                Chave
-              </span>
-            )}
-            <span className="inline-flex items-center gap-1 text-[var(--muted)]">
-              <span className="h-2 w-2 rounded-full bg-red-500" />
-              Treinar
-            </span>
-          </div>
-          <div className="rounded-md border border-[var(--border)] bg-[var(--surface)]/85 px-2 py-1 font-mono-telemetry text-[10px] text-[var(--muted)]">
-            Arraste para mover · Clique numa curva ou use ← →
-          </div>
+          )}
+
+          <span className="inline-flex items-center gap-1 text-[var(--muted-strong)]">
+            <span className="h-2 w-2 rotate-45 bg-[var(--status-danger)]" />
+            Treinar
+          </span>
+
+          <span className="inline-flex items-center gap-1 text-[var(--muted-strong)]">
+            <span className="h-2 w-2 rounded-[2px] bg-[var(--status-ok)]" />
+            Nota
+          </span>
+        </div>
+
+        <div className="hidden sm:block font-mono-telemetry text-[11px] text-[var(--muted)]">
+          Arraste · Clique na curva ou use ← →
         </div>
       </div>
 
+      {/* Retas principais nomeadas */}
       {layout.straights && layout.straights.length > 0 && (
-        <div className="flex flex-wrap items-center gap-2 border-t border-[var(--border)] bg-[var(--surface-elevated)]/40 px-3 py-2 text-[11px]">
-          <span className="font-mono-telemetry text-[10px] font-semibold uppercase tracking-wider text-[var(--muted)]">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 border-t border-[var(--border)] bg-[var(--surface-subtle)] px-3.5 py-2.5 text-xs">
+          <span className="font-semibold text-[var(--muted)]">
             Retas principais:
           </span>
           {layout.straights.map((st) => (
             <span
               key={st.name}
-              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 text-[11px]"
+              className="inline-flex items-center gap-1.5 text-[var(--text)]"
             >
               <span
-                className="h-2 w-2 rounded-full"
+                className="h-2 w-2 rounded-full shrink-0"
                 style={{ backgroundColor: sectorColor(st.sector) }}
+                aria-hidden="true"
               />
-              <span className="font-medium text-[var(--text)]">{st.name}</span>
-              <span className="font-mono-telemetry text-[10px] text-[var(--muted)]">
+              <span className="font-medium">{st.name}</span>
+              <span className="font-mono-telemetry text-[11px] text-[var(--muted)]">
                 {fmtPct(st.startMarker)}–{fmtPct(st.endMarker)}
               </span>
             </span>

@@ -19,17 +19,24 @@ export function countryCodeToFlag(code: string): string {
   return String.fromCodePoint(first + 127397, second + 127397);
 }
 
-export function difficultyBadgeClass(diff: DifficultyLevel): string {
+export function difficultyLevel(diff: DifficultyLevel): 1 | 2 | 3 | 4 {
   switch (diff) {
     case "Iniciante":
-      return "border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300";
+      return 1;
     case "Intermediário":
-      return "border-sky-500/30 bg-sky-500/10 text-sky-700 dark:text-sky-300";
+      return 2;
     case "Avançado":
-      return "border-amber-500/30 bg-amber-500/10 text-amber-700 dark:text-amber-300";
+      return 3;
     case "Extremo":
-      return "border-rose-500/30 bg-rose-500/10 text-rose-700 dark:text-rose-300";
+      return 4;
   }
+}
+
+export function difficultyBadgeClass(diff: DifficultyLevel): string {
+  if (diff === "Extremo") {
+    return "border-[var(--status-danger-border)] bg-[var(--status-danger-bg)] text-[var(--status-danger)]";
+  }
+  return "border-[var(--border)] bg-[var(--surface-elevated)] text-[var(--muted-strong)]";
 }
 
 export function statusMeta(status: StudyStatus): {
@@ -41,19 +48,19 @@ export function statusMeta(status: StudyStatus): {
       return {
         label: "Dominada",
         badgeClass:
-          "border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300",
+          "border-[var(--status-ok-border)] bg-[var(--status-ok-bg)] text-[var(--status-ok)]",
       };
     case "estudando":
       return {
         label: "Estudando",
         badgeClass:
-          "border-amber-500/40 bg-amber-500/15 text-amber-700 dark:text-amber-300",
+          "border-[var(--status-study-border)] bg-[var(--status-study-bg)] text-[var(--status-study)]",
       };
     default:
       return {
         label: "Não iniciada",
         badgeClass:
-          "border-slate-400/30 bg-slate-500/10 text-slate-600 dark:text-slate-400",
+          "border-[var(--border)] bg-[var(--status-neutral-bg)] text-[var(--status-neutral-text)]",
       };
   }
 }

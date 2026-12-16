@@ -360,7 +360,7 @@ export function TechniqueGuides() {
           <Card>
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
-                <Target className="h-4 w-4 text-emerald-500" />
+                <Target className="h-4 w-4 text-[var(--status-ok)]" />
                 {activeGuide.idealReference.headline}
               </CardTitle>
             </CardHeader>
@@ -368,7 +368,7 @@ export function TechniqueGuides() {
               <ul className="space-y-2.5 text-sm">
                 {activeGuide.idealReference.points.map((pt, i) => (
                   <li key={i} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--status-ok)]" />
                     <span className="leading-relaxed text-[var(--text)]">{pt}</span>
                   </li>
                 ))}
@@ -380,7 +380,7 @@ export function TechniqueGuides() {
           <Card>
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
-                <AlertTriangle className="h-4 w-4 text-rose-500" />
+                <AlertTriangle className="h-4 w-4 text-[var(--status-danger)]" />
                 Erros Comuns e Como Corrigir
               </CardTitle>
             </CardHeader>
@@ -388,15 +388,15 @@ export function TechniqueGuides() {
               {activeGuide.faults.map((f) => (
                 <div
                   key={f.name}
-                  className="rounded-md border border-[var(--border)] bg-[var(--bg)]/50 p-3.5 space-y-1.5"
+                  className="rounded-lg border border-[var(--border)] bg-[var(--surface-subtle)] p-3.5 space-y-1.5"
                 >
-                  <div className="font-display text-sm font-bold text-rose-600 dark:text-rose-400">
+                  <div className="font-display text-sm font-bold text-[var(--status-danger)]">
                     {f.name}
                   </div>
                   <p className="text-xs leading-relaxed text-[var(--text)]">
-                    <strong className="text-[var(--muted)]">Sintoma:</strong> {f.symptom}
+                    <strong className="text-[var(--muted-strong)]">Sintoma:</strong> {f.symptom}
                   </p>
-                  <p className="text-xs leading-relaxed text-emerald-700 dark:text-emerald-300">
+                  <p className="text-xs leading-relaxed text-[var(--status-ok)]">
                     <strong>Correção:</strong> {f.fix}
                   </p>
                 </div>
@@ -422,8 +422,8 @@ export function TechniqueGuides() {
                 </div>
                 <p className="text-[var(--text)]">{activeGuide.carNotes.absOn}</p>
               </div>
-              <div className="rounded-md border border-[var(--border)] bg-[var(--bg)]/50 p-3">
-                <div className="mb-1 text-[10px] font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">
+              <div className="rounded-lg border border-[var(--border)] bg-[var(--surface-subtle)] p-3">
+                <div className="mb-1 text-xs font-semibold text-[var(--muted-strong)]">
                   {activeGuide.carNotes.absOffLabel}
                 </div>
                 <p className="text-[var(--text)]">{activeGuide.carNotes.absOff}</p>
@@ -449,17 +449,17 @@ export function TechniqueGuides() {
                   <label
                     key={step.id}
                     className={cn(
-                      "flex items-start gap-2.5 rounded-md border p-3 text-xs cursor-pointer transition-colors",
+                      "flex items-start gap-2.5 rounded-lg border p-3 text-xs cursor-pointer transition-colors",
                       checked
-                        ? "border-emerald-500/40 bg-emerald-500/10"
-                        : "border-[var(--border)] bg-[var(--bg)]/50 hover:border-[var(--accent)]/50"
+                        ? "border-[var(--status-ok-border)] bg-[var(--status-ok-bg)]"
+                        : "border-[var(--border)] bg-[var(--surface-subtle)] hover:border-[var(--accent-border)]"
                     )}
                   >
                     <input
                       type="checkbox"
                       checked={checked}
                       onChange={() => toggleStep(step.id)}
-                      className="mt-0.5 h-3.5 w-3.5 accent-emerald-500 shrink-0"
+                      className="mt-0.5 h-3.5 w-3.5 accent-[var(--status-ok)] shrink-0"
                     />
                     <div className="space-y-0.5">
                       <div className="font-semibold text-[var(--text)]">

@@ -24,7 +24,7 @@ export function Tabs({
     <div
       role="tablist"
       className={cn(
-        "inline-flex flex-wrap items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface-elevated)] p-1",
+        "flex items-center gap-1 overflow-x-auto no-scrollbar border-b border-[var(--border)]",
         className
       )}
     >
@@ -38,9 +38,9 @@ export function Tabs({
             aria-selected={active}
             onClick={() => onChange(item.id)}
             className={cn(
-              "inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors cursor-pointer",
+              "relative inline-flex shrink-0 items-center gap-2 px-3.5 py-2.5 text-sm font-semibold transition-colors cursor-pointer",
               active
-                ? "bg-[var(--surface)] text-[var(--text)] shadow-xs border border-[var(--border)]"
+                ? "text-[var(--text)] after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:bg-[var(--accent)]"
                 : "text-[var(--muted)] hover:text-[var(--text)]"
             )}
           >

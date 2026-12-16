@@ -19,9 +19,9 @@ export function ModeToggle() {
         variant="outline"
         size="sm"
         aria-label="Alternar tema"
-        className="w-9 px-0"
+        className="w-9 px-0 sm:w-auto sm:px-2.5"
       >
-        <Sun className="h-4 w-4 opacity-50" />
+        <Sun className="h-3.5 w-3.5 opacity-60" aria-hidden="true" />
       </Button>
     );
   }
@@ -35,17 +35,17 @@ export function ModeToggle() {
       onClick={() => setTheme(isDark ? "light" : "dark")}
       aria-label={isDark ? "Mudar para tema claro" : "Mudar para tema escuro"}
       title={isDark ? "Mudar para tema claro" : "Mudar para tema escuro"}
-      className="gap-1.5"
+      className="gap-1.5 px-2.5"
     >
       {isDark ? (
         <>
-          <Sun className="h-4 w-4 text-amber-400" />
-          <span className="hidden sm:inline text-xs">Claro</span>
+          <Sun className="h-3.5 w-3.5 text-[var(--muted-strong)]" aria-hidden="true" />
+          <span className="hidden sm:inline text-xs font-medium">Claro</span>
         </>
       ) : (
         <>
-          <Moon className="h-4 w-4 text-slate-700" />
-          <span className="hidden sm:inline text-xs">Escuro</span>
+          <Moon className="h-3.5 w-3.5 text-[var(--muted-strong)]" aria-hidden="true" />
+          <span className="hidden sm:inline text-xs font-medium">Escuro</span>
         </>
       )}
     </Button>

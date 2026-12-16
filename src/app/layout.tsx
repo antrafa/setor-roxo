@@ -1,32 +1,36 @@
-import type { Metadata } from "next";
-import { Barlow, Barlow_Condensed, JetBrains_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Archivo, Red_Hat_Mono, Source_Sans_3 } from "next/font/google";
 import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
 import { ThemeProvider } from "@/components/theme-provider";
 import "./globals.css";
 
-const barlowCondensed = Barlow_Condensed({
+const archivo = Archivo({
   subsets: ["latin"],
   variable: "--font-display",
-  weight: ["600", "700"],
+  weight: ["600", "700", "800"],
 });
 
-const barlow = Barlow({
+const sourceSans3 = Source_Sans_3({
   subsets: ["latin"],
   variable: "--font-sans",
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const redHatMono = Red_Hat_Mono({
   subsets: ["latin"],
-  variable: "--font-jetbrains-mono",
+  variable: "--font-mono",
   weight: ["400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
   title: "SETOR//ROXO — Guia de Pistas e Traçados para Sim Racing",
   description:
-    "Guia brasileiro de pistas de automobilismo para Sim Racing: mapas reais OpenStreetMap (ODbL), setores, estudo curva a curva para GT3, Stock Car e F1, comparador e caderno local no navegador.",
+    "Atlas brasileiro de pistas de automobilismo para Sim Racing: mapas reais OpenStreetMap (ODbL), setores, estudo curva a curva para GT3, Stock Car e F1, comparador e caderno local no navegador.",
+};
+
+export const viewport: Viewport = {
+  colorScheme: "light dark",
 };
 
 export default function RootLayout({
@@ -38,9 +42,9 @@ export default function RootLayout({
     <html
       lang="pt-BR"
       suppressHydrationWarning
-      className={`${barlowCondensed.variable} ${barlow.variable} ${jetbrainsMono.variable}`}
+      className={`${archivo.variable} ${sourceSans3.variable} ${redHatMono.variable}`}
     >
-      <body className="min-h-screen flex flex-col">
+      <body className="min-h-screen flex flex-col bg-[var(--bg)] text-[var(--text)] antialiased">
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
