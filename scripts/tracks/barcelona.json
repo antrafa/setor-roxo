@@ -119,6 +119,34 @@
           "lon": 2.263644,
           "lat": 41.573377
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.44
+        ],
+        [
+          0.44,
+          0.675
+        ],
+        [
+          0.675,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta Oposta (T9–T10)",
+          "startMarker": 0.63,
+          "endMarker": 0.74,
+          "sector": 3
+        },
+        {
+          "name": "Reta Principal",
+          "startMarker": 0.945,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -132,7 +160,36 @@
     "history": [
       "Inaugurado em setembro de 1991, ficou pronto a tempo dos Jogos Olímpicos de Barcelona 1992, quando serviu de largada e chegada do contrarrelógio por equipes do ciclismo. Tornou-se a pista mais conhecida pelos engenheiros de F1 por sediar décadas de testes de pré-temporada.",
       "Em 2023 a F1 e várias categorias removeram a lenta chicane final antes da reta, restaurando as duas curvas rápidas em descida (T13/T14) rumo à linha de chegada."
-    ]
+    ],
+    "fiaGrade": "FIA Grade 1",
+    "cornersOverride": {
+      "1": {
+        "isPriority": true,
+        "trap": "Frear tarde e perder a tangência da T2 estraga toda a aceleração pela T3."
+      },
+      "3": {
+        "isPriority": true,
+        "trap": "Destruir o pneu dianteiro esquerdo mantendo o volante esterçado por muito tempo."
+      },
+      "4": {
+        "trap": "Acelerar cedo antes de completar a rotação na longa direita de Repsol."
+      },
+      "5": {
+        "trap": "Freada em descida causa travamento fácil da roda interna dianteira."
+      },
+      "9": {
+        "isPriority": true,
+        "trap": "Campsa é cega sobre a crista; sair largo dá limite de pista e tira velocidade na reta oposta."
+      },
+      "10": {
+        "isPriority": true,
+        "trap": "Frear tarde em La Caixa faz perder a entrada e desperdiçar o trecho final."
+      },
+      "14": {
+        "isPriority": true,
+        "trap": "Sair dos limites da pista na saída da última curva antes da longa reta dos boxes."
+      }
+    }
   },
   "notes": "Recorde atualizado: Verstappen 1:16.330 (2023) → Piastri 1:15.743 (GP da Espanha de 2025). History: o circuito não foi construído para a Olimpíada; a obra coincidiu com ela e a pista foi usada no contrarrelógio do ciclismo. O airaceengineer mostra 4,730 km/13 curvas (medida de jogo); usei 4,657 km/14 da Wikipedia. Os nomes de curva com patrocinador (Banc de Sabadell, Europcar, New Holland) não foram conferidos. Geometria (2026-12): refeita direto do OSM com os 7 ways do traçado sem chicane (T10 La Caixa remodelada em 2021 + curvas finais rápidas, way 'AZ' 893732520), substituindo a do track-atlas, que desenhava a chicane 2007–2022 (ways 1560896063/1560896068). Laço medido: 4.661 m (+0,1%). Largada no nó OSM 14202158171 (raceway=finish) sobre a reta, a ~15 m do ponto de largada do track-atlas; precisão estimada ±15 m. Âncoras nos picos de curvatura do laço; lados conferidos contra a descrição da Wikipedia (T1 dir., T2 esq., T3–T4 dir., T5–T7 esq., T8–T9 dir., T10–T11 esq., T12–T14 dir.). Nomes Elf, Renault, Repsol, Seat, Campsa e La Caixa conferidos na Wikipedia; Würth, Banc de Sabadell, Europcar e New Holland vêm do track-atlas/Lovely e não foram conferidos em fonte oficial. As 7 dicas curadas (1, 3, 4, 5, 9, 10, 14) já estavam na numeração de 2023; nenhuma foi movida."
 }

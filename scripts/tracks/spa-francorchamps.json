@@ -134,6 +134,46 @@
           "lon": 5.9672177,
           "lat": 50.4415881
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.32
+        ],
+        [
+          0.32,
+          0.72
+        ],
+        [
+          0.72,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Descida para Eau Rouge",
+          "startMarker": 0.045,
+          "endMarker": 0.125,
+          "sector": 1
+        },
+        {
+          "name": "Reta Kemmel",
+          "startMarker": 0.18,
+          "endMarker": 0.32,
+          "sector": 1
+        },
+        {
+          "name": "Reta de Blanchimont",
+          "startMarker": 0.73,
+          "endMarker": 0.82,
+          "sector": 3
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.96,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -153,7 +193,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Placa de 100 m (ou início da zebra à esquerda)",
         "kerbAdvice": "Não suba na zebra externa alta na saída; abrace o apex interno curto.",
-        "drivingTip": "Hairpin que abre a maior zona de aceleração da pista. Saída limpa aqui vale mais que frear 5 metros mais tarde."
+        "drivingTip": "Hairpin que abre a maior zona de aceleração da pista. Saída limpa aqui vale mais que frear 5 metros mais tarde.",
+        "isPriority": true,
+        "trap": "Frear tarde e perder a tração na saída destrói a velocidade até o fim da Reta Kemmel."
       },
       "2": {
         "name": "Eau Rouge",
@@ -163,7 +205,9 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Pé embaixo (ou leve alívio com tanque cheio/pneu frio em GT3)",
         "kerbAdvice": "Roce a zebra esquerda suavemente sem montar o degrau alto.",
-        "drivingTip": "Olhe para o alto do Raidillon antes de entrar na compressão; movimentos bruscos de volante na subida tiram o carro de traseira."
+        "drivingTip": "Olhe para o alto do Raidillon antes de entrar na compressão; movimentos bruscos de volante na subida tiram o carro de traseira.",
+        "isPriority": true,
+        "trap": "Movimento brusco de direção ou toque forte na zebra esquerda desestabiliza a subida."
       },
       "3": null,
       "4": {
@@ -174,7 +218,8 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Sem frenagem; mantenha volante suave sobre o topo cego",
         "kerbAdvice": "Cuidado com limite de pista à esquerda no topo.",
-        "drivingTip": "Como a carga vertical cai no topo cego, evite corrigir direção abruptamente ao cruzar a crista."
+        "drivingTip": "Como a carga vertical cai no topo cego, evite corrigir direção abruptamente ao cruzar a crista.",
+        "trap": "Exceder o limite de pista à esquerda no topo cego ou aliviar tarde demais sobre a crista."
       },
       "5": {
         "name": "Les Combes (Entrada)",
@@ -184,9 +229,21 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Placa de 100 m no fim da reta Kemmel",
         "kerbAdvice": "Use bastante a zebra interna direita para girar o carro na chicane.",
-        "drivingTip": "Principal ponto de ultrapassagem da pista. Sacrifique levemente a direita para atacar bem a perna esquerda seguinte."
+        "drivingTip": "Principal ponto de ultrapassagem da pista. Sacrifique levemente a direita para atacar bem a perna esquerda seguinte.",
+        "isPriority": true,
+        "trap": "Travar a roda na descida da Reta Kemmel e espalhar na entrada da esquerda (T6)."
       },
-      "7": null,
+      "7": {
+        "name": "Malmedy",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve alívio ou redução curta após a saída da T6.",
+        "kerbAdvice": "Tangencie a zebra interna à direita usando toda a pista à esquerda na saída.",
+        "drivingTip": "Curva fluida à direita que abre a descida rápida até Bruxelles.",
+        "trap": "Entrar cedo demais fecha a saída e compromete a aproximação da T8."
+      },
       "8": {
         "name": "Bruxelles (Rivage)",
         "gearGt3": "2ª",
@@ -195,7 +252,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Antes da faixa de asfalto mais escuro na descida",
         "kerbAdvice": "Abrace a parte interna longa com inclinação favorável.",
-        "drivingTip": "A pista cai para fora na saída; use trail braking longo para segurar a frente no apex."
+        "drivingTip": "A pista cai para fora na saída; use trail braking longo para segurar a frente no apex.",
+        "trap": "Frear tarde na descida e escorregar de frente na inclinação negativa (off-camber)."
       },
       "10": {
         "name": "Pouhon",
@@ -205,9 +263,21 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Toque curto de freio / redução de 1 marcha na entrada da descida",
         "kerbAdvice": "Evite a zebra externa verde de saída onde muitos simuladores dão off-track.",
-        "drivingTip": "Duplo apex de alta à esquerda. Deixe o carro abrir um pouco entre o primeiro e o segundo apex para carregar velocidade."
+        "drivingTip": "Duplo apex de alta à esquerda. Deixe o carro abrir um pouco entre o primeiro e o segundo apex para carregar velocidade.",
+        "isPriority": true,
+        "trap": "Aliviar no meio da curva mata o embalo por todo o segundo setor; espalhar na saída gera off-track."
       },
-      "12": null,
+      "12": {
+        "name": "Fagnes (Entrada)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Início da zebra esquerda antes da chicane.",
+        "kerbAdvice": "Use a zebra interna direita com suavidade para não pular na troca de direção.",
+        "drivingTip": "Chicane rápida direita-esquerda; prepare o posicionamento para a esquerda da T13.",
+        "trap": "Atacar a zebra com muita agressividade faz o carro perder apoio na troca para a esquerda."
+      },
       "17": {
         "name": "Blanchimont",
         "gearGt3": "6ª",
@@ -216,7 +286,8 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Pé embaixo em F1; leve alívio ou pé embaixo no limite em GT3",
         "kerbAdvice": "Cuidado com a área de escape à direita na saída.",
-        "drivingTip": "Curva de altíssima velocidade antes da freada forte da Bus Stop; aponte cedo para evitar espalhar na saída."
+        "drivingTip": "Curva de altíssima velocidade antes da freada forte da Bus Stop; aponte cedo para evitar espalhar na saída.",
+        "trap": "Sair largo na zebra esquerda após a crista resulta em advertência imediata de limite de pista."
       },
       "18": {
         "name": "Bus Stop Chicane",
@@ -226,10 +297,78 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Placa de 100 m (GT3 ~115 m, F1 ~90 m)",
         "kerbAdvice": "Evite o 'salsichão' interno da primeira perna à direita para não quicar na perna esquerda.",
-        "drivingTip": "Freada brutal após Blanchimont. Saia colado à esquerda e mire bem o apex final para acelerar reto."
+        "drivingTip": "Freada brutal após Blanchimont. Saia colado à esquerda e mire bem o apex final para acelerar reto.",
+        "isPriority": true,
+        "trap": "Passar reto ou pular no salsichão da T18 destrói a tração na reta dos boxes."
       },
-      "19": null
-    }
+      "19": null,
+      "6": {
+        "name": "Les Combes (Saída)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem nova frenagem; transição direta após a T5.",
+        "kerbAdvice": "Aproveite a zebra interna esquerda com controle e deixe o carro abrir até a zebra de saída.",
+        "drivingTip": "Priorize a saída da T6 para embalar em direção à Malmedy.",
+        "trap": "Montar alto na zebra esquerda joga o carro para fora rumo à brita de Malmedy."
+      },
+      "11": {
+        "name": "Pouhon (Saída)",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª–7ª",
+        "apexType": "Duplo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Pé embaixo na transição entre o primeiro e o segundo apex.",
+        "kerbAdvice": "Evite a área pintada externa na saída para não tomar aviso de limite de pista.",
+        "drivingTip": "Mantenha a direção firme no segundo apex para levar o máximo de velocidade até Fagnes.",
+        "trap": "Corrigir o volante no meio da segunda perna provoca saída de traseira em alta velocidade."
+      },
+      "14": {
+        "name": "Campus (Stavelot 1)",
+        "isPriority": true,
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Logo após o fim da zebra de saída de Fagnes (~75 m).",
+        "kerbAdvice": "Abrace o apex direito e utilize toda a largura da saída.",
+        "drivingTip": "Curva decisiva: a tração aqui define toda a velocidade até a freada da Bus Stop.",
+        "trap": "Acelerar cedo demais antes de completar a rotação joga o carro para fora na área de escape."
+      },
+      "15": {
+        "name": "Paul Frère (Stavelot 2)",
+        "gearGt3": "5ª–6ª",
+        "gearF1": "7ª–8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Pé embaixo.",
+        "kerbAdvice": "Mantenha o carro limpo pela linha interna à direita.",
+        "drivingTip": "Curva de alta que emenda na longa reta em subida rumo a Blanchimont.",
+        "trap": "Qualquer correção brusca ou saída larga aqui desperdiça décimos até Blanchimont."
+      }
+    },
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "1921",
+        "title": "Circuito original em estradas públicas",
+        "description": "Inauguração ligando Francorchamps, Malmedy e Stavelot em um traçado de altíssima velocidade.",
+        "lengthChange": "14,9 km"
+      },
+      {
+        "year": "1979",
+        "title": "Encurtamento para o traçado moderno",
+        "description": "Criação do miolo permanente entre Les Combes e Blanchimont, deixando de usar as estradas rápidas até Stavelot.",
+        "lengthChange": "6,947 km"
+      },
+      {
+        "year": "2007",
+        "title": "Nova Bus Stop e Pit Lane ampliado",
+        "description": "A chicane final foi recuada em direção a Blanchimont para abrigar o novo complexo de boxes da Fórmula 1.",
+        "lengthChange": "7,004 km"
+      }
+    ]
   },
   "notes": "Âncoras das curvas (reparo de dez/2026): o track-atlas desenhava 20 pontos (dois que não são curvas: uma dobra entre La Source e Eau Rouge e outra na reta Kemmel) e Pouhon como um ponto só. Refeitas as 19 âncoras na numeração oficial do formula1.com: T1 La Source; T2–T4 Eau Rouge/Raidillon; T5–T6 Les Combes; T7 Malmedy; T8 Bruxelles (antiga Rivage); T9 Jacky Ickx; T10–T11 Pouhon; T12–T13 Fagnes; T14–T15 Campus e Paul Frère (Campus é a antiga Stavelot; a atribuição Campus=14 e Paul Frère=15 segue a ordem do texto do F1, não um mapa); T16–T17 Blanchimont; T18–T19 Bus Stop. Dicas curadas movidas para a numeração oficial: Eau Rouge 3→2, Raidillon 5→4, Les Combes 7→5, Bruxelles 10→8, Pouhon 12→10, Blanchimont 18→17, Bus Stop 19→18; removidos os nomes provisórios das antigas 11, 14 e 17. Largada: ponto start_finish do track-atlas (meio da reta dos boxes; o OSM não marca a linha), precisão ~100 m. Trivia: removido o número de desnível de 40 m (sem fonte) e corrigida a frase da Bus Stop (a chicane foi recuada em 2007, não removida)."
 }

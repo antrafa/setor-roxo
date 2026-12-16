@@ -86,6 +86,46 @@
           "lon": 9.283561,
           "lat": 45.612222
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.31
+        ],
+        [
+          0.31,
+          0.64
+        ],
+        [
+          0.64,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta Principal",
+          "startMarker": 0.925,
+          "endMarker": 1.0,
+          "sector": 3
+        },
+        {
+          "name": "Reta até della Roggia",
+          "startMarker": 0.275,
+          "endMarker": 0.38,
+          "sector": 2
+        },
+        {
+          "name": "Reta do Serraglio",
+          "startMarker": 0.525,
+          "endMarker": 0.69,
+          "sector": 3
+        },
+        {
+          "name": "Reta até Parabólica",
+          "startMarker": 0.74,
+          "endMarker": 0.9,
+          "sector": 3
+        }
       ]
     }
   },
@@ -103,9 +143,54 @@
     ],
     "cornersOverride": {
       "4": {
-        "drivingTip": "Mudança rápida esquerda-direita. Um toque excessivo na zebra da primeira perna desequilibra o carro para a segunda."
+        "drivingTip": "Mudança rápida esquerda-direita. Um toque excessivo na zebra da primeira perna desequilibra o carro para a segunda.",
+        "isPriority": true,
+        "trap": "Pular nos salsichões da Roggia lança o carro direto para a brita da saída."
+      },
+      "1": {
+        "isPriority": true,
+        "trap": "Frear tarde com pouco downforce trava as rodas e obriga a cortar pelos blocos de isopor."
+      },
+      "3": {
+        "trap": "Excesso de volante na Curva Grande cria arrasto aerodinâmico até a freada da Roggia."
+      },
+      "6": {
+        "trap": "Entrar rápido na Lesmo 1 empurra o carro para a brita externa à esquerda."
+      },
+      "7": {
+        "isPriority": true,
+        "trap": "Sair lento ou tocar a brita na Lesmo 2 prejudica toda a aceleração pelo Serraglio."
+      },
+      "8": {
+        "isPriority": true,
+        "trap": "Morder alto na zebra esquerda de Ascari joga a traseira para fora na troca direita-esquerda."
+      },
+      "11": {
+        "isPriority": true,
+        "trap": "Perder o apex tardio ou exceder o limite de pista na saída custa tempo em toda a reta principal."
       }
-    }
+    },
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "1922",
+        "title": "Inauguração no Parque Real",
+        "description": "Construído como complexo combinando circuito misto e anel oval de alta velocidade.",
+        "lengthChange": "10,000 km"
+      },
+      {
+        "year": "1972",
+        "title": "Inserção das chicanes",
+        "description": "Criação da Variante del Rettifilo e Variante Ascari para conter velocidades em retas.",
+        "lengthChange": "5,755 km"
+      },
+      {
+        "year": "2000",
+        "title": "Nova Variante del Rettifilo",
+        "description": "Primeira chicane redesenhada para um contorno mais fechado direita-esquerda.",
+        "lengthChange": "5,793 km"
+      }
+    ]
   },
   "notes": "Recorde atualizado: Barrichello 1:21.046 (2004) → Norris 1:20.901 (GP da Itália de 2025, volta mais rápida em corrida). O 1:18.792 de Verstappen em 2025 é de classificação e não conta. History: troquei 'construído em 110 dias' e 'terceiro mais antigo ainda em operação' (não confirmados) pela formulação da Wikipedia. Não verificado: '75% da volta com acelerador a 100%'. Reparo das curvas (track-atlas): os 11 pontos estavam deslocados (Curva Grande e Lesmo 2 com o lado trocado). Largada: Monza tem linhas de largada e chegada separadas; o OSM não marca nenhuma. Usei a linha de chegada estimada pelo mapa da Wikipedia (Monza track map.svg, proporção ao longo da reta), precisão ~50 m; a de largada fica ~320 m adiante. Âncoras casadas com o mapa numerado (lados 1D 2E 3D 4E 5D 6D 7D 8E 9D 10E 11D). A Roggia mede esquerda-direita na geometria (a dica curada dizia direita-esquerda; corrigida em editorial)."
 }

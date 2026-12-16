@@ -123,8 +123,185 @@
           "lon": 49.84173,
           "lat": 40.368911
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.325
+        ],
+        [
+          0.325,
+          0.67
+        ],
+        [
+          0.67,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta T2–T3",
+          "startMarker": 0.12,
+          "endMarker": 0.245,
+          "sector": 1
+        },
+        {
+          "name": "Avenida Neftchiler",
+          "startMarker": 0.855,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
-  "notes": "Extensão, curvas, sentido, recorde, estreia em 2016 e trecho de 7,6 m junto à Cidade Velha conferidos (Wikipedia). Não verificado: '28 m abaixo do nível do mar / circuito mais baixo do campeonato' (a cota de -28 m é da cidade de Baku, não achei fonte para o circuito). Reparo da geometria do track-atlas: a linha do atlas corre no sentido horário (o próprio atlas declara anti-horário) e os pontos de curva estavam fora das curvas reais (9 de 20 com o lado certo, 9 em trecho reto). Agora: o gerador inverte a linha para o sentido oficial anti-horário; largada no nó OSM 13826310747 ('Finish Line', <1 m da linha; o OSM marca também uma 'Start Line' separada, nó 13826310746, ~110 m adiante); 20 âncoras casadas pela curvatura (E-E-E-D-E-D-D-E-D-E-D-E-E-E-E-E-D-E-D-D). Conferido com formula1.com e guias: T7 direita aguda, T8-T11 trecho do castelo (7,6 m), T15 e T16 esquerdas de 90° nas pontas de uma reta, de pé embaixo da saída da T19 até a T1. Incertos: T13 e T14 (esquerdas de pé embaixo contornando a Cidade Velha; escolhidas as duas dobras do lado oeste, ±40 m) e T20 (única dobra que sobra na reta da avenida Neftchilar, à direita pela geometria; nenhuma fonte consultada diz o lado). Nenhuma fonte consultada traz a lista oficial completa de lados por curva."
+  "notes": "Extensão, curvas, sentido, recorde, estreia em 2016 e trecho de 7,6 m junto à Cidade Velha conferidos (Wikipedia). Não verificado: '28 m abaixo do nível do mar / circuito mais baixo do campeonato' (a cota de -28 m é da cidade de Baku, não achei fonte para o circuito). Reparo da geometria do track-atlas: a linha do atlas corre no sentido horário (o próprio atlas declara anti-horário) e os pontos de curva estavam fora das curvas reais (9 de 20 com o lado certo, 9 em trecho reto). Agora: o gerador inverte a linha para o sentido oficial anti-horário; largada no nó OSM 13826310747 ('Finish Line', <1 m da linha; o OSM marca também uma 'Start Line' separada, nó 13826310746, ~110 m adiante); 20 âncoras casadas pela curvatura (E-E-E-D-E-D-D-E-D-E-D-E-E-E-E-E-D-E-D-D). Conferido com formula1.com e guias: T7 direita aguda, T8-T11 trecho do castelo (7,6 m), T15 e T16 esquerdas de 90° nas pontas de uma reta, de pé embaixo da saída da T19 até a T1. Incertos: T13 e T14 (esquerdas de pé embaixo contornando a Cidade Velha; escolhidas as duas dobras do lado oeste, ±40 m) e T20 (única dobra que sobra na reta da avenida Neftchilar, à direita pela geometria; nenhuma fonte consultada diz o lado). Nenhuma fonte consultada traz a lista oficial completa de lados por curva.",
+  "editorial": {
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "2016",
+        "title": "Estreia do Circuito de Rua de Baku",
+        "description": "Traçado urbano de altíssimo contraste entre a cidade murada (7,6 m de largura na T8) e a Avenida Neftchiler.",
+        "lengthChange": "6,003 km"
+      }
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva 1",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m no fim da reta de mais de 2 km.",
+        "kerbAdvice": "Roce a zebra interna esquerda sem tocar o muro na saída.",
+        "drivingTip": "Principal ponto de ultrapassagem; freada em linha reta a mais de 320 km/h.",
+        "trap": "Travar a dianteira na placa de 100 m obriga a usar a área de escape."
+      },
+      "2": {
+        "name": "Curva 2",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m na saída da reta curta.",
+        "kerbAdvice": "Use toda a largura até o muro externo na saída sem raspar.",
+        "drivingTip": "Saída aqui embala toda a segunda grande reta até a Curva 3.",
+        "trap": "Subesterço empurra o carro contra o muro direito da saída."
+      },
+      "3": {
+        "name": "Curva 3",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m antes da 90° à esquerda.",
+        "kerbAdvice": "Cuidado com a parede interna esquerda.",
+        "drivingTip": "Freada forte com pouco espaço de erro; atrase o apex para sair limpo para a T4.",
+        "trap": "Frear tarde em ar sujo causa colisão traseira ou ida para a área de escape."
+      },
+      "4": {
+        "name": "Curva 4",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m antes da direita fechada.",
+        "kerbAdvice": "Mantenha distância segura do muro esquerdo na saída.",
+        "drivingTip": "Curva de 90° à direita que leva à chicane T5–T6.",
+        "trap": "Acelerar cedo demais joga a traseira contra o muro de saída."
+      },
+      "5": {
+        "name": "Curva 5 (Chicane)",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m antes da esquerda.",
+        "kerbAdvice": "Use suavemente as zebras baixas na transição T5–T6.",
+        "drivingTip": "Sacrifique levemente a entrada da T5 para sair alinhado na T6.",
+        "trap": "Pular na zebra direita da T6 joga o carro no muro esquerdo."
+      },
+      "7": {
+        "name": "Curva 7",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 75 m antes da direita fechada.",
+        "kerbAdvice": "Evite o muro interno direito e prepare a subida para o Castelo.",
+        "drivingTip": "Curva de saída lenta que inicia a subida estreita da cidade antiga.",
+        "trap": "Erro de tração aqui tira ritmo na subida para a Seção do Castelo."
+      },
+      "8": {
+        "name": "Seção do Castelo (T8–T9)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem precisa na subida logo antes do estreitamento.",
+        "kerbAdvice": "Passe milimetricamente ao lado do muro interno da torre sem tocar a zebra alta.",
+        "drivingTip": "Trecho mais estreito da F1 (7,6 m): precisão absoluta vale muito mais que velocidade de entrada.",
+        "trap": "Qualquer erro de centímetro aqui resulta em batida nos dois lados do muro."
+      },
+      "12": {
+        "name": "Curva 12",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem breve na saída do Castelo.",
+        "kerbAdvice": "Respeite o muro direito externo.",
+        "drivingTip": "Curva rápida à esquerda descendo da cidade velha.",
+        "trap": "Bater o fundo ou escapar à direita na descida de pouco escape."
+      },
+      "15": {
+        "name": "Curva 15",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m em leve descida e curva.",
+        "kerbAdvice": "Use a zebra interna esquerda com cuidado.",
+        "drivingTip": "Freada traiçoeira pois o carro chega apoiado e em descida.",
+        "trap": "Travar a dianteira esquerda é extremamente comum aqui."
+      },
+      "16": {
+        "name": "Curva 16",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 75 m antes da última esquerda travada.",
+        "kerbAdvice": "Deixe o carro sair próximo ao muro direito usando toda a largura.",
+        "drivingTip": "Curva mais decisiva da volta: saída perfeita aqui rende velocidade por todo o trecho de pé embaixo até a T1.",
+        "trap": "Patinação ou toque na parede de saída custa meio segundo na Avenida Neftchiler."
+      },
+      "18": {
+        "name": "Curva 18",
+        "gearGt3": "6ª",
+        "gearF1": "8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pé embaixo.",
+        "kerbAdvice": "Tangencie o muro interno suavemente.",
+        "drivingTip": "Dobra de altíssima velocidade no início do setor de aceleração total.",
+        "trap": "Virar brusco cria arrasto e tira velocidade final."
+      },
+      "20": {
+        "name": "Curva 20",
+        "gearGt3": "6ª",
+        "gearF1": "8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pé embaixo absoluto.",
+        "kerbAdvice": "Abra até a linha branca sem encostar no muro dos boxes.",
+        "drivingTip": "Última dobra à direita entrando na reta da Avenida Neftchiler.",
+        "trap": "Puxar demais para dentro empurra para o guard-rail na saída."
+      }
+    }
+  }
 }

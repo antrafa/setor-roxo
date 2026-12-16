@@ -30,6 +30,37 @@ export type StudyStatus = "nao_iniciado" | "estudando" | "dominado";
 
 export type GuideMaturity = "verificado" | "base_tecnica";
 
+export type CircuitStatus = "ativo" | "historico" | "temporario";
+
+export type CircuitCategoryType =
+  | "Permanente"
+  | "Semipermanente"
+  | "Rua"
+  | "Oval"
+  | "Roval"
+  | "Aeródromo";
+
+export type FiaGrade =
+  | "FIA Grade 1"
+  | "FIA Grade 2"
+  | "FIA Grade 3"
+  | "Nacional / Clube"
+  | "Histórico";
+
+export interface HistoryMilestone {
+  year: string;
+  title: string;
+  description: string;
+  lengthChange?: string;
+}
+
+export interface NamedStraight {
+  name: string;
+  startMarker: number;
+  endMarker: number;
+  sector: 1 | 2 | 3;
+}
+
 export type EventCategory =
   | "Tríplice Coroa"
   | "Endurance"
@@ -83,6 +114,10 @@ export interface Corner {
   sector: 1 | 2 | 3;
   /** true = dica escrita à mão; false/ausente = estimativa geométrica. */
   curated?: boolean;
+  /** Curva-chave que define o tempo de volta (geralmente antes de retas longas). */
+  isPriority?: boolean;
+  /** Armadilha mais comum nesta curva e sua consequência. */
+  trap?: string;
 }
 
 export interface StartFinishMarker {
@@ -103,6 +138,8 @@ export interface TrackLayout {
   corners: Corner[];
   source: string;
   lapRecord?: LapRecord;
+  sectorBounds?: [[number, number], [number, number], [number, number]];
+  straights?: NamedStraight[];
 }
 
 export interface LapRecord {
@@ -136,6 +173,9 @@ export interface Track {
   openedYear?: number;
   elevationM?: number;
   trackType: string;
+  circuitStatus?: CircuitStatus;
+  circuitKind?: CircuitCategoryType;
+  fiaGrade?: FiaGrade;
   difficulty: DifficultyLevel;
   guideMaturity: GuideMaturity;
   categories: TrackCategory[];
@@ -143,6 +183,7 @@ export interface Track {
   lapRecord?: LapRecord;
   summary: string;
   history: string[];
+  historyTimeline?: HistoryMilestone[];
   trivia: string[];
   technicalProfile: TechnicalProfile;
   classGuides: ClassGuides;
@@ -173,6 +214,9 @@ export type TrackSummary = Pick<
   | "city"
   | "region"
   | "elevationM"
+  | "circuitStatus"
+  | "circuitKind"
+  | "fiaGrade"
   | "difficulty"
   | "guideMaturity"
   | "categories"

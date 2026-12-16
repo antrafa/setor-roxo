@@ -1,0 +1,327 @@
+{
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Termas_de_R%C3%ADo_Hondo",
+    "https://www.openstreetmap.org/way/170936090",
+    "https://www.openstreetmap.org/way/261477878"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Internacional",
+      "kind": "ways",
+      "osm_ids": [
+        170936090,
+        261477878
+      ],
+      "segments": [
+        [
+          170936090,
+          5353943402,
+          1820455481
+        ],
+        [
+          170936090,
+          1820455476,
+          1820455473
+        ],
+        [
+          261477878,
+          1820455473,
+          5353943402
+        ]
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito Internacional",
+      "lengthM": 4806,
+      "corners": 14,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:38.243",
+        "driver": "Marc Márquez",
+        "car": "Ducati Desmosedici GP25 (MotoGP)",
+        "year": 2025
+      },
+      "startFinish": [
+        -64.918693,
+        -27.511157
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -64.921558,
+          "lat": -27.510126
+        },
+        {
+          "number": 2,
+          "lon": -64.921403,
+          "lat": -27.50924
+        },
+        {
+          "number": 3,
+          "lon": -64.91787,
+          "lat": -27.51007
+        },
+        {
+          "number": 4,
+          "lon": -64.918364,
+          "lat": -27.50854
+        },
+        {
+          "number": 5,
+          "lon": -64.909709,
+          "lat": -27.502275
+        },
+        {
+          "number": 6,
+          "lon": -64.911246,
+          "lat": -27.504897
+        },
+        {
+          "number": 7,
+          "lon": -64.909499,
+          "lat": -27.508612
+        },
+        {
+          "number": 8,
+          "lon": -64.910922,
+          "lat": -27.508923
+        },
+        {
+          "number": 9,
+          "lon": -64.912852,
+          "lat": -27.506758
+        },
+        {
+          "number": 10,
+          "lon": -64.913999,
+          "lat": -27.507165
+        },
+        {
+          "number": 11,
+          "lon": -64.915962,
+          "lat": -27.507554
+        },
+        {
+          "number": 12,
+          "lon": -64.916594,
+          "lat": -27.508716
+        },
+        {
+          "number": 13,
+          "lon": -64.915252,
+          "lat": -27.512909
+        },
+        {
+          "number": 14,
+          "lon": -64.916194,
+          "lat": -27.511952
+        }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.35
+        ],
+        [
+          0.35,
+          0.72
+        ],
+        [
+          0.72,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Recta Larga (Reta Oposta)",
+          "startMarker": 0.215,
+          "endMarker": 0.43,
+          "sector": 2
+        },
+        {
+          "name": "Recta Principal",
+          "startMarker": 0.95,
+          "endMarker": 1.0,
+          "sector": 3
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Circuito Internacional de Termas de Río Hondo",
+    "aka": [
+      "Termas de Río Hondo",
+      "Termas"
+    ],
+    "countryCode": "AR",
+    "countryNamePt": "Argentina",
+    "city": "Termas de Río Hondo",
+    "region": "Santiago del Estero",
+    "openedYear": 2008,
+    "trackType": "Autódromo permanente",
+    "circuitStatus": "ativo",
+    "circuitKind": "Permanente",
+    "fiaGrade": "FIA Grade 2",
+    "difficulty": "Intermediário",
+    "categories": [
+      "GT3",
+      "Stock Car"
+    ],
+    "simulators": [
+      "AMS2",
+      "Assetto Corsa"
+    ],
+    "summary": "Autódromo moderno argentino de 4,806 km e 14 curvas, famoso pela reta oposta de mais de 1 km e curvas fluidas de média-alta velocidade para turismo, GT e MotoGP.",
+    "history": [
+      "Inaugurado em maio de 2008 em Santiago del Estero e completamente remodelado em 2012 pelo projetista Jarno Zaffelli (Dromo) para receber padrões internacionais da FIM e FIA.",
+      "Tornou-se a casa argentina da MotoGP e recebeu etapas internacionais do WTCC, Turismo Carretera e Stock Car Pro Series.",
+      "A reforma de 2012 criou a seção rápida T1–T4 ligada à longa Recta Larga de 1.076 m e ampliou as áreas de escape."
+    ],
+    "historyTimeline": [
+      {
+        "year": "2008",
+        "title": "Inauguração do circuito original",
+        "description": "Abertura às margens do reservatório Río Hondo no norte da Argentina.",
+        "lengthChange": "4,487 km"
+      },
+      {
+        "year": "2012",
+        "title": "Projeto moderno Dromo (4,806 km)",
+        "description": "Reforma completa adicionando o trecho T1–T4 e preparando o autódromo para a MotoGP e WTCC.",
+        "lengthChange": "4,806 km"
+      }
+    ],
+    "trivia": [
+      "A Recta Larga tem 1.076 m e é um dos maiores trechos de vácuo da América do Sul.",
+      "O circuito possui pista larga (16 m) que favorece múltiplas trajetórias e disputas lado a lado na T1 e na T5.",
+      "Em 2025, Marc Márquez baixou o recorde oficial em corrida da MotoGP para 1:38.243."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio — exige velocidade final na Recta Larga sem perder apoio na sequência T6–T12",
+      "braking": "Alto — freadas pesadas na Curva 1, no grampo T3, na Curva 5 e na Curva 13",
+      "tyreWear": "Médio-alto no lado esquerdo em razão dos longos apoios à direita",
+      "overtaking": "Excelente na Curva 5 (fim da Recta Larga) e na Curva 1",
+      "weatherNote": "Asfalto inicialmente empoeirado no começo do fim de semana ganha muita aderência conforme emborracha."
+    },
+    "classGuides": {
+      "gt3": "Use trail braking longo na Curva 1–2 para não espalhar e priorize a tração limpa na Curva 4, que abre toda a Recta Larga.",
+      "f1": "Aproveite a largura da pista para carregar velocidade mínima na sequência T7–T11 e prepare a freada forte da Curva 13."
+    },
+    "commonMistakes": [
+      "Acelerar cedo demais na saída da Curva 4 e patinar entrando na Recta Larga.",
+      "Frear tarde na Curva 5 após o vácuo da reta de 1 km e passar reto na área de escape.",
+      "Perder o ritmo na sequência fluida T9–T12 antes da reta curta até a Curva 13."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva 1",
+        "isPriority": true,
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m no fim da reta dos boxes.",
+        "kerbAdvice": "Abrace o interno direito e mantenha o carro pronto para contornar a T2.",
+        "drivingTip": "Freada forte à direita após a reta principal; ponto frequente de ataque por dentro.",
+        "trap": "Entrar rápido demais compromete a tomada da T2 e a chegada ao grampo T3."
+      },
+      "3": {
+        "name": "Curva 3",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m antes do hairpin à esquerda.",
+        "kerbAdvice": "Use a zebra esquerda com suavidade.",
+        "drivingTip": "Hairpin à esquerda que já prepara a curva de saída para a grande reta.",
+        "trap": "Perder a dianteira na entrada atrasa o posicionamento da T4."
+      },
+      "4": {
+        "name": "Curva 4",
+        "isPriority": true,
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque breve após a T3 para apontar à direita.",
+        "kerbAdvice": "Use toda a pista à esquerda na saída rumo à Recta Larga.",
+        "drivingTip": "Curva chave: toda velocidade de saída aqui é levada por mais de 1 km na Recta Larga.",
+        "trap": "Patinar na saída custa vários décimos até a Curva 5."
+      },
+      "5": {
+        "name": "Curva 5 (Fim da Recta Larga)",
+        "isPriority": true,
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100–120 m no fim da Recta Larga.",
+        "kerbAdvice": "Abrace o apex direito evitando sair na zona de escape.",
+        "drivingTip": "Freada mais pesada da pista e melhor local de ultrapassagem da volta.",
+        "trap": "Travar as rodas em alta velocidade obriga a abrir muito o contorno."
+      },
+      "7": {
+        "name": "Curva 7",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem moderada antes da direita dupla.",
+        "kerbAdvice": "Zebra direita aceita toque limpo.",
+        "drivingTip": "Entrada da dupla direita que emenda na sequência técnica do miolo.",
+        "trap": "Subesterço no meio da T7 atrasa a transição para a T8."
+      },
+      "9": {
+        "name": "Curva 9",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve redução antes da esquerda rápida.",
+        "kerbAdvice": "Tangencie a zebra esquerda deixando o carro fluir.",
+        "drivingTip": "Curva fluida que inicia a seção rápida T9–T12.",
+        "trap": "Sair largo na saída dificulta o encaixe da T10."
+      },
+      "11": {
+        "name": "Curva 11",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Controle de acelerador contornando a longa esquerda.",
+        "kerbAdvice": "Respeite os limites externos na saída.",
+        "drivingTip": "Curva de média-alta apoiada à esquerda rumo à reta sul.",
+        "trap": "Excesso de volante destrói o pneu dianteiro direito."
+      },
+      "13": {
+        "name": "Curva 13",
+        "isPriority": true,
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m antes do cotovelo à direita.",
+        "kerbAdvice": "Abrace o interno direito e prepare a saída direta pela T14.",
+        "drivingTip": "Freada muito forte antes da última curva; bom ponto de ataque no fim da volta.",
+        "trap": "Frear tarde deixa o carro lento para a aceleração pela T14."
+      },
+      "14": {
+        "name": "Curva 14 (Última Curva)",
+        "isPriority": true,
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Aceleração progressiva abrindo à esquerda na saída.",
+        "kerbAdvice": "Use toda a largura à direita na saída para a reta principal.",
+        "drivingTip": "Última esquerda que emenda na reta dos boxes; tração limpa é prioridade total.",
+        "trap": "Tocar forte na zebra interna pode desestabilizar na saída."
+      }
+    }
+  },
+  "notes": "Geometria montada com os ways OSM 170936090 e 261477878 via segments explícitos para incluir o traçado moderno pós-2012 (mede 4.819 m, +0,27% dos 4.806 m oficiais). Sentido horário, 14 curvas (9 direita, 5 esquerda). Recorde oficial em corrida da MotoGP (1:38.243, Marc Márquez, 2025)."
+}

@@ -181,19 +181,56 @@
           "lon": 149.56105,
           "lat": -33.43973
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.33
+        ],
+        [
+          0.33,
+          0.64
+        ],
+        [
+          0.64,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Pit Straight",
+          "startMarker": 0.0,
+          "endMarker": 0.05,
+          "sector": 1
+        },
+        {
+          "name": "Mountain Straight",
+          "startMarker": 0.07,
+          "endMarker": 0.23,
+          "sector": 1
+        },
+        {
+          "name": "Conrod Straight",
+          "startMarker": 0.665,
+          "endMarker": 0.835,
+          "sector": 3
+        }
       ]
     }
   },
   "editorial": {
     "cornersOverride": {
       "2": {
-        "name": "Griffins Bend"
+        "name": "Griffins Bend",
+        "trap": "Freada em subida engana a referência; entrar rápido demais empurra para o muro externo."
       },
       "4": {
-        "brakingPoint": "Logo após a primeira perna à esquerda da Cutting (T3), já na rampa íngreme"
+        "brakingPoint": "Logo após a primeira perna à esquerda da Cutting (T3), já na rampa íngreme",
+        "trap": "Acelerar cedo no grampo estreito causa sobresterço direto contra o guard-rail da saída."
       },
       "11": {
-        "name": "Brock's Skyline"
+        "name": "Brock's Skyline",
+        "trap": "Travar as rodas sobre a crista cega antes da descida íngreme dos Esses."
       },
       "14": {
         "name": "The Dipper",
@@ -203,13 +240,106 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Freada curta e precisa antes da queda brusca à esquerda",
         "kerbAdvice": "Evite saltar na zebra esquerda para não perder contato com o solo.",
-        "drivingTip": "A curva mais famosa e assustadora de Bathurst: o carro cai abruptamente enquanto vira para a esquerda."
+        "drivingTip": "A curva mais famosa e assustadora de Bathurst: o carro cai abruptamente enquanto vira para a esquerda.",
+        "isPriority": true,
+        "trap": "Descer rápido demais e não conseguir contornar o muro direito na saída do Dipper."
       },
       "15": null,
       "18": {
-        "brakingPoint": "Freada curta em descida, ao sair da sequência do The Dipper"
+        "brakingPoint": "Freada curta em descida, ao sair da sequência do The Dipper",
+        "isPriority": true,
+        "trap": "Tocar o muro interno esquerdo ou espalhar na saída destrói os 1,9 km da Conrod Straight."
+      },
+      "1": {
+        "isPriority": true,
+        "trap": "Freada suja ou patinada na saída custa tempo em toda a subida da Mountain Straight."
+      },
+      "6": {
+        "name": "Reid Park",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Leve alívio ou redução curta antes da crista à direita.",
+        "kerbAdvice": "Respeite o muro à direita na entrada e não force a saída contra a parede esquerda.",
+        "drivingTip": "Trecho rápido de subida entre muros que exige confiança na linha.",
+        "trap": "Tocar na zebra interna faz o carro quicar na direção do muro externo."
+      },
+      "8": {
+        "name": "Sulman Park",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem frenagem forte; controle de acelerador sobre o relevo.",
+        "kerbAdvice": "Mantenha distância segura do muro esquerdo no ápice.",
+        "drivingTip": "Curva esquerda cega de alta antes do topo da montanha.",
+        "trap": "Perder a referência visual no topo leva ao toque no muro externo direito."
+      },
+      "10": {
+        "name": "McPhillamy Park",
+        "isPriority": true,
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Leve alívio na entrada cega à esquerda sobre a crista.",
+        "kerbAdvice": "Evite a caixa de brita externa e mantenha o carro na pista para a freada do Skyline.",
+        "drivingTip": "Ponto mais alto da pista: aponte cedo pela esquerda para alinhar o carro para Brock's Skyline.",
+        "trap": "O carro fica leve sobre a crista; qualquer excesso de velocidade joga para fora da pista."
+      },
+      "20": {
+        "isPriority": true,
+        "trap": "Subesterço em alta velocidade acima de 280 km/h joga o carro na área de brita."
+      },
+      "21": {
+        "name": "The Chase (Chicane Esquerda)",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem pesada ainda na saída da curva 20, em leve diagonal.",
+        "kerbAdvice": "Zebra esquerda pode ser tocada de leve; evite o salsichão alto.",
+        "drivingTip": "Termine a redução na entrada esquerda para preparar a saída limpa pela direita (T22).",
+        "trap": "Frear com o volante muito virado trava o pneu traseiro interno e roda o carro na brita."
+      },
+      "22": {
+        "name": "The Chase (Saída)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Precoce",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Aceleração progressiva na troca para a direita.",
+        "kerbAdvice": "Use a zebra de saída à esquerda com moderação.",
+        "drivingTip": "Priorize estabilidade até a reta curta antes da última freada em Murray's.",
+        "trap": "Montar na zebra direita faz o carro pular e perder tração na saída."
+      },
+      "23": {
+        "isPriority": true,
+        "trap": "Frear tarde e perder a tangência interna mata a velocidade em toda a Pit Straight."
       }
-    }
+    },
+    "fiaGrade": "FIA Grade 3",
+    "historyTimeline": [
+      {
+        "year": "1938",
+        "title": "Abertura de Mount Panorama",
+        "description": "Inauguração do circuito em estrada pública contornando o monte em Bathurst.",
+        "lengthChange": "6,172 km"
+      },
+      {
+        "year": "1963",
+        "title": "Consolidação da Bathurst 1000",
+        "description": "A prova de endurance de carros de turismo se muda para Mount Panorama e torna o circuito lendário.",
+        "lengthChange": "6,172 km"
+      },
+      {
+        "year": "1987",
+        "title": "Construção da chicane The Chase",
+        "description": "Chicane rápida inserida na Conrod Straight para conter velocidades acima de 300 km/h antes de Murray's.",
+        "lengthChange": "6,213 km"
+      }
+    ]
   },
   "notes": "Geometria: os ways da relation 6942508 sem os dois ways de pit lane (17 ways, ordem dos nós = sentido de corrida); medido 6.197 m (-0,3%). Largada: nó OSM 4438410439 'Finish Line' na Pit Straight; a Wikipedia diz que a linha de largada parada fica 143 m mais perto da Hell Corner e que a de chegada é a usada para a volta, então usei a de chegada (precisão ~10 m, posição do nó OSM). Numeração das curvas: NÃO achei mapa oficial numerado. As 23 curvas foram casadas pela geometria (exatamente 23 picos de curvatura, lados batendo com as descrições da Wikipedia: Hell esq, Griffins dir, Cutting par de esquerdas, Quarry dir, Reid Park dir+esq, Sulman Park esq, McPhillamy esq, Skyline dir, Dipper esq afiada, Forrest's Elbow esq, Chase dir-esq-dir, Murray's esq). Âncoras seguras: 1, 2, 18, 20-23 (Forrest's Elbow = 18 também aparece em guia citado na busca). Incertas: 5-17 (Sulman Park como 8-9 e Esses 12-17 podem estar deslocadas em ±1). Editorial: a dica da curva 15 descrevia o The Dipper (esquerda afiada), mas pela geometria o Dipper é a 14 e a 15 é uma direita; movi a dica para 14 e pus '15': null — o merge precisa tratar null como 'remover a chave' (senão a dica antiga continua na 15). A 2 se chamava 'Griffin's Mount (Quarry)'; Quarry é outra curva (5), corrigi para Griffins Bend. Não verificados: 'GT3 passam de 285 km/h' (trivia)."
 }

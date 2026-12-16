@@ -96,7 +96,11 @@ def fetch_bytes(url: str, cache_name: Optional[str] = None) -> bytes:
             return cache_file.read_bytes()
 
     req = urllib.request.Request(
+<<<<<<< Updated upstream
         url, headers={"User-Agent": "SetorRoxo-OSM-CatalogBuilder/1.1 (+https://github.com/antrafa/setor-roxo)"}
+=======
+        url, headers={"User-Agent": "SetorRoxo-OSM-CatalogBuilder/1.1 (contato@setorroxo.local)"}
+>>>>>>> Stashed changes
     )
     for attempt in range(4):
         try:
@@ -205,6 +209,90 @@ def make_project_transform(raw_pts: List[Tuple[float, float]]):
     return transform_point, f"0 0 {int(target_w)} {target_h}", [transform_point(p) for p in raw_pts]
 
 
+def parse_sector_bounds(
+    raw: Any, where: str, errors: Optional[List[str]] = None
+) -> Optional[List[Tuple[float, float]]]:
+    """Valida e normaliza 3 intervalos percentuais crescentes [[s0,e0],[s1,e1],[s2,e2]] em [0, 1]."""
+    if raw is None:
+        return None
+    if not isinstance(raw, list) or len(raw) != 3:
+        if errors is not None:
+            errors.append(f"{where}: sectorBounds deve ter exatamente 3 intervalos [start, end]")
+        return None
+    parsed: List[Tuple[float, float]] = []
+    prev_end = 0.0
+    for idx, pair in enumerate(raw):
+        if not isinstance(pair, (list, tuple)) or len(pair) != 2:
+            if errors is not None:
+                errors.append(f"{where}: sectorBounds[{idx}] inválido")
+            return None
+        s, e = float(pair[0]), float(pair[1])
+        if not (0.0 <= s < e <= 1.0) or s + 1e-6 < prev_end:
+            if errors is not None:
+                errors.append(f"{where}: sectorBounds[{idx}] fora de ordem ou fora de [0, 1]: {pair}")
+            return None
+        parsed.append((s, e))
+        prev_end = e
+    return parsed
+
+
+def parse_straights(
+    raw: Any, where: str, errors: Optional[List[str]] = None
+) -> Optional[List[Dict[str, Any]]]:
+    """Valida retas nomeadas do traçado: [{name, startMarker, endMarker, sector}]."""
+    if not raw:
+        return None
+    if not isinstance(raw, list):
+        if errors is not None:
+            errors.append(f"{where}: straights deve ser uma lista")
+        return None
+    out: List[Dict[str, Any]] = []
+    for idx, item in enumerate(raw):
+        if not isinstance(item, dict):
+            if errors is not None:
+                errors.append(f"{where}: straights[{idx}] deve ser objeto")
+            continue
+        name = str(item.get("name", "")).strip()
+        s = float(item.get("startMarker", -1))
+        e = float(item.get("endMarker", -1))
+        sec = int(item.get("sector", 0) or 0)
+        if not name or not (0.0 <= s < e <= 1.0) or sec not in (1, 2, 3):
+            if errors is not None:
+                errors.append(f"{where}: reta inválida em straights[{idx}]: {item}")
+            continue
+        out.append({
+            "name": name,
+            "startMarker": round(s, 4),
+            "endMarker": round(e, 4),
+            "sector": sec,
+        })
+    return out or None
+
+
+def infer_circuit_status(track_type: str) -> str:
+    low = track_type.lower()
+    if any(k in low for k in ("desativado", "fechado", "histórico", "demolido")):
+        return "historico"
+    if any(k in low for k in ("rua", "temporário")):
+        return "temporario"
+    return "ativo"
+
+
+def infer_circuit_kind(track_type: str) -> str:
+    low = track_type.lower()
+    if "roval" in low:
+        return "Roval"
+    if "oval" in low:
+        return "Oval"
+    if "rua" in low:
+        return "Rua"
+    if "aeródromo" in low:
+        return "Aeródromo"
+    if any(k in low for k in ("semipermanente", "misto", "públicas", "parque")):
+        return "Semipermanente"
+    return "Permanente"
+
+
 def slice_sectors(
     pts: List[Tuple[float, float]],
     sector_bounds: Optional[List[Tuple[float, float]]] = None,
@@ -285,11 +373,21 @@ def severity_from_turn(angle: float) -> int:
     return 4 if deg > 85 else 3 if deg > 55 else 2 if deg > 35 else 1
 
 
-def sector_of(marker: float) -> int:
+def sector_of(
+    marker: float,
+    sector_bounds: Optional[List[Tuple[float, float]]] = None,
+) -> int:
+    if sector_bounds and len(sector_bounds) == 3:
+        return 1 if marker < sector_bounds[0][1] else 2 if marker < sector_bounds[1][1] else 3
     return 1 if marker < 0.333 else 2 if marker < 0.666 else 3
 
 
-def corners_from_anchors(loop: List[Tuple[float, float]], transform, anchors: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+def corners_from_anchors(
+    loop: List[Tuple[float, float]],
+    transform,
+    anchors: List[Dict[str, Any]],
+    sector_bounds: Optional[List[Tuple[float, float]]] = None,
+) -> List[Dict[str, Any]]:
     """Uma curva por âncora oficial, projetada no ponto mais próximo do laço já orientado e girado."""
     n = len(loop)
     angles = turn_angles(loop, max(2, n // 64))
@@ -311,7 +409,9 @@ def corners_from_anchors(loop: List[Tuple[float, float]], transform, anchors: Li
             "y": round(loop[idx][1], 1),
             "marker": marker,
             "direction": direction,
-            **build_corner_tip_from_geometry(num, direction, None, severity_from_turn(angles[idx]), sector_of(marker)),
+            **build_corner_tip_from_geometry(
+                num, direction, None, severity_from_turn(angles[idx]), sector_of(marker, sector_bounds)
+            ),
         })
     return out
 
@@ -382,7 +482,11 @@ def build_corner_tip_from_geometry(
     }
 
 
-def detect_corners_from_points(pts: List[Tuple[float, float]], max_corners: int = 24) -> List[Dict[str, Any]]:
+def detect_corners_from_points(
+    pts: List[Tuple[float, float]],
+    max_corners: int = 24,
+    sector_bounds: Optional[List[Tuple[float, float]]] = None,
+) -> List[Dict[str, Any]]:
     n = len(pts)
     angles = turn_angles(pts, max(2, n // 64))
 
@@ -408,7 +512,9 @@ def detect_corners_from_points(pts: List[Tuple[float, float]], max_corners: int 
     for order, (idx, abs_a, signed_a) in enumerate(selected, start=1):
         marker = round(idx / n, 4)
         direction = "right" if signed_a > 0 else "left"
-        gen = build_corner_tip_from_geometry(order, direction, None, severity_from_turn(abs_a), sector_of(marker))
+        gen = build_corner_tip_from_geometry(
+            order, direction, None, severity_from_turn(abs_a), sector_of(marker, sector_bounds)
+        )
         out.append({
             "id": f"t{order}",
             "number": order,
@@ -423,8 +529,19 @@ def detect_corners_from_points(pts: List[Tuple[float, float]], max_corners: int 
     return out
 
 
-def apply_editorial_corners(corners: List[Dict[str, Any]], ed: Dict[str, Any]) -> List[Dict[str, Any]]:
-    overrides = ed.get("cornersOverride", {})
+def apply_editorial_corners(
+    corners: List[Dict[str, Any]],
+    ed: Dict[str, Any],
+    layout_overrides: Optional[Dict[str, Any]] = None,
+    is_primary: bool = True,
+) -> List[Dict[str, Any]]:
+    if layout_overrides is not None:
+        overrides = layout_overrides
+    elif is_primary:
+        overrides = ed.get("cornersOverride", {})
+    else:
+        overrides = {}
+
     for c in corners:
         ov = overrides.get(str(c["number"])) or overrides.get(c["id"]) or {}
         c.update(ov)
@@ -632,7 +749,13 @@ def detect_oval_corners(pts: List[Tuple[float, float]], banking: str, tip_style:
     return corners
 
 
-def build_extra_osm_layout(spec: Dict[str, Any], facts: Dict[str, Any]) -> Tuple[Dict[str, Any], int, str]:
+def build_extra_osm_layout(
+    spec: Dict[str, Any],
+    facts: Dict[str, Any],
+    ed: Optional[Dict[str, Any]] = None,
+    where: str = "",
+    errors: Optional[List[str]] = None,
+) -> Tuple[Dict[str, Any], int, str]:
     raw_coords = fetch_osm_layout_coords(spec)
     if len(raw_coords) < 10:
         raise RuntimeError(f"Poucos pontos para layout extra {spec['id']}")
@@ -650,9 +773,16 @@ def build_extra_osm_layout(spec: Dict[str, Any], facts: Dict[str, Any]) -> Tuple
     loop = loop[sf_idx:] + loop[:sf_idx]
     closed_loop = loop + [loop[0]]
 
+    sector_bounds = parse_sector_bounds(facts.get("sectorBounds"), where, errors)
+    straights = parse_straights(facts.get("straights"), where, errors)
     svg_path = to_svg_path(closed_loop, close=True)
-    sector_paths = slice_sectors(closed_loop, None)
+    sector_paths = slice_sectors(closed_loop, sector_bounds)
     corners_out = detect_oval_corners(loop, spec["banking"], spec["tip_style"])
+    if sector_bounds:
+        for c in corners_out:
+            c["sector"] = sector_of(c["marker"], sector_bounds)
+    layout_overrides = facts.get("cornersOverride") if "cornersOverride" in facts else None
+    corners_out = apply_editorial_corners(corners_out, ed or {}, layout_overrides=layout_overrides, is_primary=False)
     sf_pt = loop[0]
     sf_next = loop[2]
     angle_deg = round(math.degrees(math.atan2(sf_next[1] - sf_pt[1], sf_next[0] - sf_pt[0])), 1)
@@ -665,6 +795,8 @@ def build_extra_osm_layout(spec: Dict[str, Any], facts: Dict[str, Any]) -> Tuple
         **({"lapRecord": facts["lapRecord"]} if facts.get("lapRecord") else {}),
         "svgPath": svg_path,
         "sectorPaths": list(sector_paths),
+        **({"sectorBounds": [[round(a, 4), round(b, 4)] for a, b in sector_bounds]} if sector_bounds else {}),
+        **({"straights": straights} if straights else {}),
         "viewBox": view_box,
         "startFinish": {
             "x": round(sf_pt[0], 1),
@@ -680,6 +812,7 @@ def build_extra_osm_layout(spec: Dict[str, Any], facts: Dict[str, Any]) -> Tuple
 def build_osm_direct_layout(
     lspec: Dict[str, Any], facts: Dict[str, Any], ed: Dict[str, Any], where: str, errors: List[str],
     raw_coords: Optional[List[Tuple[float, float]]] = None,
+    is_primary: bool = True,
 ) -> Optional[Tuple[Dict[str, Any], int, str]]:
     """Traçado buscado direto do OSM: orientado pelo sentido oficial, girado para a largada real
     e com as curvas nas âncoras oficiais (sem âncoras, detecção automática no laço já orientado).
@@ -704,16 +837,24 @@ def build_osm_direct_layout(
         errors.append(f"{where}: falta startFinish")
     closed_loop = loop + [loop[0]]
 
+    sector_bounds = parse_sector_bounds(facts.get("sectorBounds"), where, errors)
+    straights = parse_straights(facts.get("straights"), where, errors)
+
     anchors = facts.get("cornerAnchors") or []
     for a in anchors:
         dist = distance_to_line_m((float(a["lon"]), float(a["lat"])), raw_coords)
         if dist > ANCHOR_MAX_DIST_M:
             errors.append(f"{where}: âncora da curva {a['number']} a {dist:.0f} m da linha central (> {ANCHOR_MAX_DIST_M:.0f} m)")
     if anchors:
-        corners_out = corners_from_anchors(loop, transform, anchors)
+        corners_out = corners_from_anchors(loop, transform, anchors, sector_bounds=sector_bounds)
     else:
-        corners_out = detect_corners_from_points(loop, max_corners=facts.get("cornersShown", facts.get("corners", 18)))
-    corners_out = apply_editorial_corners(corners_out, ed)
+        corners_out = detect_corners_from_points(
+            loop,
+            max_corners=facts.get("cornersShown", facts.get("corners", 18)),
+            sector_bounds=sector_bounds,
+        )
+    layout_overrides = facts.get("cornersOverride") if "cornersOverride" in facts else None
+    corners_out = apply_editorial_corners(corners_out, ed, layout_overrides=layout_overrides, is_primary=is_primary)
 
     sf_pt, sf_next = loop[0], loop[2]
     layout = {
@@ -723,7 +864,9 @@ def build_osm_direct_layout(
         "direction": facts.get("direction") or geometry_direction(loop),
         **({"lapRecord": facts["lapRecord"]} if facts.get("lapRecord") else {}),
         "svgPath": to_svg_path(closed_loop, close=True),
-        "sectorPaths": list(slice_sectors(closed_loop, None)),
+        "sectorPaths": list(slice_sectors(closed_loop, sector_bounds)),
+        **({"sectorBounds": [[round(a, 4), round(b, 4)] for a, b in sector_bounds]} if sector_bounds else {}),
+        **({"straights": straights} if straights else {}),
         "viewBox": view_box,
         "startFinish": {
             "x": round(sf_pt[0], 1),
@@ -803,19 +946,36 @@ EDITORIAL_REQUIRED = (
 )
 
 
-def append_track(catalog: List[Dict[str, Any]], slug: str, ed: Dict[str, Any], layouts_out: List[Dict[str, Any]], errors: List[str]) -> None:
+def append_track(
+    catalog: List[Dict[str, Any]],
+    slug: str,
+    ed: Dict[str, Any],
+    layouts_out: List[Dict[str, Any]],
+    errors: List[str],
+    facts_by_layout: Optional[Dict[str, Any]] = None,
+) -> None:
     missing = [k for k in EDITORIAL_REQUIRED if k not in ed]
     if missing:
         errors.append(f"{slug}: editorial sem {', '.join(missing)}")
         return
     first_corners = layouts_out[0]["corners"] if layouts_out else []
-    known = {str(c["number"]) for l in layouts_out for c in l["corners"]} | {c["id"] for l in layouts_out for c in l["corners"]}
-    orphans = sorted(k for k in ed.get("cornersOverride", {}) if k not in known)
+    known_primary = {str(c["number"]) for c in first_corners} | {c["id"] for c in first_corners}
+    orphans = sorted(k for k in ed.get("cornersOverride", {}) if k not in known_primary)
     if orphans:
-        errors.append(f"{slug}: cornersOverride aponta para curva que não existe: {', '.join(orphans)}")
+        errors.append(f"{slug}: cornersOverride aponta para curva que não existe no traçado principal: {', '.join(orphans)}")
+    if facts_by_layout:
+        for lay in layouts_out:
+            lay_ov = (facts_by_layout.get(lay["id"]) or {}).get("cornersOverride") or {}
+            known_lay = {str(c["number"]) for c in lay["corners"]} | {c["id"] for c in lay["corners"]}
+            lay_orphans = sorted(k for k in lay_ov if k not in known_lay)
+            if lay_orphans:
+                errors.append(f"{slug}/{lay['id']}: cornersOverride aponta para curva que não existe: {', '.join(lay_orphans)}")
+
     curated = sum(1 for c in first_corners if c["curated"])
     guide_maturity = "verificado" if first_corners and curated * 2 >= len(first_corners) else "base_tecnica"
     lap_record = (layouts_out[0].get("lapRecord") if layouts_out else None) or ed.get("lapRecord")
+    circuit_status = ed.get("circuitStatus") or infer_circuit_status(ed["trackType"])
+    circuit_kind = ed.get("circuitKind") or infer_circuit_kind(ed["trackType"])
 
     catalog.append({
         "slug": slug,
@@ -828,6 +988,9 @@ def append_track(catalog: List[Dict[str, Any]], slug: str, ed: Dict[str, Any], l
         **({"openedYear": ed["openedYear"]} if ed.get("openedYear") else {}),
         **({"elevationM": ed["elevationM"]} if ed.get("elevationM") is not None else {}),
         "trackType": ed["trackType"],
+        "circuitStatus": circuit_status,
+        "circuitKind": circuit_kind,
+        **({"fiaGrade": ed["fiaGrade"]} if ed.get("fiaGrade") else {}),
         "difficulty": ed["difficulty"],
         "guideMaturity": guide_maturity,
         "categories": ed["categories"],
@@ -835,6 +998,7 @@ def append_track(catalog: List[Dict[str, Any]], slug: str, ed: Dict[str, Any], l
         **({"lapRecord": lap_record} if lap_record else {}),
         "summary": ed["summary"],
         "history": ed["history"],
+        **({"historyTimeline": ed["historyTimeline"]} if ed.get("historyTimeline") else {}),
         "trivia": ed["trivia"],
         "technicalProfile": ed["technicalProfile"],
         "classGuides": ed["classGuides"],
@@ -916,7 +1080,8 @@ def main():
         facts_by_layout = track_file.get("layouts", {})
 
         layouts_out = []
-        for lay in item.get("layouts", []):
+        for lay_idx, lay in enumerate(item.get("layouts", [])):
+            is_primary = len(layouts_out) == 0
             center_rel = f"tracks/{slug}/raw/{lay['geometry']['centerline']}"
             if center_rel not in ta_files:
                 continue
@@ -926,12 +1091,12 @@ def main():
             if len(raw_coords) < 6:
                 continue
 
+            where = f"{slug}/{lay['id']}"
             anchored_facts = facts_by_layout.get(lay["id"]) or {}
             if anchored_facts.get("cornerAnchors"):
                 # Pontos de curva do atlas não servem nesta pista: usa largada e âncoras do arquivo da pista.
-                where = f"{slug}/{lay['id']}"
                 lspec = {"id": lay["id"], "name": lay.get("name", "GP"), "source": "OpenStreetMap (ODbL)"}
-                built = build_osm_direct_layout(lspec, anchored_facts, ed, where, errors, raw_coords)
+                built = build_osm_direct_layout(lspec, anchored_facts, ed, where, errors, raw_coords, is_primary=is_primary)
                 if built:
                     layout, measured_len_m, geo_direction = built
                     errors.extend(validate_layout(where, layout, anchored_facts, measured_len_m, geo_direction))
@@ -947,12 +1112,15 @@ def main():
                 print(f"   {slug}/{lay['id']}: mesma geometria de um traçado anterior, descartado")
                 continue
 
-            sector_bounds = None
-            for rl in lay.get("range_layers", []):
-                if rl.get("id") == "timing_sectors" and len(rl.get("items", [])) == 3:
-                    sector_bounds = [(float(s["start"]), float(s["end"])) for s in rl["items"]]
-                    break
+            facts = facts_by_layout.get(lay["id"])
+            sector_bounds = parse_sector_bounds(facts.get("sectorBounds"), where, errors) if facts and facts.get("sectorBounds") is not None else None
+            if sector_bounds is None:
+                for rl in lay.get("range_layers", []):
+                    if rl.get("id") == "timing_sectors" and len(rl.get("items", [])) == 3:
+                        sector_bounds = [(float(s["start"]), float(s["end"])) for s in rl["items"]]
+                        break
             sector_paths = slice_sectors(smooth_pts, sector_bounds)
+            straights = parse_straights(facts.get("straights"), where, errors) if facts else None
 
             sf_pt = smooth_pts[0]
             sf_next = smooth_pts[2]
@@ -978,10 +1146,7 @@ def main():
                     continue
                 cx, cy = transform((float(loc[0]), float(loc[1])))
                 marker = float(c.get("marker", idx / max(1, len(raw_corners))))
-                if sector_bounds:
-                    sec = 1 if marker < sector_bounds[0][1] else 2 if marker < sector_bounds[1][1] else 3
-                else:
-                    sec = 1 if marker < 0.333 else 2 if marker < 0.666 else 3
+                sec = sector_of(marker, sector_bounds)
 
                 direction = c.get("direction", "right")
                 if direction not in ("left", "right", "chicane"):
@@ -1012,13 +1177,12 @@ def main():
                 corners_out.append(corner_obj)
 
             if not corners_out:
-                corners_out = detect_corners_from_points(smooth_pts)
-            corners_out = apply_editorial_corners(corners_out, ed)
+                corners_out = detect_corners_from_points(smooth_pts, sector_bounds=sector_bounds)
+            layout_overrides = facts.get("cornersOverride") if facts and "cornersOverride" in facts else None
+            corners_out = apply_editorial_corners(corners_out, ed, layout_overrides=layout_overrides, is_primary=is_primary)
 
             raw_dir = lay.get("direction", "clockwise")
             direction_norm = "counterclockwise" if raw_dir in ("anticlockwise", "counterclockwise") else "clockwise"
-            facts = facts_by_layout.get(lay["id"])
-            where = f"{slug}/{lay['id']}"
             if facts is None:
                 errors.append(f"{where}: falta layouts.{lay['id']} em scripts/tracks/{slug}.json")
                 facts = {}
@@ -1031,6 +1195,8 @@ def main():
                 **({"lapRecord": facts["lapRecord"]} if facts.get("lapRecord") else {}),
                 "svgPath": svg_path,
                 "sectorPaths": list(sector_paths),
+                **({"sectorBounds": [[round(a, 4), round(b, 4)] for a, b in sector_bounds]} if sector_bounds else {}),
+                **({"straights": straights} if straights else {}),
                 "viewBox": view_box,
                 "startFinish": {
                     "x": round(sf_pt[0], 1),
@@ -1053,12 +1219,26 @@ def main():
             if facts is None:
                 errors.append(f"{where}: falta layouts.{extra_spec['id']} em scripts/tracks/{slug}.json")
                 facts = {}
-            layout, measured_len, geo_dir = build_extra_osm_layout(extra_spec, facts)
+            layout, measured_len, geo_dir = build_extra_osm_layout(extra_spec, facts, ed=ed, where=where, errors=errors)
             if facts:
                 errors.extend(validate_layout(where, layout, facts, measured_len, geo_dir))
             layouts_out.append(layout)
 
-        append_track(catalog, slug, ed, layouts_out, errors)
+        for lspec in track_file.get("extraOsmLayouts", []):
+            where = f"{slug}/{lspec['id']}"
+            facts = facts_by_layout.get(lspec["id"])
+            if facts is None:
+                errors.append(f"{where}: falta layouts.{lspec['id']} em scripts/tracks/{slug}.json")
+                facts = {}
+            built = build_osm_direct_layout(lspec, facts, ed, where, errors, is_primary=False)
+            if not built:
+                continue
+            layout, measured_len, geo_dir = built
+            if facts:
+                errors.extend(validate_layout(where, layout, facts, measured_len, geo_dir))
+            layouts_out.append(layout)
+
+        append_track(catalog, slug, ed, layouts_out, errors, facts_by_layout=facts_by_layout)
 
     print("2/2 Pistas fora do atlas: geometria direto da API OpenStreetMap v0.6, conforme osmLayouts de scripts/tracks/...")
     osm_direct = {s: f for s, f in track_files.items() if f.get("osmLayouts") and s not in seen_slugs}
@@ -1071,20 +1251,20 @@ def main():
         ed = deep_merge(editorial_map.get(slug, {}), track_file.get("editorial", {}))
         facts_by_layout = track_file.get("layouts", {})
         layouts_out = []
-        for lspec in track_file["osmLayouts"]:
+        for lay_idx, lspec in enumerate(track_file["osmLayouts"]):
             where = f"{slug}/{lspec['id']}"
             facts = facts_by_layout.get(lspec["id"])
             if facts is None:
                 errors.append(f"{where}: falta layouts.{lspec['id']} em scripts/tracks/{slug}.json")
                 facts = {}
-            built = build_osm_direct_layout(lspec, facts, ed, where, errors)
+            built = build_osm_direct_layout(lspec, facts, ed, where, errors, is_primary=(lay_idx == 0))
             if not built:
                 continue
             layout, measured_len, geo_dir = built
             if facts:
                 errors.extend(validate_layout(where, layout, facts, measured_len, geo_dir))
             layouts_out.append(layout)
-        append_track(catalog, slug, ed, layouts_out, errors)
+        append_track(catalog, slug, ed, layouts_out, errors, facts_by_layout=facts_by_layout)
 
     priority = [
         "interlagos", "velocitta", "goiania", "cascavel", "taruma", "londrina",

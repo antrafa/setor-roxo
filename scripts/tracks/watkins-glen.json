@@ -7,6 +7,15 @@
     "https://commons.wikimedia.org/wiki/File:Watkins_Glen_International_Long_Circuit_2024.svg",
     "https://www.nascar.com/news-media/2018/08/01/analyzing-each-turn-at-watkins-glen-international/"
   ],
+  "extraOsmLayouts": [
+    {
+      "id": "short",
+      "name": "Short Course (NASCAR)",
+      "kind": "relation",
+      "osm_id": 4872326,
+      "resample": 180
+    }
+  ],
   "layouts": {
     "gp": {
       "lengthM": 5435,
@@ -85,7 +94,207 @@
           "lon": -76.9288352,
           "lat": 42.3374879
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.3
+        ],
+        [
+          0.3,
+          0.765
+        ],
+        [
+          0.765,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Backstretch",
+          "startMarker": 0.235,
+          "endMarker": 0.41,
+          "sector": 1
+        },
+        {
+          "name": "Frontstretch (Reta dos Boxes)",
+          "startMarker": 0.935,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
+    },
+    "short": {
+      "name": "Short Course (NASCAR)",
+      "lengthM": 3943,
+      "corners": 9,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "1:09.100",
+        "driver": "Marcos Ambrose",
+        "car": "Ford Fusion (NASCAR)",
+        "year": 2014
+      },
+      "startFinish": [
+        -76.9288512,
+        42.3409778
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "The 90",
+          "lon": -76.9284082,
+          "lat": 42.3441851
+        },
+        {
+          "number": 2,
+          "name": "The Esses",
+          "lon": -76.9244417,
+          "lat": 42.343658
+        },
+        {
+          "number": 3,
+          "name": "The Esses",
+          "lon": -76.9232757,
+          "lat": 42.3414968
+        },
+        {
+          "number": 4,
+          "name": "The Esses",
+          "lon": -76.9211538,
+          "lat": 42.3397228
+        },
+        {
+          "number": 5,
+          "name": "Inner Loop (Bus Stop)",
+          "lon": -76.9208345,
+          "lat": 42.3327687
+        },
+        {
+          "number": 6,
+          "name": "Outer Loop (Carousel)",
+          "lon": -76.921177,
+          "lat": 42.3302894
+        },
+        {
+          "number": 7,
+          "name": "The Chute (Turn 6)",
+          "lon": -76.9230588,
+          "lat": 42.3307346
+        },
+        {
+          "number": 8,
+          "name": "Turn 10",
+          "lon": -76.9252857,
+          "lat": 42.3370217
+        },
+        {
+          "number": 9,
+          "name": "Turn 11",
+          "lon": -76.9288352,
+          "lat": 42.3374879
+        }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.35
+        ],
+        [
+          0.35,
+          0.68
+        ],
+        [
+          0.68,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Backstretch",
+          "startMarker": 0.32,
+          "endMarker": 0.50,
+          "sector": 2
+        },
+        {
+          "name": "Frontstretch",
+          "startMarker": 0.91,
+          "endMarker": 1.0,
+          "sector": 3
+        }
+      ],
+      "cornersOverride": {
+        "1": {
+          "name": "The 90 (Turn 1)",
+          "isPriority": true,
+          "gearGt3": "2ª–3ª",
+          "gearF1": "3ª–4ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Placa de 300 pés no fim da Frontstretch.",
+          "kerbAdvice": "Aproveite a área asfaltada externa dentro dos limites.",
+          "drivingTip": "Curva de 90° que abre toda a subida de pé embaixo dos Esses.",
+          "trap": "Frear tarde e perder a tração de saída destrói toda a subida."
+        },
+        "2": {
+          "name": "The Esses (Entrada)",
+          "isPriority": true,
+          "gearGt3": "5ª–6ª",
+          "gearF1": "7ª–8ª",
+          "apexType": "Pé embaixo",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Pé embaixo entre os guard-rails azuis.",
+          "kerbAdvice": "Tangencie a zebra direita com suavidade.",
+          "drivingTip": "Subida de alta velocidade onde o ritmo define a Backstretch.",
+          "trap": "Tocar o muro ou aliviar sem necessidade tira velocidade na reta."
+        },
+        "5": {
+          "name": "Inner Loop (Bus Stop)",
+          "isPriority": true,
+          "gearGt3": "3ª",
+          "gearF1": "4ª–5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Placa de 300 pés no fim da Backstretch.",
+          "kerbAdvice": "Ataque as zebras baixas com controle sem jogar o carro no guard-rail.",
+          "drivingTip": "Chicane icônica da NASCAR: freada fortíssima seguida de mudança rápida.",
+          "trap": "Pular alto nas zebras internas faz perder o carro contra a barreira externa."
+        },
+        "6": {
+          "name": "Outer Loop (Carousel)",
+          "gearGt3": "3ª–4ª",
+          "gearF1": "5ª",
+          "apexType": "Duplo",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Toque leve após sair do Inner Loop.",
+          "kerbAdvice": "Apoie no banking natural da pista.",
+          "drivingTip": "No Short Course, você desvia direto à direita para o atalho da T7.",
+          "trap": "Espalhar na saída antes de apontar para o Short Chute."
+        },
+        "7": {
+          "name": "The Chute (Turn 6)",
+          "gearGt3": "3ª",
+          "gearF1": "4ª–5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Freada curta na saída do Carousel.",
+          "kerbAdvice": "Zebra interna direita baixa.",
+          "drivingTip": "Ligação direta que elimina o Boot e devolve à reta curta antes da T10.",
+          "trap": "Acelerar cedo demais empurra contra o guard-rail à esquerda."
+        },
+        "9": {
+          "name": "Turn 11",
+          "isPriority": true,
+          "gearGt3": "4ª",
+          "gearF1": "5ª–6ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Leve redução antes da última direita.",
+          "kerbAdvice": "Cuidado com o muro azul à esquerda na saída.",
+          "drivingTip": "Define a velocidade máxima por toda a reta dos boxes.",
+          "trap": "Sair largo na área azul ou tocar forte na zebra de saída."
+        }
+      }
     }
   },
   "editorial": {
@@ -114,7 +323,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Placa de 300 pés",
         "kerbAdvice": "Aproveite a área asfaltada externa dentro dos limites permitidos pela categoria.",
-        "drivingTip": "Curva de 90° à direita que abre a subida dos Esses; tração na saída é ouro."
+        "drivingTip": "Curva de 90° à direita que abre a subida dos Esses; tração na saída é ouro.",
+        "isPriority": true,
+        "trap": "Frear tarde e perder o apex destrói o embalo por toda a subida dos Esses."
       },
       "2": {
         "name": "The Esses (T2–T4)",
@@ -124,7 +335,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Pé embaixo subindo entre os guard-rails azuis",
         "kerbAdvice": "Mantenha linha curta sem movimentos bruscos.",
-        "drivingTip": "Aproxime-se colado à zebra direita para entrar alinhado na Backstretch."
+        "drivingTip": "Aproxime-se colado à zebra direita para entrar alinhado na Backstretch.",
+        "isPriority": true,
+        "trap": "Tocar o guard-rail externo na subida rápida ou aliviar o acelerador sem necessidade."
       },
       "4": null,
       "5": {
@@ -135,7 +348,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Toque leve entrando na longa curva à direita",
         "kerbAdvice": "Use o banking natural no meio da curva.",
-        "drivingTip": "Segure o carro no meio até enxergar a saída em descida para o Boot."
+        "drivingTip": "Segure o carro no meio até enxergar a saída em descida para o Boot.",
+        "isPriority": true,
+        "trap": "Sair largo na área asfaltada azul ou perder velocidade mínima no Carousel."
       },
       "7": {
         "name": "The Toe (T7)",
@@ -145,7 +360,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "No fundo da forte descida do Boot",
         "kerbAdvice": "Morda o apex direito e use o banking natural.",
-        "drivingTip": "Hairpin inclinada que embala morro acima para The Heel."
+        "drivingTip": "Hairpin inclinada que embala morro acima para The Heel.",
+        "isPriority": true,
+        "trap": "Subesterçar no hairpin inclinado e perder a subida para o Heel."
       },
       "11": {
         "name": "Turn 11",
@@ -155,9 +372,87 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Leve redução antes de apontar à direita para a reta",
         "kerbAdvice": "Cuidado extremo com o guard-rail azul na saída à esquerda.",
-        "drivingTip": "Define a velocidade de toda a reta principal."
+        "drivingTip": "Define a velocidade de toda a reta principal.",
+        "isPriority": true,
+        "trap": "Sair largo na área de escape azul ou tocar a zebra alta na saída para a reta."
+      },
+      "3": {
+        "name": "The Esses (Esquerda)",
+        "gearGt3": "5ª",
+        "gearF1": "7ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Pé embaixo em subida com apoio lateral forte.",
+        "kerbAdvice": "Roce a zebra interna esquerda mantendo o volante progressivo.",
+        "drivingTip": "Perna intermediária dos Esses: olhe longe para a T4 para manter a trajetória fluida.",
+        "trap": "Correção brusca no meio da subida joga a traseira para o muro externo."
+      },
+      "6": {
+        "name": "The Chute (Curva 6)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem breve na descida após a Outer Loop.",
+        "kerbAdvice": "Mantenha o carro firme à esquerda sem espalhar na brita.",
+        "drivingTip": "Entrada rápida do Boot; prepare o ângulo para a freada pesada do Toe.",
+        "trap": "Frear tarde na descida compromete a entrada de The Toe (T7)."
+      },
+      "8": {
+        "name": "The Heel (Curva 8)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada em subida antes da direita longa.",
+        "kerbAdvice": "Aproveite o banking interno direito e deixe abrir na saída.",
+        "drivingTip": "Curva em subida com boa inclinação; acelere cedo rumo à T9.",
+        "trap": "Entrar fechado demais fecha a saída na subida."
+      },
+      "9": {
+        "name": "Curva 9",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 100 m antes da esquerda de 90°.",
+        "kerbAdvice": "Use a zebra esquerda e evite a área azul na saída à direita.",
+        "drivingTip": "Curva à esquerda que reconecta o Boot ao traçado curto.",
+        "trap": "Sair muito largo leva direto para a faixa de penalidade externa."
+      },
+      "10": {
+        "name": "Curva 10",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque curto ou alívio leve na entrada da esquerda.",
+        "kerbAdvice": "Tangencie a zebra esquerda deixando o carro fluir até a direita.",
+        "drivingTip": "Curva rápida à esquerda que prepara a curva final T11.",
+        "trap": "Não voltar para o lado esquerdo a tempo fecha o ângulo da Curva 11."
       }
-    }
+    },
+    "fiaGrade": "FIA Grade 2",
+    "historyTimeline": [
+      {
+        "year": "1956",
+        "title": "Abertura do circuito permanente",
+        "description": "Substituiu o antigo traçado de rua de Watkins Glen nas colinas do estado de Nova York.",
+        "lengthChange": "3,700 km"
+      },
+      {
+        "year": "1971",
+        "title": "Extensão The Boot",
+        "description": "Adição do trecho técnico do 'Boot' e alargamento da pista para receber a Fórmula 1 e endurance.",
+        "lengthChange": "5,435 km"
+      },
+      {
+        "year": "1992",
+        "title": "Inner Loop (Bus Stop)",
+        "description": "Chicane rápida inserida na Backstretch antes da Outer Loop para reduzir velocidade.",
+        "lengthChange": "5,435 km"
+      }
+    ]
   },
   "notes": "Comprimento: a pista e a IMSA anunciam '3,4 milhas' arredondado; a página da pista dá 3,377 mi (5.435 m), igual ao track-atlas; a Wikipedia diz 3,45 mi (5.552 m). Mantive 5.435. Recorde: Blomqvist 1:29.593 (2023) → Bourdais 1:23.9166 na IndyCar em 2017 (Wikipedia, arredondado para 1:23.917). Corrigido: o GT World Challenge America não corre lá desde 2022 (volta prevista para 2027) e os Esses são T2–T3 (a T4 é o Inner Loop). Reparo das curvas (dez/2026): a numeração do atlas estava errada de T2 a T4. Oficial (mapa da Wikipedia de 2024 e guia da NASCAR): Esses = T2, T3 e T4 (direita, esquerda, direita); o Inner Loop (Bus Stop) não é numerado; T5 = Outer Loop. O atlas pulava a primeira direita dos Esses, chamava a esquerda de T2 e o Inner Loop de T4 (a nota anterior 'a T4 é o Inner Loop' estava errada). A dica curada do Inner Loop (chave 4) foi removida, porque essa chicane não tem número; a da chave 2 passou a se chamar 'The Esses (T2–T4)'. Largada = ponto start_finish do atlas, ~10 m da bandeira do mapa (o OSM não tem nó de largada)."
 }

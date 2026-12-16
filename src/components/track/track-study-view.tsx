@@ -286,6 +286,21 @@ export function TrackStudyView({
               </span>
               <span>·</span>
               <span>{track.trackType}</span>
+              {track.fiaGrade && (
+                <span className="rounded border border-[var(--border)] bg-[var(--surface-elevated)] px-1.5 py-0.5 font-mono-telemetry text-[10px] font-semibold text-[var(--text)]">
+                  {track.fiaGrade}
+                </span>
+              )}
+              {track.circuitStatus === "historico" && (
+                <span className="rounded border border-amber-500/40 bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-300">
+                  Histórico / Desativado
+                </span>
+              )}
+              {track.circuitStatus === "temporario" && (
+                <span className="rounded border border-sky-500/40 bg-sky-500/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-sky-700 dark:text-sky-300">
+                  Circuito Temporário
+                </span>
+              )}
               {track.openedYear && (
                 <>
                   <span>·</span>
@@ -641,7 +656,37 @@ export function TrackStudyView({
                   História do Autódromo
                 </CardTitle>
               </CardHeader>
-              <CardContent className="space-y-3 text-sm leading-relaxed text-[var(--text)]">
+              <CardContent className="space-y-4 text-sm leading-relaxed text-[var(--text)]">
+                {track.historyTimeline && track.historyTimeline.length > 0 && (
+                  <div className="rounded-md border border-[var(--border)] bg-[var(--bg)]/50 p-3.5">
+                    <div className="mb-3 text-[11px] font-semibold uppercase tracking-wider text-[var(--accent)]">
+                      Evolução do Traçado
+                    </div>
+                    <ol className="relative space-y-3 border-l border-[var(--border)] pl-4">
+                      {track.historyTimeline.map((m, idx) => (
+                        <li key={idx} className="relative">
+                          <span className="absolute -left-[21px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-[var(--surface)] bg-[var(--accent)]" />
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="font-mono-telemetry text-xs font-bold text-[var(--accent)]">
+                              {m.year}
+                            </span>
+                            <span className="text-xs font-semibold text-[var(--text)]">
+                              {m.title}
+                            </span>
+                            {m.lengthChange && (
+                              <span className="rounded border border-[var(--border)] bg-[var(--surface)] px-1.5 py-0.5 font-mono-telemetry text-[10px] text-[var(--muted)]">
+                                {m.lengthChange}
+                              </span>
+                            )}
+                          </div>
+                          <p className="mt-0.5 text-xs leading-relaxed text-[var(--muted)]">
+                            {m.description}
+                          </p>
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
+                )}
                 {track.history.map((p, idx) => (
                   <p key={idx}>{p}</p>
                 ))}

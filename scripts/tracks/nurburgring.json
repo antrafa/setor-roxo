@@ -137,7 +137,158 @@
           "lon": 6.949873,
           "lat": 50.33753
         }
-      ]
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.38
+        ],
+        [
+          0.38,
+          0.69
+        ],
+        [
+          0.69,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Descida para Goodyear-Kehre",
+          "startMarker": 0.32,
+          "endMarker": 0.42,
+          "sector": 2
+        },
+        {
+          "name": "Reta antes da Veedol",
+          "startMarker": 0.75,
+          "endMarker": 0.835,
+          "sector": 3
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.91,
+          "endMarker": 1.0,
+          "sector": 3
+        }
+      ],
+      "cornersOverride": {
+        "1": {
+          "name": "RAVENOL-S (T1)",
+          "isPriority": true,
+          "gearGt3": "1ª–2ª",
+          "gearF1": "2ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Placa de 100 m (F1 ~85 m) com leve descida na entrada.",
+          "kerbAdvice": "Abrace a zebra interna à direita evitando espalhar na saída da T1.",
+          "drivingTip": "Principal ponto de ultrapassagem do GP; atrase o apex para entrar alinhado na T2.",
+          "trap": "Travar a dianteira na descida ou abrir demais na saída compromete toda a AMG-Arena."
+        },
+        "2": {
+          "name": "Curva 2 (Entrada Arena)",
+          "gearGt3": "2ª",
+          "gearF1": "3ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Toque leve após a T1 para girar para a esquerda.",
+          "kerbAdvice": "Zebra plana à esquerda ajuda a rotacionar o carro.",
+          "drivingTip": "Mantenha a linha fechada à esquerda para abrir a entrada do grampo da AMG-Arena.",
+          "trap": "Entrar rápido na T2 deixa o carro preso por fora para a T3."
+        },
+        "3": {
+          "name": "AMG-Arena",
+          "gearGt3": "1ª–2ª",
+          "gearF1": "2ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Curta frenagem após a T2.",
+          "kerbAdvice": "Evite a zebra externa na saída.",
+          "drivingTip": "Grampo travado da Arena; tenha paciência antes de pisar fundo para a sequência T4–T6.",
+          "trap": "Acelerar cedo demais destraciona a traseira e atrasa toda a subida seguinte."
+        },
+        "7": {
+          "name": "PAGID Racing Kurve",
+          "gearGt3": "3ª–4ª",
+          "gearF1": "5ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Leve toque de freio na entrada da descida.",
+          "kerbAdvice": "Use a zebra interna à direita para ajudar na direção.",
+          "drivingTip": "Curva rápida que inicia a forte descida rumo à Goodyear-Kehre.",
+          "trap": "Saída larga aqui compromete o posicionamento de frenagem para a T8."
+        },
+        "8": {
+          "name": "Goodyear-Kehre (Dunlop)",
+          "isPriority": true,
+          "gearGt3": "1ª–2ª",
+          "gearF1": "2ª–3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Placa de 100 m em forte descida no fim da reta.",
+          "kerbAdvice": "Abrace o apex direito inclinado; use a pista toda na saída.",
+          "drivingTip": "Hairpin largo com inclinação favorável; tração limpa aqui embala até o Schumacher-S.",
+          "trap": "Frear tarde na descida faz o carro espalhar longe do apex e perder tração na subida."
+        },
+        "9": {
+          "name": "Michael-Schumacher-S",
+          "isPriority": true,
+          "gearGt3": "4ª–5ª",
+          "gearF1": "6ª–7ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Leve alívio ou pé embaixo dependendo do carro e pneu.",
+          "kerbAdvice": "Roce as zebras internas de esquerda e direita sem montar os limitadores.",
+          "drivingTip": "S de alta velocidade em subida; sacrifique ligeiramente a esquerda para entrar reto na direita.",
+          "trap": "Sair da pista na troca de direção dá punição imediata de off-track."
+        },
+        "11": {
+          "name": "Xiaomi Kurve (Adventsbogen)",
+          "gearGt3": "3ª",
+          "gearF1": "4ª–5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Placa de 75 m antes da curva à esquerda.",
+          "kerbAdvice": "Use a zebra interna esquerda com suavidade.",
+          "drivingTip": "Curva de média velocidade que exige controle de subesterço na entrada.",
+          "trap": "Entrar rápido demais empurra o carro para fora e compromete a entrada da T12."
+        },
+        "12": {
+          "name": "BILSTEIN-Kurve",
+          "gearGt3": "3ª–4ª",
+          "gearF1": "5ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Toque curto ou redução de uma marcha.",
+          "kerbAdvice": "Abrace a zebra à direita e solte o carro até a zebra externa na saída.",
+          "drivingTip": "Prepare boa tração para o trecho rápido que sobe até a Veedol-Schikane.",
+          "trap": "Perder embalo aqui custa tempo em toda a reta traseira."
+        },
+        "14": {
+          "name": "Veedol-Schikane (NGK)",
+          "isPriority": true,
+          "gearGt3": "2ª",
+          "gearF1": "3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Placa de 100 m após a reta traseira.",
+          "kerbAdvice": "Evite cortar alto demais na primeira perna esquerda; a saída à direita aceita zebra.",
+          "drivingTip": "Chicane rápida de frenagem pesada antes da última curva.",
+          "trap": "Subir nos limitadores altos lança o carro no ar e estraga a freada da última curva."
+        },
+        "16": {
+          "name": "Hyundai N Kurve (Coca-Cola)",
+          "isPriority": true,
+          "gearGt3": "3ª",
+          "gearF1": "4ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Frenagem breve logo ao sair da Veedol-Schikane.",
+          "kerbAdvice": "Use toda a largura à esquerda na saída rumo à reta dos boxes.",
+          "drivingTip": "Última curva do traçado: tração limpa e aceleração antecipada definem a reta principal.",
+          "trap": "Acelerar cedo demais provoca saída de frente e limite de pista à esquerda."
+        }
+      }
     },
     "nordschleife": {
       "name": "Nordschleife (20,832 km)",
@@ -349,7 +500,225 @@
           "lon": 6.953243,
           "lat": 50.338145
         }
-      ]
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.31
+        ],
+        [
+          0.31,
+          0.67
+        ],
+        [
+          0.67,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Döttinger Höhe",
+          "startMarker": 0.855,
+          "endMarker": 0.95,
+          "sector": 3
+        }
+      ],
+      "cornersOverride": {
+        "1": {
+          "name": "Sabine-Schmitz-Kurve",
+          "gearGt3": "3ª–4ª",
+          "gearF1": "5ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Logo após a saída da linha da T13.",
+          "kerbAdvice": "Mantenha a trajetória fluida à esquerda.",
+          "drivingTip": "Primeira tomada em direção ao setor de Hatzenbach.",
+          "trap": "Entrar afobado gera saída larga antes da sequência travada."
+        },
+        "2": {
+          "name": "Hatzenbach",
+          "gearGt3": "3ª",
+          "gearF1": "4ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Toques curtos entre as mudanças de direção.",
+          "kerbAdvice": "Evite zebras altas que desestabilizam o chassi.",
+          "drivingTip": "Sequência técnica direita-esquerda-direita onde fluidez vale mais que freada tardia.",
+          "trap": "Forçar demais a entrada quebra o ritmo de todo o complexo."
+        },
+        "5": {
+          "name": "Flugplatz",
+          "isPriority": true,
+          "gearGt3": "4ª–5ª",
+          "gearF1": "6ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Leve toque de freio antes da crista dupla cega.",
+          "kerbAdvice": "Fique longe da zebra interna à direita para não descolar ainda mais.",
+          "drivingTip": "Curva dupla à direita após o salto; o carro fica leve no topo antes da reta de Schwedenkreuz.",
+          "trap": "Frear ou virar forte durante o salto lança o carro direto para o guard-rail."
+        },
+        "6": {
+          "name": "Schwedenkreuz",
+          "gearGt3": "5ª",
+          "gearF1": "7ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Alívio ou leve toque após a crista em alta velocidade.",
+          "kerbAdvice": "Não suba na zebra interna esquerda.",
+          "drivingTip": "Curva esquerda de altíssima velocidade que precede a freada pesada de Aremberg.",
+          "trap": "O vento lateral e a crista tiram carga dianteira; alinhar o carro antes de Aremberg é obrigatório."
+        },
+        "7": {
+          "name": "Aremberg",
+          "isPriority": true,
+          "gearGt3": "2ª–3ª",
+          "gearF1": "3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Frenagem forte em linha reta antes do início da curva à direita.",
+          "kerbAdvice": "Zebra interna direita baixa aceita toque limpo.",
+          "drivingTip": "Ponto de grande desaceleração que abre a descida vertiginosa de Fuchsröhre.",
+          "trap": "Frear ainda com direção virada de Schwedenkreuz causa rodada imediata."
+        },
+        "8": {
+          "name": "Fuchsröhre",
+          "gearGt3": "5ª–6ª",
+          "gearF1": "7ª–8ª",
+          "apexType": "Pé embaixo",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Pé embaixo na compressão máxima da pista.",
+          "kerbAdvice": "Mantenha o carro no centro-esquerda evitando zebras.",
+          "drivingTip": "Fundo do vale onde a suspensão comprime forte antes de subir para Adenauer Forst.",
+          "trap": "Qualquer toque na grama lateral em alta velocidade resulta em acidente forte."
+        },
+        "9": {
+          "name": "Adenauer Forst",
+          "isPriority": true,
+          "gearGt3": "2ª",
+          "gearF1": "3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Frenagem forte cega na subida logo após a saída da compressão.",
+          "kerbAdvice": "Respeite a zebra esquerda da chicane para não quicar na direção do muro.",
+          "drivingTip": "Chicane cega esquerda-direita no topo da subida.",
+          "trap": "Passar reto sobre a crista é um dos erros mais clássicos do Inferno Verde."
+        },
+        "13": {
+          "name": "Breidscheid",
+          "gearGt3": "2ª",
+          "gearF1": "3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Frenagem em descida antes da ponte baixa.",
+          "kerbAdvice": "Evite a zebra alta da esquerda.",
+          "drivingTip": "Ponto mais baixo de toda a Nordschleife antes da longa subida para Bergwerk.",
+          "trap": "Saída fraca em Ex-Mühle custa segundos na subida íngreme até Bergwerk."
+        },
+        "16": {
+          "name": "Bergwerk",
+          "isPriority": true,
+          "gearGt3": "2ª–3ª",
+          "gearF1": "3ª–4ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Logo após a leve dobra à esquerda de Lauda-Links.",
+          "kerbAdvice": "Use toda a pista na saída para embalar na longa subida de Kesselchen.",
+          "drivingTip": "Curva à direita com inclinação favorável que abre o trecho mais longo de pé embaixo na subida.",
+          "trap": "Sair largo na saída tira potência durante todo o aclive de Kesselchen."
+        },
+        "20": {
+          "name": "Caracciola-Karussell",
+          "isPriority": true,
+          "gearGt3": "2ª",
+          "gearF1": "2ª–3ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Frenagem antes da entrada na canaleta de placas de concreto.",
+          "kerbAdvice": "Encaixe os pneus internos na canaleta inclinada e saia suave no fim do concreto.",
+          "drivingTip": "Mergulhe no banking de concreto para girar o carro rápido e sair embalado para Hohe Acht.",
+          "trap": "Bater o assoalho se a suspensão estiver baixa demais ou sair da canaleta cedo."
+        },
+        "24": {
+          "name": "Brünnchen",
+          "gearGt3": "3ª",
+          "gearF1": "4ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Frenagem moderada na entrada da direita.",
+          "kerbAdvice": "Atenção ao desnível da segunda direita em descida.",
+          "drivingTip": "Curva dupla à direita; a segunda perna fecha e exige paciência no acelerador.",
+          "trap": "Subir forte na zebra interna ou acelerar cedo joga no guard-rail externo clássico."
+        },
+        "25": {
+          "name": "Pflanzgarten",
+          "isPriority": true,
+          "gearGt3": "3ª–4ª",
+          "gearF1": "5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Freada curta com o carro reto antes do salto duplo.",
+          "kerbAdvice": "Deixe o carro alinhado antes de decolar.",
+          "drivingTip": "Sequência veloz com saltos sobre cristas cegas.",
+          "trap": "Estar com volante esterçado no momento da aterrissagem."
+        },
+        "26": {
+          "name": "Stefan-Bellof-S",
+          "gearGt3": "4ª–5ª",
+          "gearF1": "6ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Pé embaixo ou leve alívio dependendo do carro.",
+          "kerbAdvice": "Use apenas o mínimo de zebra interna.",
+          "drivingTip": "S de altíssima velocidade descendo rumo a Schwalbenschwanz.",
+          "trap": "Perder a traseira na mudança de apoio rápida entre as barreiras próximas."
+        },
+        "28": {
+          "name": "Kleines Karussell",
+          "gearGt3": "2ª–3ª",
+          "gearF1": "3ª–4ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Frenagem leve antes de mergulhar na canaleta curta.",
+          "kerbAdvice": "Aproveite a inclinação interna de concreto.",
+          "drivingTip": "Versão menor e mais rápida do Karussell antes de Galgenkopf.",
+          "trap": "Sair lento demais compromete a preparação para a reta principal."
+        },
+        "29": {
+          "name": "Galgenkopf",
+          "isPriority": true,
+          "gearGt3": "3ª–4ª",
+          "gearF1": "5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Toque breve de freio na entrada da dupla direita.",
+          "kerbAdvice": "Use toda a largura à esquerda na saída para os 2 km da Döttinger Höhe.",
+          "drivingTip": "Curva mais importante da Nordschleife: ela define sua velocidade máxima em toda a Döttinger Höhe.",
+          "trap": "Subesterçar e tirar o pé na saída custa vários segundos na reta final."
+        },
+        "30": {
+          "name": "Döttinger Höhe",
+          "gearGt3": "6ª",
+          "gearF1": "8ª",
+          "apexType": "Pé embaixo",
+          "dangerLevel": "Baixo",
+          "brakingPoint": "Pé embaixo absoluto por mais de 2 km.",
+          "kerbAdvice": "Mantenha linha reta e aproveite o vácuo.",
+          "drivingTip": "Reta gigante onde carros perdem tempo se erraram Galgenkopf; prepare a freada sob a ponte Bilstein.",
+          "trap": "Desconcentrar no fim da reta e errar a entrada de Antoniusbuche."
+        },
+        "32": {
+          "name": "Tiergarten / Hohenrain",
+          "gearGt3": "2ª–3ª",
+          "gearF1": "3ª–4ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Frenagem forte após o mergulho em alta de Antoniusbuche.",
+          "kerbAdvice": "Respeite as zebras da chicane Hohenrain para manter tração na saída.",
+          "drivingTip": "Chicane final que devolve o carro à reta da T13.",
+          "trap": "Frear tarde depois de 280+ km/h na Döttinger Höhe."
+        }
+      }
     }
   },
   "editorial": {

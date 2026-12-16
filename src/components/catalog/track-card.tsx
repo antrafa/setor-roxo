@@ -122,6 +122,11 @@ export function TrackCard({
                 {track.layouts.length} traçados
               </span>
             )}
+            {track.circuitStatus === "historico" && (
+              <span className="absolute top-1.5 left-1.5 rounded border border-amber-500/40 bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-amber-700 dark:text-amber-300">
+                Histórico
+              </span>
+            )}
           </div>
 
           {/* Telemetria rápida */}
@@ -161,8 +166,15 @@ export function TrackCard({
               </div>
             </div>
           </div>
-          <div className="mt-2 text-[11px] text-[var(--muted)]">
-            {curatedCount} de {layout.corners.length} curvas com dica curada
+          <div className="mt-2 flex items-center justify-between gap-2 text-[11px] text-[var(--muted)]">
+            <span>
+              {curatedCount} de {layout.corners.length} curvas com dica curada
+            </span>
+            {track.fiaGrade && (
+              <span className="font-mono-telemetry text-[10px] font-medium text-[var(--muted)]">
+                {track.fiaGrade}
+              </span>
+            )}
           </div>
         </div>
 

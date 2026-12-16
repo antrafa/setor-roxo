@@ -1,9 +1,11 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import {
   AlertCircle,
   AlertTriangle,
+  ArrowRight,
   BookmarkCheck,
   Check,
   ChevronLeft,
@@ -16,6 +18,7 @@ import {
   Info,
   MessageSquarePlus,
   Save,
+  Star,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -208,14 +211,29 @@ export function CornerGuide({
               type="button"
               onClick={() => onSelectCorner(c)}
               className={cn(
-                "shrink-0 rounded px-2 py-1 font-mono-telemetry text-[11px] font-semibold transition-colors cursor-pointer",
+                "inline-flex shrink-0 items-center gap-1 rounded px-2 py-1 font-mono-telemetry text-[11px] font-semibold transition-colors cursor-pointer",
                 active
+<<<<<<< Updated upstream
                   ? "bg-[var(--accent)] text-[var(--accent-foreground)]"
                   : "bg-[var(--surface-elevated)] text-[var(--muted)] hover:text-[var(--text)]"
+=======
+                  ? "bg-[var(--accent)] text-slate-950"
+                  : c.isPriority
+                    ? "border border-[var(--accent)]/40 bg-[var(--surface-elevated)] text-[var(--text)] hover:border-[var(--accent)]"
+                    : "bg-[var(--surface-elevated)] text-[var(--muted)] hover:text-[var(--text)]"
+>>>>>>> Stashed changes
               )}
-              title={c.name}
+              title={c.isPriority ? `${c.name} (Curva-chave)` : c.name}
             >
               {c.code}
+              {c.isPriority && (
+                <Star
+                  className={cn(
+                    "h-2.5 w-2.5 fill-current",
+                    active ? "text-slate-950" : "text-[var(--accent)]"
+                  )}
+                />
+              )}
             </button>
           );
         })}
@@ -236,12 +254,16 @@ export function CornerGuide({
       <div className="space-y-4 p-4">
         <div className="flex flex-wrap items-start justify-between gap-2">
           <div>
-            <div className="flex items-center gap-2 text-xs text-[var(--muted)]">
+            <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--muted)]">
               <span className="font-mono-telemetry font-bold text-[var(--accent)]">
                 CURVA {selectedCorner.code}
               </span>
               <span>·</span>
               <span>Setor {selectedCorner.sector}</span>
+              <span>·</span>
+              <span className="font-mono-telemetry">
+                {Math.round(selectedCorner.marker * 100)}% da volta
+              </span>
               <span>·</span>
               <span>{dirText}</span>
               {selectedCorner.radiusM && (
@@ -253,9 +275,17 @@ export function CornerGuide({
                 </>
               )}
             </div>
-            <h3 className="font-display text-lg font-bold tracking-tight mt-0.5">
-              {selectedCorner.name}
-            </h3>
+            <div className="mt-0.5 flex flex-wrap items-center gap-2">
+              <h3 className="font-display text-lg font-bold tracking-tight">
+                {selectedCorner.name}
+              </h3>
+              {selectedCorner.isPriority && (
+                <span className="inline-flex items-center gap-1 rounded border border-[var(--accent)]/40 bg-[var(--accent-soft)] px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[var(--accent)]">
+                  <Star className="h-2.5 w-2.5 fill-current" />
+                  Curva-chave
+                </span>
+              )}
+            </div>
             {selectedCorner.officialName &&
               selectedCorner.officialName !== selectedCorner.name && (
                 <p className="text-xs text-[var(--muted)]">
@@ -342,6 +372,36 @@ export function CornerGuide({
             </div>
             <p className="text-[var(--text)]">{selectedCorner.drivingTip}</p>
           </div>
+
+          {selectedCorner.trap && (
+            <div className="rounded-md border border-rose-500/30 bg-rose-500/10 p-3">
+              <div className="mb-1 flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-rose-600 dark:text-rose-400">
+                <AlertTriangle className="h-3 w-3" />
+                Armadilha Comum
+              </div>
+              <p className="text-[var(--text)]">{selectedCorner.trap}</p>
+            </div>
+          )}
+
+          {(() => {
+            const corpus = `${selectedCorner.brakingPoint} ${selectedCorner.drivingTip} ${selectedCorner.trap ?? ""}`.toLowerCase();
+            const guide = corpus.includes("trail braking")
+              ? { id: "trail-braking", label: "Guia de Trail Braking" }
+              : /subester|understeer|sobrester|oversteer|sair de frente|traseira/.test(corpus)
+                ? { id: "subesterco-sobresterco", label: "Subesterço vs. Sobresterço" }
+                : { id: "linha-ideal", label: "Fundamentos de Linha Ideal" };
+            return (
+              <div className="flex justify-end">
+                <Link
+                  href={`/tecnica?guia=${guide.id}`}
+                  className="inline-flex items-center gap-1 text-[11px] font-medium text-[var(--accent)] hover:underline"
+                >
+                  {guide.label}
+                  <ArrowRight className="h-3 w-3" />
+                </Link>
+              </div>
+            );
+          })()}
         </div>
 
         {/* Botão / painel de sugestão da comunidade */}

@@ -79,6 +79,34 @@
           "lon": -121.7545023,
           "lat": 36.588675
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.333
+        ],
+        [
+          0.333,
+          0.716
+        ],
+        [
+          0.716,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Rahal Straight",
+          "startMarker": 0.56,
+          "endMarker": 0.645,
+          "sector": 2
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.92,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -98,7 +126,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Placa de 300 pés (entre 3 e 2) após a rápida esquerda da T1",
         "kerbAdvice": "Toque o apex interno e use toda a pista direita na saída.",
-        "drivingTip": "Mantenha trail braking longo para segurar o nariz no primeiro e segundo apex."
+        "drivingTip": "Mantenha trail braking longo para segurar o nariz no primeiro e segundo apex.",
+        "isPriority": true,
+        "trap": "Errar o duplo apex empurra o carro para a areia externa na saída."
       },
       "3": {
         "name": "Turn 3",
@@ -108,7 +138,8 @@
         "dangerLevel": "Baixo",
         "brakingPoint": "Placa de 200 pés",
         "kerbAdvice": "Cuidado com a areia externa na saída.",
-        "drivingTip": "Curva plana à direita que prepara a aceleração curta até a T4."
+        "drivingTip": "Curva plana à direita que prepara a aceleração curta até a T4.",
+        "trap": "Espalhar demais na saída suja os pneus na areia."
       },
       "4": {
         "name": "Turn 4",
@@ -118,7 +149,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Toque leve ou redução rápida antes da entrada",
         "kerbAdvice": "Não exagere na saída à esquerda para não perder ritmo.",
-        "drivingTip": "Curva rápida que exige saída composta antes da frenagem da T5."
+        "drivingTip": "Curva rápida que exige saída composta antes da frenagem da T5.",
+        "trap": "Entrar sem paciência e perder a aceleração até a T5."
       },
       "5": {
         "name": "Turn 5",
@@ -128,7 +160,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Placa de 200–250 pés",
         "kerbAdvice": "Use o banking interno favorável.",
-        "drivingTip": "Inicia a aceleração em subida rumo à T6."
+        "drivingTip": "Inicia a aceleração em subida rumo à T6.",
+        "trap": "Acelerar cedo demais antes da subida e perder tração."
       },
       "6": {
         "name": "Turn 6",
@@ -138,7 +171,9 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Leve alívio ou toque curto antes da compressão",
         "kerbAdvice": "Evite o salsichão interno alto!",
-        "drivingTip": "Fenda de compressão que joga o carro para cima da Rahal Straight rumo ao Corkscrew."
+        "drivingTip": "Fenda de compressão que joga o carro para cima da Rahal Straight rumo ao Corkscrew.",
+        "isPriority": true,
+        "trap": "Subir no salsichão interno alto lança o carro na saída em subida."
       },
       "8": {
         "name": "The Corkscrew (T8/T8A)",
@@ -148,7 +183,9 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Placa de 200–250 pés ainda na subida, com carro reto",
         "kerbAdvice": "Morda a zebra esquerda no topo e caia em direção à zebra direita lá embaixo.",
-        "drivingTip": "Mire a referência visual no topo; assim que o carro apontar para a esquerda, alivie o freio e solte a direção para a direita na queda."
+        "drivingTip": "Mire a referência visual no topo; assim que o carro apontar para a esquerda, alivie o freio e solte a direção para a direita na queda.",
+        "isPriority": true,
+        "trap": "Frear tarde na subida cega impede o apontamento no topo e faz pular reto na descida."
       },
       "9": {
         "name": "Rainey Curve (T9)",
@@ -158,7 +195,8 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Leve redução na descida após o Corkscrew",
         "kerbAdvice": "Zebra interna esquerda ajuda a segurar o carro.",
-        "drivingTip": "Curva cega em descida lateral onde é muito fácil espalhar na caixa de brita à direita."
+        "drivingTip": "Curva cega em descida lateral onde é muito fácil espalhar na caixa de brita à direita.",
+        "trap": "Descer rápido demais leva direto à caixa de brita externa de Rainey."
       },
       "10": {
         "name": "Turn 10",
@@ -168,7 +206,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Placa de 200 pés",
         "kerbAdvice": "Banking ajuda bastante a segurar a saída à esquerda.",
-        "drivingTip": "Prepare rapidamente o lado esquerdo para a freada do hairpin T11."
+        "drivingTip": "Prepare rapidamente o lado esquerdo para a freada do hairpin T11.",
+        "trap": "Saída muito aberta dificulta o posicionamento à esquerda para a T11."
       },
       "11": {
         "name": "Turn 11 (Hairpin final)",
@@ -178,10 +217,13 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Placa de 250–300 pés",
         "kerbAdvice": "Evite tocar na zebra interna alta de ponta.",
-        "drivingTip": "Última curva: tração de saída aqui dita toda a velocidade até Andretti Hairpin."
+        "drivingTip": "Última curva: tração de saída aqui dita toda a velocidade até Andretti Hairpin.",
+        "isPriority": true,
+        "trap": "Tocar a zebra pontiaguda interna ou patinar na saída destrói a velocidade na reta."
       },
       "12": null
-    }
+    },
+    "fiaGrade": "FIA Grade 2"
   },
   "notes": "Recorde: o catálogo tinha 1:07.981 de Scott McLaughlin (2024), que não achei em fonte nenhuma; a Wikipedia dá 1:08.4168 de Álex Palou na IndyCar em 2023 (arredondei para 1:08.417 por causa do formato). Uma busca citou volta de 1:10.785 de Palou em 2025, mais lenta, então o recorde se mantém. Não verificados: altura de 18 m do Corkscrew e o recapeamento de 2023. Reparo das curvas (dez/2026): os pontos do atlas estavam nas curvas certas, mas o 8A contava como curva 9, então Rainey (T9), T10 e T11 apareciam como 10, 11 e 12. Agora são 11 âncoras na numeração oficial; o Corkscrew é uma curva só (T8), ancorada no ápice esquerdo do topo; o 8A (direita na descida) continua desenhado, sem marcador próprio. Dicas curadas movidas: 10→9, 11→10, 12→11. Largada: nó OSM 'Start/Finish' (8866453726), ~3 m do ponto do atlas."
 }

@@ -133,13 +133,49 @@
           "lon": 7.422548,
           "lat": 43.732375
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.32
+        ],
+        [
+          0.32,
+          0.66
+        ],
+        [
+          0.66,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Túnel",
+          "startMarker": 0.44,
+          "endMarker": 0.61,
+          "sector": 2
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.915,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
   "editorial": {
     "cornersOverride": {
       "5": {
-        "name": "Mirabeau Haute"
+        "name": "Mirabeau Haute",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta na descida após a Casino Square.",
+        "kerbAdvice": "Respeite o muro direito e evite travar o pneu na descida íngreme.",
+        "drivingTip": "Curva à direita em descida que prepara o grampo de Fairmont.",
+        "trap": "Travar as rodas na descida leva direto à área de escape."
       },
       "7": {
         "name": "Mirabeau Bas"
@@ -152,10 +188,88 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Logo ao sair da Piscina",
         "kerbAdvice": "Abrace o apex à direita, colado ao guard-rail.",
-        "drivingTip": "Prepara Anthony Noghès para abrir a reta principal."
+        "drivingTip": "Prepara Anthony Noghès para abrir a reta principal.",
+        "isPriority": true,
+        "trap": "Errar a tangência ou patinar na saída trava o carro até a linha de chegada."
       },
-      "17": null
-    }
+      "17": null,
+      "1": {
+        "isPriority": true,
+        "trap": "Subir forte na zebra interna ou espalhar contra o guard-rail da subida da Beau Rivage."
+      },
+      "3": {
+        "name": "Massenet",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada leve em subida antes do giro longo à esquerda.",
+        "kerbAdvice": "Cuidado com as ondulações do asfalto de rua perto do guard-rail esquerdo.",
+        "drivingTip": "Curva esquerda cega e ondulada que emenda direto na entrada da Casino Square.",
+        "trap": "Frear tarde faz o carro sair de frente direto no muro externo da Casino."
+      },
+      "4": {
+        "trap": "Pular na lombada da praça do Cassino ou raspar no muro direito da saída."
+      },
+      "6": {
+        "trap": "Fazer ângulo fechado demais e bater a asa no muro interno ou externo."
+      },
+      "8": {
+        "name": "Portier",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Freada breve após Mirabeau Bas.",
+        "kerbAdvice": "Evite o muro externo na saída — clássico ponto de abandono em Mônaco.",
+        "drivingTip": "Curva crucial: uma saída limpa dá velocidade por todo o Túnel até a Nouvelle Chicane.",
+        "trap": "Acelerar cedo demais joga a traseira no guard-rail da entrada do Túnel."
+      },
+      "10": {
+        "isPriority": true,
+        "trap": "Travar as rodas nas ondulações da descida do Túnel ou cortar alto a chicane."
+      },
+      "12": {
+        "isPriority": true,
+        "trap": "Tocar o muro externo na saída da Tabac compromete toda a entrada da Piscina."
+      },
+      "13": {
+        "trap": "Morder demais a zebra esquerda da Piscina lança o carro direto na barreira da saída."
+      },
+      "19": {
+        "name": "Antony Noghès",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque curto após a saída da Rascasse.",
+        "kerbAdvice": "Abrace o interno direito e mantenha espaço do muro externo na reta.",
+        "drivingTip": "Última curva antes da reta curta da largada.",
+        "trap": "Sair largo em direção à entrada dos boxes."
+      }
+    },
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "1929",
+        "title": "Primeiro GP de Mônaco",
+        "description": "Idealizado por Antony Noghès pelas ruas estreitas de Monte Carlo; quase todo o contorno segue reconhecível até hoje.",
+        "lengthChange": "3,180 km"
+      },
+      {
+        "year": "1973",
+        "title": "Túnel e complexo da Piscina",
+        "description": "Inserção do trecho da Piscina e ampliação do túnel sob o hotel Fairmont.",
+        "lengthChange": "3,278 km"
+      },
+      {
+        "year": "2003",
+        "title": "Reforma da Rascasse e Pit Lane",
+        "description": "Alargamento da seção da Piscina à Rascasse e criação da área moderna de boxes.",
+        "lengthChange": "3,337 km"
+      }
+    ]
   },
   "notes": "Reparado (geometria do track-atlas): a linha do atlas começava na saída do túnel e corria no sentido anti-horário; os pontos de curva do atlas estavam deslocados (faltava a curva 17 e a Rascasse vinha como 17). Agora: largada no nó OSM 4937755860 (raceway=start-finish, 'Depart Grand Prix de Monaco', <1 m da linha), sentido horário, 19 âncoras na numeração oficial (formula1.com) casadas pela curvatura da linha central: 1 Sainte Dévote, 2 Beau Rivage, 3 Massenet, 4 Casino, 5 Mirabeau Haute, 6 Fairmont, 7 Mirabeau Bas, 8 Portier, 9 Túnel (meio do arco), 10-11 Nouvelle Chicane, 12 Tabac, 13-16 Piscine, 17 dobra à esquerda sem nome, 18 La Rascasse, 19 Antony Noghès. Dica curada da Rascasse movida de 17 para 18 e 'apex esquerdo' corrigido para direita (a Rascasse é à direita). Precisão das âncoras: ±10 m (pico de curvatura da linha do atlas). Não verificado: 'mais de 3.000 trocas de marcha' e 'abaixo de 50 km/h' no hairpin; mês típico 'Maio' (a edição de 2026 foi em junho, não conferido em fonte)."
 }

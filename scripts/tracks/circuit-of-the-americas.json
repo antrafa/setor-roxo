@@ -119,6 +119,34 @@
           "lon": -97.6432192,
           "lat": 30.1346391
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.295
+        ],
+        [
+          0.295,
+          0.65
+        ],
+        [
+          0.65,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Back Straight",
+          "startMarker": 0.475,
+          "endMarker": 0.67,
+          "sector": 2
+        },
+        {
+          "name": "Reta Principal",
+          "startMarker": 0.975,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -126,7 +154,155 @@
     "history": [
       "Inaugurado em 2012 para devolver a Fórmula 1 aos Estados Unidos, com traçado concebido por Tavo Hellmund e Kevin Schwantz e projetado por Hermann Tilke.",
       "Sedia F1, WEC (Lone Star Le Mans), MotoGP e GT World Challenge America."
-    ]
+    ],
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "2012",
+        "title": "Inauguração em Austin",
+        "description": "Primeiro circuito permanente projetado nos EUA especificamente para a Fórmula 1 moderna, famoso pela subida íngreme da Curva 1.",
+        "lengthChange": "5,513 km"
+      }
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Big Red (Curva 1)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m na subida íngreme.",
+        "kerbAdvice": "Aproveite a zebra interna esquerda e use toda a pista à direita na descida.",
+        "drivingTip": "O aclive ajuda a frear mais tarde do que parece; mire o apex cego à esquerda e acelere rápido na descida.",
+        "trap": "Frear tarde demais ou abrir cedo na saída joga longe para fora do traçado."
+      },
+      "2": {
+        "name": "Curva 2",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª–7ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pé embaixo ou leve alívio para preparar a sequência dos Esses.",
+        "kerbAdvice": "Zebra plana direita; evite espalhar na saída.",
+        "drivingTip": "Início dos Esses de alta velocidade; sacrifique ligeiramente a saída para alinhar a T3.",
+        "trap": "Sair muito aberto na T2 tira ângulo para toda a sequência T3–T6."
+      },
+      "3": {
+        "name": "Esses (T3)",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª–7ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem freio; modulação suave para manter o ritmo.",
+        "kerbAdvice": "Roce a zebra interna esquerda com suavidade.",
+        "drivingTip": "Transição rápida para a T4 onde ritmo e antecipação valem mais que velocidade pura.",
+        "trap": "Perder o timing aqui desencadeia atraso em todas as curvas até a T6."
+      },
+      "6": {
+        "name": "Saída dos Esses (T6)",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve redução antes de mudar de direção à direita.",
+        "kerbAdvice": "Mantenha-se na pista sem tomar aviso de track limits.",
+        "drivingTip": "Última parte dos Esses rápidos; prepare a abertura para a T7.",
+        "trap": "Entrar rápido demais causa subesterço e força freada extra na T7."
+      },
+      "7": {
+        "name": "Curva 7",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem breve logo ao alinhar após a T6.",
+        "kerbAdvice": "Zebra interna esquerda aceita bom ataque.",
+        "drivingTip": "Curva técnica que emenda na direita fechada da T8.",
+        "trap": "Sair largo empurra para fora da linha da T8."
+      },
+      "10": {
+        "name": "Curva 10",
+        "gearGt3": "4ª",
+        "gearF1": "6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve alívio ou pé embaixo com carro bem equilibrado.",
+        "kerbAdvice": "Cuidado com a crista na saída que tende a levar o carro para fora.",
+        "drivingTip": "Curva cega rápida à esquerda que antecede a freada do hairpin T11.",
+        "trap": "Estender demais a saída na T10 prejudica a frenagem reta para a T11."
+      },
+      "11": {
+        "name": "Hairpin (Curva 11)",
+        "isPriority": true,
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m antes do cotovelo à esquerda.",
+        "kerbAdvice": "Abrace o apex interno esquerdo e use toda a largura na saída.",
+        "drivingTip": "Curva crucial: uma saída limpa abre toda a Back Straight de mais de 1 km.",
+        "trap": "Acelerar cedo demais provoca wheelspin e destrói sua velocidade até a Curva 12."
+      },
+      "12": {
+        "name": "Curva 12",
+        "isPriority": true,
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100–120 m no fim da Back Straight.",
+        "kerbAdvice": "Use a zebra interna esquerda e cuidado com os limites na saída à direita.",
+        "drivingTip": "Principal ponto de ultrapassagem da pista; atrase a entrada para ter tração na T13.",
+        "trap": "Travar a roda dianteira interna em freada pesada e passar reto."
+      },
+      "13": {
+        "name": "Curva 13",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem curta logo ao ganhar velocidade da T12.",
+        "kerbAdvice": "Evite subir alto na zebra interna à direita.",
+        "drivingTip": "Curva à direita que fecha no setor do estádio.",
+        "trap": "Entrar rápido demais joga o carro para fora e compromete a T14."
+      },
+      "15": {
+        "name": "Curva 15",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem forte em curva após a saída da T14.",
+        "kerbAdvice": "Abrace a zebra interna esquerda sem espalhar no asfalto externo.",
+        "drivingTip": "Hairpin lento com trail braking longo e saída importante para o triplo-apex T16–18.",
+        "trap": "Subesterço de entrada desperdiça tempo na aceleração curta."
+      },
+      "19": {
+        "name": "Curva 19",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque breve de freio antes da esquerda rápida.",
+        "kerbAdvice": "Limite de pista muito severo na saída à direita!",
+        "drivingTip": "Curva rápida à esquerda onde a zebra de saída costuma anular voltas de classificação.",
+        "trap": "Abrir alguns centímetros além da zebra direita gera off-track instantâneo."
+      },
+      "20": {
+        "name": "Curva 20",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m na descida após a T19.",
+        "kerbAdvice": "Use a zebra interna esquerda e traciona firme subindo a reta principal.",
+        "drivingTip": "Última curva: priorize a tração de saída para carregar velocidade na subida da reta dos boxes.",
+        "trap": "Patinação na saída custa tempo precioso subindo até a Curva 1."
+      }
+    }
   },
   "notes": "Extensão oficial 5.513 m (o catálogo mostrava 5.515 m, medido). Projeto: a Wikipedia credita Hellmund e Schwantz com Tilke; o texto citava só Tilke e Hellmund. WEC: Lone Star Le Mans 2013-2017, 2020 e 2024 em diante (Wikipedia). Não verificado: 'mais de 40 m de subida na Curva 1' e ondulações na reta oposta. Reparo de curvas (dez/2026): o track-atlas punha as curvas 15 e 16 no mesmo grampo à esquerda e só duas marcas no trecho de três curvas à direita (16-17-18, inspirado na curva 8 de Istambul). Agora 15 = grampo à esquerda, 16-17-18 = a sequência à direita, 19 e 20 = as duas à esquerda antes da reta (Wikipedia). Curvas 1-14 e 19-20 já estavam no ápice; foram recolocadas nos picos de curvatura. Largada: ponto start_finish do atlas, que coincide com o nó OSM raceway=finish 13826373967 (linha de chegada); o OSM tem outro nó raceway=start-finish ~300 m adiante na reta, provavelmente a linha de largada do grid, não usado. Ápices de 17 (curva de vários ápices) e 6 (curva longa) são aproximados."
 }

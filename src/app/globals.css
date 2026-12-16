@@ -16,7 +16,7 @@
   --sector-2: #0284c7;
   --sector-3: #d97706;
   --track-halo: rgba(15, 23, 42, 0.1);
-  --backdrop-veil: linear-gradient(rgba(244, 246, 249, 0.9), rgba(244, 246, 249, 0.9));
+  --backdrop-veil: linear-gradient(rgba(244, 246, 249, 0.94), rgba(244, 246, 249, 0.94));
   --backdrop-photo: url("/img/box-telemetria.webp");
 }
 
@@ -34,7 +34,7 @@
   --sector-2: #00d2ff;
   --sector-3: #f59e0b;
   --track-halo: rgba(255, 255, 255, 0.08);
-  --backdrop-veil: linear-gradient(rgba(11, 14, 20, 0.76), rgba(11, 14, 20, 0.76));
+  --backdrop-veil: linear-gradient(rgba(11, 14, 20, 0.9), rgba(11, 14, 20, 0.9));
 }
 
 @layer base {

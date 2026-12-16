@@ -15,7 +15,41 @@
         "driver": "Alex Zanardi",
         "car": "Reynard 98I",
         "year": 1998
-      }
+      },
+      "sectorBounds": [
+        [
+          0.0,
+          0.38
+        ],
+        [
+          0.38,
+          0.62
+        ],
+        [
+          0.62,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Moraine Sweep",
+          "startMarker": 0.18,
+          "endMarker": 0.34,
+          "sector": 1
+        },
+        {
+          "name": "Kettle Bottoms",
+          "startMarker": 0.67,
+          "endMarker": 0.78,
+          "sector": 3
+        },
+        {
+          "name": "Reta Principal",
+          "startMarker": 0.9,
+          "endMarker": 1.0,
+          "sector": 3
+        }
+      ]
     }
   },
   "editorial": {
@@ -24,6 +58,134 @@
       "driver": "Alex Zanardi",
       "car": "Reynard 98I",
       "year": 1998
+    },
+    "fiaGrade": "FIA Grade 2",
+    "historyTimeline": [
+      {
+        "year": "1955",
+        "title": "Inauguração em Elkhart Lake",
+        "description": "Criado em Wisconsin para substituir corridas de rua, mantendo traçado intacto de 6,5 km com longas retas e relevo natural.",
+        "lengthChange": "6,515 km"
+      }
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva 1",
+        "isPriority": true,
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 300 pés no fim da longa reta principal.",
+        "kerbAdvice": "Zebra direita aceita ataque limpo; cuidado com a saída larga.",
+        "drivingTip": "Freada de altíssima velocidade; não mate velocidade demais no apex para embalar até a T3.",
+        "trap": "Frear cedo demais ou espalhar no cascalho externo."
+      },
+      "3": {
+        "name": "Curva 3",
+        "isPriority": true,
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 300 pés antes da 90° à direita.",
+        "kerbAdvice": "Aproveite toda a zebra externa esquerda na saída para o Moraine Sweep.",
+        "drivingTip": "Curva de saída decisiva: todo ganho aqui é multiplicado pela longa reta descendo até a T5.",
+        "trap": "Patinação na saída reduz velocidade final em toda a Moraine Sweep."
+      },
+      "5": {
+        "name": "Curva 5",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 300–400 pés na descida forte do Moraine Sweep.",
+        "kerbAdvice": "Morda a zebra esquerda sem exagero; acelere firme subindo para a T6.",
+        "drivingTip": "Maior ponto de ultrapassagem do circuito; freada pesada no fundo do vale.",
+        "trap": "Travar os pneus traseiros na descida ou passar reto na brita."
+      },
+      "6": {
+        "name": "Curva 6",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada cega sobre a crista no fim da subida da T5.",
+        "kerbAdvice": "Abrace o apex esquerdo e deixe o carro abrir naturalmente.",
+        "drivingTip": "Curva cega à esquerda sob a ponte; confie no ponto de entrada antes de ver o apex.",
+        "trap": "O carro fica leve na crista; frear tarde faz espalhar na saída."
+      },
+      "8": {
+        "name": "Curva 8",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 200 pés antes da esquerda de 90°.",
+        "kerbAdvice": "Prepare o carro pelo centro-esquerda para o longo Carousel.",
+        "drivingTip": "Curva de entrada no trecho técnico do meio da pista.",
+        "trap": "Entrar rápido demais deixa o carro mal posicionado para o Carousel."
+      },
+      "9": {
+        "name": "The Carousel",
+        "isPriority": true,
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Duplo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Modulação suave sem freada forte.",
+        "kerbAdvice": "Mantenha o carro colado perto da linha interna direita.",
+        "drivingTip": "Curva de raio constante de 180°; paciência na aceleração para embalar até The Kink.",
+        "trap": "Subesterçar no meio da curva obriga a tirar o pé e perder embalo para o Kink."
+      },
+      "11": {
+        "name": "The Kink",
+        "isPriority": true,
+        "gearGt3": "5ª",
+        "gearF1": "7ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Pé embaixo (ou leve alívio em GT3 com tanque cheio).",
+        "kerbAdvice": "Não suba na zebra alta interna direita — muro fica muito perto na saída!",
+        "drivingTip": "Curva mais temida de Road America: um toque leve e preciso no volante mantém 240+ km/h até Kettle Bottoms.",
+        "trap": "Tocar a zebra interna ou sair largo leva ao muro de concreto externo."
+      },
+      "12": {
+        "name": "Canada Corner (T12)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 300–400 pés no fim da Kettle Bottoms.",
+        "kerbAdvice": "Zebra direita aceita toque limpo; saída larga até a esquerda.",
+        "drivingTip": "Freada muito forte após mais de 1 km acelerando; ótimo ponto de ataque por dentro.",
+        "trap": "Travar as rodas e passar reto pela área de escape."
+      },
+      "13": {
+        "name": "Curva 13",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve toque antes da esquerda sob a passarela.",
+        "kerbAdvice": "Evite a brita externa à direita.",
+        "drivingTip": "Curva de média-alta que coloca o carro na freada da curva final.",
+        "trap": "Saída larga deixa pouco tempo para alinhar a T14."
+      },
+      "14": {
+        "name": "Curva 14",
+        "isPriority": true,
+        "gearGt3": "2ª–3ª",
+        "gearF1": "4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 200 pés antes da última direita.",
+        "kerbAdvice": "Use toda a zebra externa à esquerda na saída da subida.",
+        "drivingTip": "Última curva: saída limpa gera vantagem por toda a subida da reta dos boxes.",
+        "trap": "Acelerar cedo demais destraciona e mata a velocidade na subida."
+      }
     }
   },
   "notes": "Recorde corrigido: 1:39.866 de Dario Franchitti (2000) é volta de classificação; o recorde oficial em corrida é 1:41.874 de Alex Zanardi (Reynard 98I, CART), 1998. Extensão oficial 6.515 m (4,048 mi); catálogo tinha 6.514 m (arredondamento). Nomes Carousel (9–10), Kink (11) e Canada Corner (12) não foram conferidos curva a curva em fonte; a Wikipedia só cita 'the kink' e o Carousel. Conferência das curvas (dez/2026): largada, sentido e as 14 curvas do track-atlas conferem com o mapa da Wikipedia (todas a menos de ~20 m do ápice, lado certo); geometria não alterada. O mapa confirma Carousel (9–10), Kink (11) e Canada Corner (12), e nomeia a T13 como Bill Mitchell Bend. Nó OSM 'Road America S/F Line' fica ~18 m antes do ponto do atlas."

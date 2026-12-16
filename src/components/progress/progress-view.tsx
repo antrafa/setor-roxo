@@ -122,7 +122,13 @@ export function ProgressView({ baseTracks }: ProgressViewProps) {
           </h1>
           <p className="mt-1 text-sm text-[var(--muted)]">
             Seus tempos, notas por curva e pistas importadas ficam salvos apenas
-            neste navegador. Exporte um backup JSON para levar para outro PC.
+            neste navegador. Exporte um backup JSON para levar para outro PC.{" "}
+            <Link
+              href="/estudos"
+              className="font-medium text-[var(--accent)] hover:underline whitespace-nowrap"
+            >
+              Ver Guia de Estudos →
+            </Link>
           </p>
         </div>
 

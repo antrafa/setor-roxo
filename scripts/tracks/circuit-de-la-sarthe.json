@@ -16,7 +16,47 @@
         "driver": "Mike Conway",
         "car": "Toyota TS050 Hybrid",
         "year": 2019
-      }
+      },
+      "sectorBounds": [
+        [
+          0.0,
+          0.33
+        ],
+        [
+          0.33,
+          0.68
+        ],
+        [
+          0.68,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Hunaudières (Trecho 1)",
+          "startMarker": 0.14,
+          "endMarker": 0.28,
+          "sector": 1
+        },
+        {
+          "name": "Hunaudières (Trecho 2)",
+          "startMarker": 0.3,
+          "endMarker": 0.43,
+          "sector": 2
+        },
+        {
+          "name": "Hunaudières (Trecho 3)",
+          "startMarker": 0.445,
+          "endMarker": 0.555,
+          "sector": 2
+        },
+        {
+          "name": "Reta Mulsanne–Indianapolis",
+          "startMarker": 0.57,
+          "endMarker": 0.695,
+          "sector": 3
+        }
+      ]
     }
   },
   "editorial": {
@@ -28,9 +68,109 @@
     ],
     "cornersOverride": {
       "7": {
-        "name": "1ª chicane de Hunaudières (Chicane Daytona)"
+        "name": "1ª chicane de Hunaudières (Chicane Daytona)",
+        "isPriority": true,
+        "trap": "Frear tarde no asfalto de estrada pública (baixo grip) e passar reto pela área de escape."
+      },
+      "1": {
+        "trap": "Entrar largo e perder o posicionamento correto para a freada da Chicane Dunlop."
+      },
+      "2": {
+        "trap": "Subir forte nas zebras da chicane em descida provoca rodada na saída."
+      },
+      "4": {
+        "name": "Esses de la Forêt",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque breve de freio ou redução antes da primeira esquerda.",
+        "kerbAdvice": "Use as zebras planas para manter a velocidade fluida entre esquerda e direita.",
+        "drivingTip": "Sequência rápida em descida pela floresta que prepara a entrada de Tertre Rouge.",
+        "trap": "Sacrificar o ritmo aqui tira velocidade antes mesmo de chegar a Tertre Rouge."
+      },
+      "6": {
+        "isPriority": true,
+        "trap": "Perder tração ou espalhar na saída de Tertre Rouge custa décimos por quase 2 km da Hunaudières."
+      },
+      "8": {
+        "isPriority": true,
+        "trap": "Cortar agressivo na zebra interna ou patinar na saída para o último trecho da reta."
+      },
+      "9": {
+        "isPriority": true,
+        "trap": "Freada suja em leve curva à direita antes do grampo; fácil travar a dianteira direita."
+      },
+      "10": {
+        "trap": "Perder a linha na direita rápida de Indianapolis chega torto para a freada forte da T11."
+      },
+      "12": {
+        "isPriority": true,
+        "trap": "Curva mais lenta da pista: acelerar cedo demais joga na brita ou no guard-rail externo."
+      },
+      "14": {
+        "isPriority": true,
+        "trap": "Aliviar tarde demais na primeira perna compromete todo o encadeamento das Porsche Curves."
+      },
+      "15": {
+        "name": "Virage du Pont (Porsche Curves)",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Sem freio; modulação fina de acelerador mantendo carga aerodinâmica.",
+        "kerbAdvice": "Respeite o limite de pista na saída à direita — punições de slow-down são comuns no simulador.",
+        "drivingTip": "Transição rápida para a esquerda onde o carro precisa de confiança e volante limpo.",
+        "trap": "Sair dos limites na zebra de saída gera penalidade automática em endurance."
+      },
+      "16": {
+        "name": "Virage du Karting",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque suave de freio para assentar o nariz antes da curva à direita.",
+        "kerbAdvice": "Evite a caixa de brita à esquerda na saída.",
+        "drivingTip": "Prepare o carro para a última perna esquerda das Porsche Curves (Corvette).",
+        "trap": "Entrar aberto demais fecha a trajetória para a Corvette."
+      },
+      "17": {
+        "name": "Virage Corvette",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem frenagem forte; controle de acelerador até a abertura da reta.",
+        "kerbAdvice": "Aproveite a zebra interna esquerda sem exceder os limites na saída.",
+        "drivingTip": "Última curva rápida antes das chicanes Ford; abra bem a saída para ganhar velocidade.",
+        "trap": "Mordida forte na zebra interna provoca saída de traseira perto do muro."
+      },
+      "18": {
+        "isPriority": true,
+        "trap": "Pular nos limitadores altos das chicanes Ford quebra a suspensão ou gera penalidade de corte."
       }
-    }
+    },
+    "fiaGrade": "FIA Grade 2",
+    "historyTimeline": [
+      {
+        "year": "1923",
+        "title": "Primeiras 24 Horas de Le Mans",
+        "description": "Estreia do traçado semipermanente combinando estradas nacionais com trecho próximo à cidade.",
+        "lengthChange": "17,262 km"
+      },
+      {
+        "year": "1972",
+        "title": "Construção das Porsche Curves",
+        "description": "Trecho rápido e técnico criado para substituir a perigosa passagem de Maison Blanche.",
+        "lengthChange": "13,640 km"
+      },
+      {
+        "year": "1990",
+        "title": "Chicanes na Reta Mulsanne (Hunaudières)",
+        "description": "Duas chicanes adicionadas para limitar a velocidade máxima abaixo de 400 km/h nos protótipos.",
+        "lengthChange": "13,600 km"
+      }
+    ]
   },
   "notes": "Corrigido: a primeira chicane da reta Hunaudières/Mulsanne se chama oficialmente Chicane Daytona desde 2022 (IMSA/ACO), não 'Forza'. 13,626 km é 3,16 vezes Interlagos, não 'quase três'. Não verificados: coroamento do asfalto em Mulsanne e o '1 segundo nas Curvas Porsche'. Conferência das curvas (track-atlas): largada (linha medida pelo atlas sobre ortofoto IGN, precisão ~1,5 m), sentido horário e os 21 pontos nomeados conferem com a curvatura da linha central e com o mapa da Wikipedia; o ponto 13 cai numa dobra suave à esquerda antes das Curvas Porsche. Geometria e pontos mantidos."
 }

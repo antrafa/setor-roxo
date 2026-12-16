@@ -1,0 +1,561 @@
+{
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Circuito_dos_Cristais",
+    "https://www.openstreetmap.org/way/583743501",
+    "https://www.openstreetmap.org/way/1422286879"
+  ],
+  "osmLayouts": [
+    {
+      "id": "gp",
+      "name": "Circuito Completo",
+      "kind": "ways",
+      "osm_ids": [
+        583743501,
+        1422286879
+      ],
+      "segments": [
+        [
+          583743501,
+          6342062746,
+          6342062735
+        ],
+        [
+          583743501,
+          6342062735,
+          6342062770
+        ],
+        [
+          1422286879,
+          6342062769,
+          6342062746
+        ]
+      ],
+      "resample": 220
+    },
+    {
+      "id": "short",
+      "name": "Traçado Curto (Stock Car)",
+      "kind": "way",
+      "osm_id": 583743501,
+      "resample": 200
+    }
+  ],
+  "layouts": {
+    "gp": {
+      "name": "Circuito Completo",
+      "lengthM": 4420,
+      "corners": 18,
+      "direction": "counterclockwise",
+      "startFinish": [
+        -44.409256,
+        -18.807044
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -44.406263,
+          "lat": -18.810186
+        },
+        {
+          "number": 2,
+          "lon": -44.406431,
+          "lat": -18.810958
+        },
+        {
+          "number": 3,
+          "lon": -44.405256,
+          "lat": -18.810678
+        },
+        {
+          "number": 4,
+          "lon": -44.405232,
+          "lat": -18.806133
+        },
+        {
+          "number": 5,
+          "lon": -44.404246,
+          "lat": -18.805779
+        },
+        {
+          "number": 6,
+          "lon": -44.405452,
+          "lat": -18.804829
+        },
+        {
+          "number": 7,
+          "lon": -44.40678,
+          "lat": -18.806806
+        },
+        {
+          "number": 8,
+          "lon": -44.406435,
+          "lat": -18.808804
+        },
+        {
+          "number": 9,
+          "lon": -44.408379,
+          "lat": -18.805909
+        },
+        {
+          "number": 10,
+          "lon": -44.409513,
+          "lat": -18.805747
+        },
+        {
+          "number": 11,
+          "lon": -44.409013,
+          "lat": -18.803111
+        },
+        {
+          "number": 12,
+          "lon": -44.409535,
+          "lat": -18.802344
+        },
+        {
+          "number": 13,
+          "lon": -44.409618,
+          "lat": -18.800042
+        },
+        {
+          "number": 14,
+          "lon": -44.411034,
+          "lat": -18.799908
+        },
+        {
+          "number": 15,
+          "lon": -44.411151,
+          "lat": -18.800635
+        },
+        {
+          "number": 16,
+          "lon": -44.410241,
+          "lat": -18.801521
+        },
+        {
+          "number": 17,
+          "lon": -44.410696,
+          "lat": -18.804253
+        },
+        {
+          "number": 18,
+          "lon": -44.411664,
+          "lat": -18.804575
+        }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.33
+        ],
+        [
+          0.33,
+          0.66
+        ],
+        [
+          0.66,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.92,
+          "endMarker": 1.0,
+          "sector": 3
+        },
+        {
+          "name": "Reta Leste (Extensão)",
+          "startMarker": 0.17,
+          "endMarker": 0.265,
+          "sector": 1
+        }
+      ]
+    },
+    "short": {
+      "name": "Traçado Curto (Stock Car)",
+      "lengthM": 3330,
+      "corners": 16,
+      "direction": "counterclockwise",
+      "lapRecord": {
+        "time": "1:21.257",
+        "driver": "Thiago Camilo",
+        "car": "Toyota Corolla (Stock Car)",
+        "year": 2024
+      },
+      "startFinish": [
+        -44.409256,
+        -18.807044
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -44.406273,
+          "lat": -18.810062
+        },
+        {
+          "number": 2,
+          "lon": -44.406549,
+          "lat": -18.810767
+        },
+        {
+          "number": 3,
+          "lon": -44.405767,
+          "lat": -18.810957
+        },
+        {
+          "number": 4,
+          "lon": -44.405572,
+          "lat": -18.810321
+        },
+        {
+          "number": 5,
+          "lon": -44.406003,
+          "lat": -18.809798
+        },
+        {
+          "number": 6,
+          "lon": -44.405983,
+          "lat": -18.80913
+        },
+        {
+          "number": 7,
+          "lon": -44.408503,
+          "lat": -18.805866
+        },
+        {
+          "number": 8,
+          "lon": -44.409513,
+          "lat": -18.805747
+        },
+        {
+          "number": 9,
+          "lon": -44.409013,
+          "lat": -18.803111
+        },
+        {
+          "number": 10,
+          "lon": -44.409488,
+          "lat": -18.802484
+        },
+        {
+          "number": 11,
+          "lon": -44.409618,
+          "lat": -18.800042
+        },
+        {
+          "number": 12,
+          "lon": -44.411107,
+          "lat": -18.799984
+        },
+        {
+          "number": 13,
+          "lon": -44.411151,
+          "lat": -18.800635
+        },
+        {
+          "number": 14,
+          "lon": -44.410241,
+          "lat": -18.801521
+        },
+        {
+          "number": 15,
+          "lon": -44.410614,
+          "lat": -18.804176
+        },
+        {
+          "number": 16,
+          "lon": -44.411638,
+          "lat": -18.804439
+        }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.35
+        ],
+        [
+          0.35,
+          0.7
+        ],
+        [
+          0.7,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.9,
+          "endMarker": 1.0,
+          "sector": 3
+        }
+      ],
+      "cornersOverride": {
+        "1": {
+          "name": "Curva 1 (Entrada do S)",
+          "isPriority": true,
+          "gearGt3": "2ª–3ª",
+          "gearF1": "3ª–4ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Placa de 100 m no fim da reta principal em descida.",
+          "kerbAdvice": "Toque limpo na zebra interna direita preparando o retorno para a T2.",
+          "drivingTip": "Principal zona de freada e ultrapassagem da Stock Car no traçado curto.",
+          "trap": "Frear tarde na descida trava a frente e perde toda a sequência T2–T3."
+        },
+        "2": {
+          "name": "Curva 2 (Grampo Sul)",
+          "gearGt3": "2ª",
+          "gearF1": "2ª–3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Modulação contínua após a T1.",
+          "kerbAdvice": "Abrace o interno esquerdo evitando espalhar.",
+          "drivingTip": "Cotovelo lento à esquerda que inicia a volta para o miolo.",
+          "trap": "Acelerar cedo demais provoca saída de frente para a T3."
+        },
+        "7": {
+          "name": "Curva 7",
+          "gearGt3": "3ª",
+          "gearF1": "4ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Toque leve entrando à esquerda no miolo intermediário.",
+          "kerbAdvice": "Zebra esquerda baixa; mantenha ritmo fluido até a T8.",
+          "drivingTip": "Liga a descida inicial ao trecho sinuoso do cerrado.",
+          "trap": "Perder o ritmo aqui atrasa toda a transição até a T10."
+        },
+        "8": {
+          "name": "Curva 8",
+          "gearGt3": "3ª",
+          "gearF1": "4ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Sem freada forte; controle de acelerador contornando à direita.",
+          "kerbAdvice": "Use toda a largura até a esquerda.",
+          "drivingTip": "Curva de raio longo à direita contornando os pequizeiros preservados.",
+          "trap": "Subesterço prolongado desgasta o pneu dianteiro esquerdo."
+        },
+        "11": {
+          "name": "Curva 11 (Norte)",
+          "isPriority": true,
+          "gearGt3": "2ª",
+          "gearF1": "3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Freada em leve subida antes do retorno no extremo norte.",
+          "kerbAdvice": "Abrace o interno esquerdo preparando a curva 12.",
+          "drivingTip": "Ponto mais distante dos boxes; saída limpa embala a volta ao setor final.",
+          "trap": "Entrar rápido demais compromete a sequência T12–T13."
+        },
+        "12": {
+          "name": "Curva 12",
+          "gearGt3": "2ª",
+          "gearF1": "3ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Modulação leve herdada da T11.",
+          "kerbAdvice": "Zebra interna esquerda aceita toque suave.",
+          "drivingTip": "Contorno em U à esquerda que inicia a descida de retorno.",
+          "trap": "Deixar o carro abrir demais fecha o ângulo para a T14."
+        },
+        "15": {
+          "name": "Curva 15",
+          "gearGt3": "3ª",
+          "gearF1": "4ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Toque breve antes da penúltima curva à direita.",
+          "kerbAdvice": "Posicione o carro aberto à direita para atacar o grampo final.",
+          "drivingTip": "Prepara a freada decisiva da Curva 16.",
+          "trap": "Sair lento ou desalinhado prejudica a tomada da última curva."
+        },
+        "16": {
+          "name": "Curva 16 (Entrada da Reta)",
+          "isPriority": true,
+          "gearGt3": "2ª",
+          "gearF1": "3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Placa de 75 m antes da última esquerda fechada.",
+          "kerbAdvice": "Use toda a largura até o muro externo na aceleração.",
+          "drivingTip": "Curva mais importante da volta: tração limpa aqui define toda a reta dos boxes.",
+          "trap": "Patinação na saída custa décimos em toda a reta principal."
+        }
+      }
+    }
+  },
+  "editorial": {
+    "name": "Circuito dos Cristais (Curvelo)",
+    "aka": [
+      "Curvelo",
+      "Circuito dos Cristais"
+    ],
+    "countryCode": "BR",
+    "countryNamePt": "Brasil",
+    "city": "Curvelo",
+    "region": "MG",
+    "openedYear": 2016,
+    "trackType": "Autódromo permanente",
+    "circuitStatus": "ativo",
+    "circuitKind": "Permanente",
+    "fiaGrade": "Nacional / Clube",
+    "difficulty": "Intermediário",
+    "categories": [
+      "Stock Car",
+      "GT3"
+    ],
+    "simulators": [
+      "AMS2",
+      "Assetto Corsa"
+    ],
+    "summary": "Autódromo mineiro técnico e ondulado inaugurado em 2016, com traçado completo de 4,420 km (18 curvas) e traçado curto de 3,330 km usado pela Stock Car Pro Series.",
+    "history": [
+      "Inaugurado em novembro de 2016 em Curvelo (MG), o Circuito dos Cristais foi projetado contornando pequizeiros nativos preservados no interior do terreno.",
+      "Recebeu a Stock Car Pro Series logo na estreia (com vitória de Felipe Fraga) e consolidou a versão curta de 3,330 km para provas de turismo e campeonatos regionais.",
+      "Além dos traçados mistos de 4,420 km e 3,330 km, o complexo conta também com um anel oval para provas nacionais."
+    ],
+    "historyTimeline": [
+      {
+        "year": "2016",
+        "title": "Inauguração em Curvelo",
+        "description": "Abertura oficial com o traçado completo de 18 curvas recebendo a Stock Car e categorias de turismo.",
+        "lengthChange": "4,420 km"
+      },
+      {
+        "year": "2020+",
+        "title": "Adoção do Traçado Curto na Stock Car",
+        "description": "Uso recorrente do anel reduzido de 16 curvas para aumentar o ritmo de disputas e voltas mais frequentes.",
+        "lengthChange": "3,330 km"
+      }
+    ],
+    "trivia": [
+      "O nome faz referência ao potencial mineral da região central de Minas Gerais e às formações de quartzo do terreno.",
+      "No sentido anti-horário, o circuito combina cerca de 30 metros de variação de altitude entre o ponto mais alto no norte e a reta dos boxes.",
+      "O projeto preservou árvores nativas do cerrado (pequizeiros) que servem de referência visual nas frenagens."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-alto — sequência contínua de curvas médias e baixas exige boa frente",
+      "braking": "Médio-alto — freadas em descida na Curva 1 e na Curva 8",
+      "tyreWear": "Alto no lado direito devido à predominância de curvas à esquerda",
+      "overtaking": "Concentrado na freada da Curva 1 (fim da reta dos boxes) e no retorno da Curva 18",
+      "weatherNote": "Clima quente e seco no cerrado mineiro eleva a temperatura do asfalto e castiga os pneus dianteiros."
+    },
+    "classGuides": {
+      "gt3": "Em GT3 e Stock Car, use trail braking na T1 e controle a aceleração nas saídas em subida do setor norte para não superaquecer o traseiro direito.",
+      "f1": "Priorize fluidez entre a T9 e a T16 onde as mudanças de direção exigem frente estável em média velocidade."
+    },
+    "commonMistakes": [
+      "Frear tarde demais no fim da reta dos boxes e perder o encadeamento da T1–T2.",
+      "Forçar aceleração antes de completar a rotação na última curva (T18 no completo / T16 no curto).",
+      "Desgastar excessivamente o pneu dianteiro direito nas curvas longas à esquerda."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva 1 (Entrada)",
+        "isPriority": true,
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m no fim da reta principal em leve descida.",
+        "kerbAdvice": "Toque limpo na zebra direita preparando a tomada à esquerda da T2.",
+        "drivingTip": "Principal ponto de ataque da volta; sacrifique a T1 se preciso para sair bem na T2.",
+        "trap": "Travar a dianteira na descida joga o carro para fora do traçado."
+      },
+      "2": {
+        "name": "Curva 2 (Grampo Sul)",
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Modulação contínua após a T1.",
+        "kerbAdvice": "Abrace a zebra interna esquerda e use toda a largura na saída.",
+        "drivingTip": "Define a aceleração curta rumo ao setor leste da extensão completa.",
+        "trap": "Acelerar cedo demais destraciona a traseira na subida."
+      },
+      "4": {
+        "name": "Curva 4 (Leste)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada breve no fim da reta leste.",
+        "kerbAdvice": "Zebra direita baixa aceita toque leve.",
+        "drivingTip": "Entrada rápida do setor externo leste antes do gancho da T5.",
+        "trap": "Entrar rápido demais prejudica o retorno fechado da T5."
+      },
+      "5": {
+        "name": "Curva 5 (Extremo Leste)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m após a T4.",
+        "kerbAdvice": "Abrace o interno esquerdo evitando sair largo na terra.",
+        "drivingTip": "Grampo que devolve o traçado completo em direção ao miolo central.",
+        "trap": "Perder tração na saída custa tempo na subida de retorno."
+      },
+      "8": {
+        "name": "Curva 8 (Retorno)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem forte na junção da extensão com o miolo.",
+        "kerbAdvice": "Respeite a zebra direita interna e prepare a transição para a T9.",
+        "drivingTip": "Curva fechada à direita que exige paciência no freio para alinhar a subida do miolo.",
+        "trap": "Frear tarde no retorno deixa o carro preso para a T9."
+      },
+      "10": {
+        "name": "Curva 10",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Controle de acelerador após a T9.",
+        "kerbAdvice": "Mantenha trajetória firme sem sair dos limites.",
+        "drivingTip": "Trecho técnico em curva à direita que conduz ao setor norte.",
+        "trap": "Sair muito aberto compromete a entrada da T11."
+      },
+      "13": {
+        "name": "Curva 13 (Norte)",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem moderada em subida antes da curva à esquerda.",
+        "kerbAdvice": "Zebra interna esquerda aceita toque suave.",
+        "drivingTip": "Inicia o retorno no topo norte do autódromo.",
+        "trap": "Entrar rápido demais empurra para fora antes da T14."
+      },
+      "14": {
+        "name": "Curva 14 (Ferradura Norte)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "2ª–3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Modulação após a T13.",
+        "kerbAdvice": "Abrace o interno esquerdo para acelerar cedo.",
+        "drivingTip": "Ponto mais ao norte do circuito; saída limpa embala toda a descida.",
+        "trap": "Acelerar cedo causa subesterço e atrasa a saída."
+      },
+      "18": {
+        "name": "Curva 18 (Entrada da Reta)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m antes da última esquerda.",
+        "kerbAdvice": "Use toda a largura até o muro dos boxes na saída.",
+        "drivingTip": "Curva mais decisiva da volta: dita a velocidade em toda a reta dos boxes.",
+        "trap": "Patinação na saída custa tempo até a freada da Curva 1."
+      }
+    }
+  },
+  "notes": "Traçado completo (4.420 m, 18 curvas, anti-horário) montado com ways OSM 583743501 + 1422286879 via segments explícitos (mede 4.421 m, +0,02%). Traçado curto (3.330 m, 16 curvas, anti-horário) usa o way fechado 583743501 (mede 3.305 m, -0,75%). Largada colocada no ponto médio da reta diagonal paralela ao pit lane OSM (way 677318164). Recorde da Stock Car (1:21.257, Thiago Camilo, 2024) atribuído ao traçado curto de 3,33 km."
+}

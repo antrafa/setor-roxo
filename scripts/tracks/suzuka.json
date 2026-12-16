@@ -124,6 +124,34 @@
           "lon": 136.5366418,
           "lat": 34.8460867
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.324
+        ],
+        [
+          0.324,
+          0.632
+        ],
+        [
+          0.632,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta até 130R",
+          "startMarker": 0.7,
+          "endMarker": 0.84,
+          "sector": 3
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.955,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -156,7 +184,64 @@
         "description": "Clássica corrida japonesa de longa duração que combina desgaste extremo nos Esses com disputa tática até o anoitecer.",
         "simHighlight": "Evento especial de 10h/1000 km muito popular no ACC e iRacing."
       }
-    ]
+    ],
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "1962",
+        "title": "Pista de testes da Honda",
+        "description": "Projetado por John Hugenholtz como pista de testes exclusiva em formato em oito com viaduto.",
+        "lengthChange": "6,004 km"
+      },
+      {
+        "year": "1987",
+        "title": "Chegada da Fórmula 1",
+        "description": "Estreia definitiva no calendário da F1 e adição posterior da chicane Casio Triangle.",
+        "lengthChange": "5,859 km"
+      },
+      {
+        "year": "2003",
+        "title": "Modificação na 130R e Casio",
+        "description": "130R suavizada para dois raios de alta velocidade e chicane final recuada.",
+        "lengthChange": "5,807 km"
+      }
+    ],
+    "cornersOverride": {
+      "1": {
+        "isPriority": true,
+        "trap": "Entrar rápido na T1 compromete completamente a frenagem e o ângulo para a T2."
+      },
+      "3": {
+        "isPriority": true,
+        "trap": "Perder o ritmo na primeira perna dos Esses arruína as quatro curvas seguintes."
+      },
+      "7": {
+        "isPriority": true,
+        "trap": "Sair largo na brita externa ou perder embalo antes de Degner 1."
+      },
+      "8": {
+        "trap": "Tocar a zebra alta interna ou sair na brita externa em alta velocidade."
+      },
+      "9": {
+        "isPriority": true,
+        "trap": "Sair na brita externa de Degner 2 ou acelerar cedo antes da saída."
+      },
+      "11": {
+        "trap": "Travar a dianteira na descida curta do Hairpin e espalhar na saída."
+      },
+      "13": {
+        "isPriority": true,
+        "trap": "Sacrificar a segunda perna de Spoon custa velocidade por toda a reta até 130R."
+      },
+      "15": {
+        "isPriority": true,
+        "trap": "Toque excessivo na zebra interna ou erro de trajetória acima de 290 km/h."
+      },
+      "16": {
+        "isPriority": true,
+        "trap": "Pular nos limitadores da Casio Triangle e desestabilizar a saída para a reta."
+      }
+    }
   },
   "notes": "Corrigido: GT World Challenge Asia não corre em Suzuka desde 2024 (a Wikipedia lista a volta para 2027); as 1000 km de Suzuka saíram da Super GT e voltaram em 2025 como etapa do IGTC, em setembro. Não verificados: raios de 85 m/340 m da 130R após 2003 e a afirmação sobre equilíbrio entre curvas à esquerda e à direita. Âncoras das curvas (reparo de dez/2026): os pontos de curva do track-atlas ficavam na saída de cada curva e Degner 1 e 2 apareciam como esquerdas; refeitas as 18 âncoras no ápice medido pela curvatura da linha central do atlas, na numeração oficial (F1). Largada: ponto start_finish do track-atlas (o OSM não marca a linha), precisão ~50 m. A curva 12 (direita longa antes da Spoon) tem dois trechos de curvatura; a âncora fica no primeiro."
 }

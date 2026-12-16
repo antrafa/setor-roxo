@@ -1,0 +1,286 @@
+{
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Aut%C3%B3dromo_Internacional_Nelson_Piquet_(Bras%C3%ADlia)",
+    "https://www.openstreetmap.org/way/32900091"
+  ],
+  "osmLayouts": [
+    {
+      "id": "misto",
+      "name": "Traçado Misto",
+      "kind": "ways",
+      "osm_ids": [
+        32900091
+      ],
+      "segments": [
+        [
+          32900091,
+          370528770,
+          1102290736
+        ]
+      ],
+      "resample": 220
+    }
+  ],
+  "layouts": {
+    "misto": {
+      "name": "Traçado Misto",
+      "lengthM": 5476,
+      "corners": 12,
+      "direction": "clockwise",
+      "startFinish": [
+        -47.8998673,
+        -15.7786325
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "lon": -47.902203,
+          "lat": -15.777947
+        },
+        {
+          "number": 2,
+          "lon": -47.89925,
+          "lat": -15.777576
+        },
+        {
+          "number": 3,
+          "lon": -47.896997,
+          "lat": -15.775965
+        },
+        {
+          "number": 4,
+          "lon": -47.897119,
+          "lat": -15.7736
+        },
+        {
+          "number": 5,
+          "lon": -47.90196,
+          "lat": -15.77406
+        },
+        {
+          "number": 6,
+          "lon": -47.900064,
+          "lat": -15.7755
+        },
+        {
+          "number": 7,
+          "lon": -47.897471,
+          "lat": -15.774543
+        },
+        {
+          "number": 8,
+          "lon": -47.901249,
+          "lat": -15.776664
+        },
+        {
+          "number": 9,
+          "lon": -47.9029,
+          "lat": -15.774165
+        },
+        {
+          "number": 10,
+          "lon": -47.896833,
+          "lat": -15.771897
+        },
+        {
+          "number": 11,
+          "lon": -47.895711,
+          "lat": -15.779523
+        },
+        {
+          "number": 12,
+          "lon": -47.899557,
+          "lat": -15.778601
+        }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.34
+        ],
+        [
+          0.34,
+          0.68
+        ],
+        [
+          0.68,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta Oposta / Anel Externo",
+          "startMarker": 0.74,
+          "endMarker": 0.885,
+          "sector": 3
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.91,
+          "endMarker": 1.0,
+          "sector": 3
+        }
+      ]
+    }
+  },
+  "editorial": {
+    "name": "Autódromo Internacional Nelson Piquet (Brasília)",
+    "aka": [
+      "Brasília",
+      "Autódromo de Brasília",
+      "Nelson Piquet DF"
+    ],
+    "countryCode": "BR",
+    "countryNamePt": "Brasil",
+    "city": "Brasília",
+    "region": "DF",
+    "openedYear": 1974,
+    "elevationM": 1172,
+    "trackType": "Autódromo permanente",
+    "circuitStatus": "ativo",
+    "circuitKind": "Permanente",
+    "fiaGrade": "Nacional / Clube",
+    "difficulty": "Intermediário",
+    "categories": [
+      "Stock Car",
+      "Clássicos",
+      "GT3"
+    ],
+    "simulators": [
+      "AMS2",
+      "Assetto Corsa"
+    ],
+    "summary": "Clássico de 5,476 km e 12 curvas no centro da capital federal: mistura miolo sinuoso de média velocidade com retas longas no contorno externo a mais de 1.100 m de altitude.",
+    "history": [
+      "Inaugurado em 3 de fevereiro de 1974 com um Grande Prêmio extracampeonato de Fórmula 1 vencido por Emerson Fittipaldi, logo ao lado do Estádio Mané Garrincha.",
+      "Em 1987 foi rebatizado em homenagem ao tricampeão mundial Nelson Piquet. Por décadas recebeu Stock Car, Fórmula Truck e grandes provas brasileiras de endurance.",
+      "Após longo período fechado para reformas estruturais, passou por revitalização completa para retornar ao calendário nacional."
+    ],
+    "historyTimeline": [
+      {
+        "year": "1974",
+        "title": "Inauguração com corrida da Fórmula 1",
+        "description": "Abertura oficial com o GP Presidente Médici vencido por Emerson Fittipaldi.",
+        "lengthChange": "5,476 km"
+      },
+      {
+        "year": "1987",
+        "title": "Homenagem a Nelson Piquet",
+        "description": "Autódromo recebe o nome do piloto brasiliense após o tricampeonato na F1.",
+        "lengthChange": "5,476 km"
+      },
+      {
+        "year": "2024+",
+        "title": "Revitalização e retomada nacional",
+        "description": "Reforma de asfalto, drenagem e área de escape para retorno das grandes categorias brasileiras.",
+        "lengthChange": "5,384–5,476 km"
+      }
+    ],
+    "trivia": [
+      "Junto de Interlagos e Jacarepaguá, é um dos três autódromos brasileiros que já receberam carros de Fórmula 1.",
+      "A 1.172 m de altitude no Planalto Central, o ar mais seco e rarefeito reduz o arrasto e exige acerto fino de refrigeração.",
+      "O traçado misto possui exatamente 6 curvas para a direita e 6 para a esquerda."
+    ],
+    "technicalProfile": {
+      "downforce": "Médio-baixo — longos trechos de aceleração no contorno externo pedem boa velocidade final",
+      "braking": "Médio-alto — freadas fortes na Curva 1, no retorno da T4 e no fim da reta externa (T11)",
+      "tyreWear": "Médio — exigência equilibrada entre os dois lados no miolo",
+      "overtaking": "Concentrado na freada da Curva 1 e na Curva 11 após a longa reta do anel externo",
+      "weatherNote": "Clima seco do cerrado na maior parte do ano, com alta temperatura de pista à tarde."
+    },
+    "classGuides": {
+      "gt3": "Equilibre a carga aerodinâmica para não perder velocidade no trecho rápido do contorno norte/leste, mantendo precisão nas freadas longas do miolo.",
+      "f1": "Aproveite o embalo das curvas de alta no anel externo e priorize saídas limpas da T4 e T11."
+    },
+    "commonMistakes": [
+      "Frear tarde na Curva 1 e perder o posicionamento para o contorno contínuo da T2–T3.",
+      "Exagerar na velocidade de entrada da T5 e comprometer a saída para a T6.",
+      "Perder a referência de frenagem no fim da longa reta do anel externo (T11)."
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Curva 1",
+        "isPriority": true,
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m no fim da reta dos boxes.",
+        "kerbAdvice": "Tangencie a zebra interna à direita sem espalhar na saída.",
+        "drivingTip": "Freada forte à direita que dá acesso ao setor fluido da T2–T3.",
+        "trap": "Passar do ponto na freada deixa o carro sem ângulo para a sequência à esquerda."
+      },
+      "4": {
+        "name": "Curva 4",
+        "isPriority": true,
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem firme após a curva rápida à esquerda.",
+        "kerbAdvice": "Abrace o interno esquerdo preparando a reta curta até a T5.",
+        "drivingTip": "Curva fechada à esquerda que abre a entrada no miolo interno.",
+        "trap": "Subesterço de entrada atrasa toda a aceleração rumo à T5."
+      },
+      "5": {
+        "name": "Curva 5 (Miolo Oeste)",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m antes da esquerda fechada.",
+        "kerbAdvice": "Zebra esquerda baixa; deixe o carro fluir para a T6.",
+        "drivingTip": "Curva técnica no miolo que precede a longa tomada até a T7.",
+        "trap": "Acelerar cedo demais empurra para fora antes da T6."
+      },
+      "7": {
+        "name": "Curva 7 (Retorno Leste)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem moderada na aproximação pela esquerda.",
+        "kerbAdvice": "Abrace o apex direito e saia firme rumo ao lado oeste.",
+        "drivingTip": "Grampo à direita no miolo central que dita o ritmo até a T9.",
+        "trap": "Patinação na saída custa tempo na diagonal do miolo."
+      },
+      "9": {
+        "name": "Curva 9 (Saída para o Anel Externo)",
+        "isPriority": true,
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada breve antes da direita que devolve ao anel externo.",
+        "kerbAdvice": "Use toda a largura à esquerda na saída.",
+        "drivingTip": "Saída perfeita aqui gera velocidade em toda a longa curva e reta norte.",
+        "trap": "Sair lento demais desperdiça todo o trecho rápido do anel externo."
+      },
+      "10": {
+        "name": "Curva 10 (Norte Externa)",
+        "gearGt3": "5ª–6ª",
+        "gearF1": "7ª–8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pé embaixo contornando o anel externo à direita.",
+        "kerbAdvice": "Mantenha linha limpa e suave com mínimo ângulo de volante.",
+        "drivingTip": "Curva veloz que emenda na reta oposta até a freada da Curva 11.",
+        "trap": "Corrigir volante no meio da curva cria arrasto desnecessário."
+      },
+      "11": {
+        "name": "Curva 11 (Entrada da Reta)",
+        "isPriority": true,
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100–120 m no fim da reta do anel externo.",
+        "kerbAdvice": "Abrace o interno direito e aproveite a pista na saída.",
+        "drivingTip": "Última grande freada da volta e ponto clássico de ultrapassagem para a reta dos boxes.",
+        "trap": "Travar as rodas após mais de 240 km/h joga o carro para fora."
+      }
+    }
+  },
+  "notes": "Geometria pelo way OSM 32900091 restrito ao laço fechado principal (nós 370528770..1102290736, excluindo o prolongamento final 98..102; mede 5.352 m, -2,26% de 5.476 m). Sentido horário (6 direita, 6 esquerda). Largada no trecho sul da reta dos boxes."
+}

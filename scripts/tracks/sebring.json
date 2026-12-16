@@ -116,6 +116,28 @@
           "lon": -81.3576018,
           "lat": 27.4492381
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.35
+        ],
+        [
+          0.35,
+          0.67
+        ],
+        [
+          0.67,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Ullman Straight",
+          "startMarker": 0.74,
+          "endMarker": 0.91,
+          "sector": 3
+        }
       ]
     }
   },
@@ -138,7 +160,126 @@
         "description": "Clássico brutal no piso de concreto e asfalto ondulado da Flórida. O famoso lema 'Respect the Bumps' resume a exigência mecânica na Curva 1 e na Sunset Bend.",
         "simHighlight": "Evento Especial oficial do iRacing em Março e presença forte no LMU e AMS2."
       }
-    ]
+    ],
+    "fiaGrade": "FIA Grade 2",
+    "historyTimeline": [
+      {
+        "year": "1950",
+        "title": "Base Aérea de Hendricks Field",
+        "description": "Primeira corrida aproveitando pistas de pouso em placas de concreto e vias de ligação da Segunda Guerra.",
+        "lengthChange": "8,369 km"
+      },
+      {
+        "year": "1991",
+        "title": "Traçado moderno de 17 curvas",
+        "description": "Reformulação do hairpin e do miolo mantendo o asfalto misto com placas de concreto na T1 e na T17.",
+        "lengthChange": "6,019 km"
+      }
+    ],
+    "cornersOverride": {
+      "1": {
+        "isPriority": true,
+        "trap": "As emendas de concreto fazem o carro quicar na freada e sair de frente."
+      },
+      "3": {
+        "name": "Curva 3",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem breve na saída da T2.",
+        "kerbAdvice": "Zebra plana à esquerda; prepare rápido a direita da T4.",
+        "drivingTip": "Início do complexo técnico T3–T5 antes de Big Bend.",
+        "trap": "Entrar rápido demais compromete a troca de direção da T4."
+      },
+      "5": {
+        "name": "Curva 5",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve redução antes da esquerda.",
+        "kerbAdvice": "Mantenha linha fechada para já abrir Big Bend.",
+        "drivingTip": "Última perna do miolo inicial que desemboca na curva longa à direita.",
+        "trap": "Sair aberto demais estraga a entrada de Big Bend."
+      },
+      "6": {
+        "name": "Big Bend (T6)",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Sem frenagem forte; controle de aceleração.",
+        "kerbAdvice": "Respeite a zebra direita.",
+        "drivingTip": "Curva de raio longo que abre a reta curta antes do Hairpin T7.",
+        "trap": "Deixar o carro escorregar para fora tira tração na reta até o Hairpin."
+      },
+      "7": {
+        "isPriority": true,
+        "trap": "Freada suja no asfalto ondulado faz perder o apex interno e comprometer a aceleração."
+      },
+      "10": {
+        "name": "Cunningham Corner (T10)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem firme após a curva 9.",
+        "kerbAdvice": "Cuidado com as ondulações e o muro interno.",
+        "drivingTip": "Curva em L à direita no miolo; atrase o apex para acelerar rápido.",
+        "trap": "Subesterço prolongado atrasa a retomada de aceleração."
+      },
+      "13": {
+        "name": "Tower Turn (T13)",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada curta em leve diagonal.",
+        "kerbAdvice": "Zebra interna direita baixa.",
+        "drivingTip": "Curva chave do segundo setor antes da reta curta para Bishop Bend.",
+        "trap": "Perder tração na saída custa tempo até a T14."
+      },
+      "14": {
+        "name": "Bishop Bend (T14)",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve alívio antes da esquerda.",
+        "kerbAdvice": "Cuidado com as zebras irregulares na saída.",
+        "drivingTip": "Curva rápida à esquerda que leva à seção final do aeroporto.",
+        "trap": "Escapar na parte externa suja o pneu antes do Le Mans Curve."
+      },
+      "15": {
+        "name": "The S (T15)",
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Modulação leve antes da transição.",
+        "kerbAdvice": "Use o mínimo de zebra necessária para não quicar.",
+        "drivingTip": "Preparação rápida para o retorno na Le Mans Curve.",
+        "trap": "Desestabilizar o carro antes da T16."
+      },
+      "16": {
+        "name": "Le Mans Curve (T16)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 100 m antes da direita fechada.",
+        "kerbAdvice": "Abrace o interno e acelere forte para a Ullman Straight.",
+        "drivingTip": "Saída aqui define toda a velocidade até Sunset Bend.",
+        "trap": "Patinar na saída custa tempo em toda a longa Ullman Straight."
+      },
+      "17": {
+        "isPriority": true,
+        "trap": "Bater o fundo nas placas de concreto e ser jogado contra o muro externo à esquerda."
+      }
+    }
   },
   "notes": "Só o traçado wec (o imsa é idêntico e será descartado pelo gerador). Comprimento oficial 3,74 mi = 6,019 km (o track-atlas mede 5.954 m, 1,1% abaixo). Recorde: Derani 1:45.489 (2024) → Kobayashi 1:41.800, Toyota TS050, 1000 Milhas de Sebring de 2019 (Wikipedia). O airaceengineer mostra 24 curvas (contagem de jogo); usei 17. Não verificado: 'metade do piso ainda é concreto original'. Reparo das curvas (dez/2026): sentido e largada do track-atlas conferem com o mapa da Wikipedia (Commons, 2015); largada = ponto start_finish do atlas, ~15 m da bandeira do mapa (o OSM não tem nó de largada). Das 17 curvas, a T6 (Big Bend) estava ~110 m adiante, na saída da curva longa, e a T2 ~45 m antes da dobra; as demais estavam a menos de 20 m do ápice. Âncoras na numeração do mapa da Wikipedia. Nome da T6: o atlas dizia 'Gurney Bend', o mapa da Wikipedia diz 'Big Bend' (adotado). Nomes Cunningham, Gendebien e Le Mans Curve vêm do atlas, não conferidos em segunda fonte. Atenção: o comprimento medido na geometria (5.842 m) fica 2,9% abaixo de lengthM 6.019, quase no limite de 3% do build."
 }

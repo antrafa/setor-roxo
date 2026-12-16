@@ -76,6 +76,40 @@
           "lon": 14.7706056,
           "lat": 47.2213367
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.22
+        ],
+        [
+          0.22,
+          0.62
+        ],
+        [
+          0.62,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Subida para Remus (T3)",
+          "startMarker": 0.11,
+          "endMarker": 0.305,
+          "sector": 2
+        },
+        {
+          "name": "Reta para Schlossgold (T4)",
+          "startMarker": 0.325,
+          "endMarker": 0.5,
+          "sector": 2
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.93,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -89,7 +123,8 @@
         "dangerLevel": "Baixo",
         "brakingPoint": "Sem frenagem",
         "kerbAdvice": "Sem zebra de referência; mantenha o carro reto na subida.",
-        "drivingTip": "Dobra leve na subida feita de pé embaixo, a caminho da freada da Remus (T3)."
+        "drivingTip": "Dobra leve na subida feita de pé embaixo, a caminho da freada da Remus (T3).",
+        "trap": "Desalinhar o carro antes da freada em aclive da Remus."
       },
       "3": {
         "name": "Remus Kurve (T3)",
@@ -100,8 +135,28 @@
         "brakingPoint": "Placa de 100 m no topo da subida",
         "kerbAdvice": "Morda o apex interno direito e deixe o carro abrir na descida.",
         "drivingTip": "Maior ponto de ultrapassagem da pista. Se defender o interno, garanta tração limpa na saída."
+      },
+      "1": {
+        "isPriority": true,
+        "trap": "Patinação na saída ou limite de pista na zebra externa custam tempo na subida até a T3."
+      },
+      "4": {
+        "isPriority": true,
+        "trap": "Freada em descida onde é muito fácil travar e espalhar na saída."
+      },
+      "6": {
+        "trap": "Limite de pista muito rígido na saída esquerda após a rápida entrada."
+      },
+      "9": {
+        "isPriority": true,
+        "trap": "Exceder o limite de pista à esquerda em alta velocidade anula a volta."
+      },
+      "10": {
+        "isPriority": true,
+        "trap": "Acelerar cedo na descida joga o carro para fora dos limites na saída para a reta."
       }
-    }
+    },
+    "fiaGrade": "FIA Grade 1"
   },
   "notes": "Corrigido: a dica curada da Remus (T3) estava presa à curva 2 desenhada, que é a dobra da subida; movi a dica para a curva 3 e escrevi para a curva 2 uma dica curta de dobra de pé embaixo. A Wikipedia separa um traçado '2025–presente' de 4,326 km com recorde de Piastri (1:07.924), mas a própria nota diz que o traçado é o mesmo e só mudou a medição; mantive 4,318 km (F1/airaceengineer) e o recorde de Sainz 1:05.619 de 2020. Atenção: o track-atlas desenha a curva 10 como esquerda; T9 e T10 são direitas, conferir a geometria. Não verificado: '60 m de subida da T1 à T3'. Âncoras das curvas (reparo de dez/2026): a numeração do atlas confere com a oficial, mas a curva 10 estava marcada como esquerda e os pontos fora do ápice; refeitas no ápice medido. Pela linha central do atlas a curva 2 (dobra na subida) é uma leve esquerda. A curva 9 (Jochen Rindt) tem dois trechos de curvatura; a âncora fica entre eles. Largada: ponto start_finish do track-atlas, precisão ~50 m."
 }

@@ -100,6 +100,28 @@
           "lon": 4.539141,
           "lat": 52.384823
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.31
+        ],
+        [
+          0.31,
+          0.64
+        ],
+        [
+          0.64,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.89,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -111,10 +133,28 @@
     ],
     "cornersOverride": {
       "1": {
-        "name": "Tarzanbocht"
+        "name": "Tarzanbocht",
+        "isPriority": true,
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 75–100 m no fim da reta dos boxes.",
+        "kerbAdvice": "Abrace o apex interno inclinado; é possível fazer linhas alternativas por fora em disputa.",
+        "drivingTip": "Hairpin largo com leve inclinação positiva que permite duas linhas na disputa.",
+        "trap": "Frear tarde demais empurra o carro para a brita externa."
       },
       "3": {
-        "name": "Hugenholtzbocht"
+        "name": "Hugenholtzbocht",
+        "isPriority": true,
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve frenagem logo após a saída de Gerlachbocht.",
+        "kerbAdvice": "Use o banking de 19° na parte interna ou média para girar o carro.",
+        "drivingTip": "A inclinação progressiva permite acelerar muito mais cedo rumo a Hunserug.",
+        "trap": "Subir alto demais no banking sem apoio faz o carro sair de frente."
       },
       "4": {
         "name": "Hunserug"
@@ -123,27 +163,121 @@
         "name": "Curva 5"
       },
       "6": {
-        "name": "Slotemakerbocht"
+        "name": "Slotemakerbocht",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª–7ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pé embaixo em F1; leve alívio em GT3.",
+        "kerbAdvice": "Mantenha a linha firme à direita sobre a crista.",
+        "drivingTip": "Curva rápida sobre a duna antes da descida de Scheivlak.",
+        "trap": "Areia e vento no topo reduzem a aderência traseira repentinamente."
       },
       "9": {
-        "name": "Curva 9 (antiga Renault)"
+        "name": "Curva 9 (antiga Renault)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve redução mantendo o carro compacto à direita.",
+        "kerbAdvice": "Zebra baixa à direita.",
+        "drivingTip": "Prepare o posicionamento à direita para a freada da CM.com (T10).",
+        "trap": "Espalhar demais deixa pouco espaço para frear reto na T10."
       },
       "10": {
-        "name": "CM.com (antiga Vodafone)"
+        "name": "CM.com (antiga Vodafone)",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem firme após a curva 9.",
+        "kerbAdvice": "Use o apex esquerdo e evite a brita externa na saída.",
+        "drivingTip": "Curva fechada à esquerda que abre uma reta curta até a chicane Hans Ernst.",
+        "trap": "Travar a roda interna dianteira na entrada em leve curva."
       },
       "11": {
-        "name": "Hans Ernstbocht 1"
+        "name": "Hans Ernstbocht 1",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m antes da chicane direita-esquerda.",
+        "kerbAdvice": "Zebra direita aceita ataque moderado para alinhar a T12.",
+        "drivingTip": "Sacrifique a T11 para sair rápido na T12.",
+        "trap": "Pular alto na zebra interna faz o carro escapar na saída."
       },
       "12": {
         "name": "Hans Ernstbocht 2"
       },
       "13": {
-        "name": "Curva 13 (antiga Kumho)"
+        "name": "Curva 13 (antiga Kumho)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque breve antes de apontar à direita.",
+        "kerbAdvice": "Abrace o interno para já entrar embalado no banking final.",
+        "drivingTip": "Prepare a trajetória limpa para entrar em alta na Arie Luyendykbocht.",
+        "trap": "Saída aberta reduz a linha ideal para atacar o banking da última curva."
       },
       "14": {
-        "name": "Arie Luyendykbocht"
+        "name": "Arie Luyendykbocht",
+        "isPriority": true,
+        "gearGt3": "5ª–6ª",
+        "gearF1": "8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Pé embaixo apoiado no banking de 18°.",
+        "kerbAdvice": "Mantenha linha média/baixa no banking para fazer menos distância.",
+        "drivingTip": "Curva inclinada de pé embaixo que gera enorme força lateral até a reta dos boxes.",
+        "trap": "Sair alto demais perto do muro ou sobrecarregar o pneu dianteiro esquerdo."
+      },
+      "7": {
+        "name": "Scheivlak",
+        "isPriority": true,
+        "gearGt3": "4ª",
+        "gearF1": "6ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Toque rápido de freio logo antes da crista cega.",
+        "kerbAdvice": "Não exagere na zebra externa à esquerda — brita imediata.",
+        "drivingTip": "Uma das curvas mais técnicas da pista: entrada cega em descida onde a frente precisa morder cedo.",
+        "trap": "Entrar rápido demais leva direto à caixa de brita externa."
+      },
+      "8": {
+        "name": "Mastersbocht",
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem moderada na descida após Scheivlak.",
+        "kerbAdvice": "Use a zebra interna à direita.",
+        "drivingTip": "Curva média à direita antes da sequência fluida até a Curva 10.",
+        "trap": "Acelerar cedo causa subesterço e joga o carro para fora."
       }
-    }
+    },
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "1948",
+        "title": "Inauguração nas dunas",
+        "description": "Circuito construído nas dunas do Mar do Norte logo após a Segunda Guerra Mundial.",
+        "lengthChange": "4,193 km"
+      },
+      {
+        "year": "1999",
+        "title": "Reconfiguração moderna",
+        "description": "Extensão ampliada e criação de novos trechos de ligação interna.",
+        "lengthChange": "4,307 km"
+      },
+      {
+        "year": "2020",
+        "title": "Reforma com curvas inclinadas (Banking)",
+        "description": "Hugenholtzbocht (19°) e Arie Luyendykbocht (18°) recebem inclinação acentuada para o retorno da F1.",
+        "lengthChange": "4,259 km"
+      }
+    ]
   },
   "notes": "Nomes conferidos na lista da Wikipedia (citando o media kit FIA do GP da Holanda 2026). Erros corrigidos: 4-6 apareciam todas como 'Hondenvlak' (oficial: Hunserug, sem nome, Slotemaker), 11 aparecia como 'Hugenholtzbocht' (oficial: Hans Ernst 1). Banking: a Wikipedia diz 19° na curva 3 e 18° na 13/14 (em outro trecho cita 18° nas duas); usei 19°/18°. Trivia corrigida: dizer que 18° é 'o dobro de muitas curvas inclinadas da NASCAR' é falso (ovais da NASCAR costumam ter mais inclinação). Reparo das curvas (track-atlas): a largada do atlas ficava no ápice da Tarzanbocht, não na reta. Largada: o OSM tem duas linhas; usei a de chegada (nó 12148116710, raceway=finish); a de largada é o nó 12148116709, ~55 m à frente. Âncoras casadas com o mapa numerado da Wikipedia (Zandvoort Circuit.png), lados 1D 2D 3E 4D 5E 6D 7D 8D 9D 10E 11D 12E 13D 14D."
 }

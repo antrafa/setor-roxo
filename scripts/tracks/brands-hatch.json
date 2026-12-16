@@ -37,6 +37,13 @@
         25805012
       ],
       "resample": 220
+    },
+    {
+      "id": "indy",
+      "name": "Indy Circuit",
+      "kind": "relation",
+      "osm_id": 11248425,
+      "resample": 180
     }
   ],
   "layouts": {
@@ -109,7 +116,194 @@
           "lon": 0.256688,
           "lat": 51.357436
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.358
+        ],
+        [
+          0.358,
+          0.675
+        ],
+        [
+          0.675,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Cooper Straight",
+          "startMarker": 0.175,
+          "endMarker": 0.22,
+          "sector": 1
+        },
+        {
+          "name": "Pilgrim's Drop",
+          "startMarker": 0.34,
+          "endMarker": 0.52,
+          "sector": 2
+        },
+        {
+          "name": "Brabham Straight",
+          "startMarker": 0.9,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
+    },
+    "indy": {
+      "name": "Indy Circuit",
+      "lengthM": 1944,
+      "corners": 6,
+      "direction": "clockwise",
+      "lapRecord": {
+        "time": "0:41.912",
+        "driver": "Scott Mansell",
+        "car": "Benetton B197",
+        "year": 2004
+      },
+      "startFinish": [
+        0.260075,
+        51.3602384
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Paddock Hill Bend",
+          "lon": 0.263936,
+          "lat": 51.360767
+        },
+        {
+          "number": 2,
+          "name": "Druids",
+          "lon": 0.263846,
+          "lat": 51.357979
+        },
+        {
+          "number": 3,
+          "name": "Graham Hill Bend",
+          "lon": 0.262875,
+          "lat": 51.359988
+        },
+        {
+          "number": 4,
+          "name": "Surtees",
+          "lon": 0.258408,
+          "lat": 51.358387
+        },
+        {
+          "number": 5,
+          "name": "McLaren",
+          "lon": 0.2581221,
+          "lat": 51.3576347
+        },
+        {
+          "number": 6,
+          "name": "Clark Curve (Clearways)",
+          "lon": 0.256688,
+          "lat": 51.357436
+        }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.34
+        ],
+        [
+          0.34,
+          0.68
+        ],
+        [
+          0.68,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Cooper Straight",
+          "startMarker": 0.47,
+          "endMarker": 0.64,
+          "sector": 2
+        },
+        {
+          "name": "Brabham Straight",
+          "startMarker": 0.78,
+          "endMarker": 1.0,
+          "sector": 3
+        }
+      ],
+      "cornersOverride": {
+        "1": {
+          "name": "Paddock Hill Bend",
+          "isPriority": true,
+          "gearGt3": "3ª–4ª",
+          "gearF1": "5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Placa de 50 m antes do mergulho cego.",
+          "kerbAdvice": "Deixe o carro fluir até a zebra esquerda da saída.",
+          "drivingTip": "Curva mais emblemática da volta curta: aponte cedo e carregue velocidade para a subida.",
+          "trap": "Frear tarde na descida cega leva à caixa de brita externa."
+        },
+        "2": {
+          "name": "Druids",
+          "isPriority": true,
+          "gearGt3": "1ª–2ª",
+          "gearF1": "2ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Placa de 100 m na subida íngreme.",
+          "kerbAdvice": "Abrace o interno direito evitando patinar na descida.",
+          "drivingTip": "Principal ponto de ultrapassagem da versão Indy.",
+          "trap": "Acelerar cedo causa sobresterço descendo rumo a Graham Hill."
+        },
+        "3": {
+          "name": "Graham Hill Bend",
+          "gearGt3": "3ª",
+          "gearF1": "4ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Frenagem breve na descida.",
+          "kerbAdvice": "Zebra esquerda aceita toque limpo para embalar pela Cooper Straight.",
+          "drivingTip": "Saída aqui define a velocidade na reta oposta curta.",
+          "trap": "Espalhar na saída atrasa a aproximação da zona de atalho."
+        },
+        "4": {
+          "name": "Surtees",
+          "gearGt3": "3ª–4ª",
+          "gearF1": "5ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Toque breve antes da esquerda em subida.",
+          "kerbAdvice": "Prepare rapidamente o retorno à direita para McLaren.",
+          "drivingTip": "Na Indy, você não sobe para a floresta: dobra cedo à direita na T5.",
+          "trap": "Entrar rápido demais deixa o carro desalinhado para McLaren."
+        },
+        "5": {
+          "name": "McLaren",
+          "gearGt3": "3ª",
+          "gearF1": "4ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Modulação suave entrando à direita na ligação curta.",
+          "kerbAdvice": "Zebra direita baixa conduz ao contorno longo de Clearways.",
+          "drivingTip": "Curva de ligação que inicia o longo arco à direita de volta à Brabham Straight.",
+          "trap": "Sair aberto demais compromete a linha interna de Clark Curve."
+        },
+        "6": {
+          "name": "Clark Curve (Clearways)",
+          "isPriority": true,
+          "gearGt3": "3ª",
+          "gearF1": "4ª–5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Controle de acelerador e leve toque na entrada da longa direita.",
+          "kerbAdvice": "Use toda a largura até a zebra externa na subida da reta dos boxes.",
+          "drivingTip": "Voltas de 42s–48s no Indy exigem saída perfeita aqui para manter o ritmo.",
+          "trap": "Aliviar no meio da subida custa tempo em toda a Brabham Straight."
+        }
+      }
     }
   },
   "editorial": {
@@ -118,6 +312,133 @@
       "driver": "Adam Carroll",
       "car": "A1GP Ferrari",
       "year": 2009
+    },
+    "fiaGrade": "FIA Grade 2",
+    "historyTimeline": [
+      {
+        "year": "1950",
+        "title": "Primeiras corridas em asfalto",
+        "description": "O antigo traçado de grama em Kent é pavimentado no formato base do circuito Indy.",
+        "lengthChange": "1,944 km"
+      },
+      {
+        "year": "1960",
+        "title": "Extensão pela floresta (GP)",
+        "description": "Abertura da seção externa com Hawthorn, Westfield e Dingle Dell para receber a Fórmula 1.",
+        "lengthChange": "4,265 km"
+      },
+      {
+        "year": "2003",
+        "title": "Criação da Sheene Curve",
+        "description": "Reconfiguração da chicane Dingle Dell para o contorno único atual de Sheene.",
+        "lengthChange": "3,916 km"
+      }
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "Paddock Hill Bend",
+        "isPriority": true,
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Logo após a placa de 50 m/2, já começando a apontar para o mergulho cego.",
+        "kerbAdvice": "Zebra direita aceita toque limpo; deixe o carro escorregar até a zebra esquerda da descida.",
+        "drivingTip": "Curva icônica em queda cega: o carro comprime forte no fundo antes da subida para Druids.",
+        "trap": "Frear tarde na descida cega leva direto para a caixa de brita externa."
+      },
+      "2": {
+        "name": "Druids",
+        "isPriority": true,
+        "gearGt3": "1ª–2ª",
+        "gearF1": "2ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 100 m na forte subida após Paddock Hill.",
+        "kerbAdvice": "Abrace o apex direito e prepare a descida para Graham Hill.",
+        "drivingTip": "Hairpin mais lento e principal ponto de ultrapassagem da pista.",
+        "trap": "Acelerar cedo na saída destraciona na descida."
+      },
+      "3": {
+        "name": "Graham Hill Bend",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem breve na descida antes da esquerda.",
+        "kerbAdvice": "Use a zebra interna esquerda e aproveite o espaço até a Cooper Straight.",
+        "drivingTip": "Curva à esquerda que abre a pequena reta até Surtees.",
+        "trap": "Sair muito aberto tira ritmo para Surtees."
+      },
+      "4": {
+        "name": "Surtees",
+        "isPriority": true,
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque breve de freio antes da esquerda em leve subida.",
+        "kerbAdvice": "Não monte alto na zebra interna; priorize tração na saída.",
+        "drivingTip": "Decisiva no GP: ela abre toda a descida veloz pela floresta rumo a Hawthorn.",
+        "trap": "Sair lento ou na grama externa custa tempo em toda a reta da floresta."
+      },
+      "5": {
+        "name": "Hawthorn Bend",
+        "isPriority": true,
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Leve toque ou redução rápida na descida veloz.",
+        "kerbAdvice": "Zebra direita baixa; atenção aos limites de pista na saída.",
+        "drivingTip": "Curva de altíssima velocidade com compressão antes da freada de Westfield.",
+        "trap": "Escapar na grama externa em alta velocidade."
+      },
+      "6": {
+        "name": "Westfield Bend",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Frenagem curta na entrada cega sobre o topo.",
+        "kerbAdvice": "Evite a saída larga à esquerda.",
+        "drivingTip": "Curva cega à direita na floresta; confie no ponto de entrada.",
+        "trap": "O carro fica leve no topo e espalha fácil se entrar com excesso."
+      },
+      "7": {
+        "name": "Sheene Curve",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Leve alívio ou redução curta antes da crista.",
+        "kerbAdvice": "Mantenha-se na pista sem tocar a brita externa.",
+        "drivingTip": "Curva fluida à direita descendo para Stirlings.",
+        "trap": "Desestabilizar a traseira na descida antes da freada forte."
+      },
+      "8": {
+        "name": "Stirlings Bend",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada firme em descida antes da esquerda de 90°.",
+        "kerbAdvice": "Use a zebra esquerda e prepare a saída para Clark Curve.",
+        "drivingTip": "Última curva à esquerda antes da volta para o trecho Indy.",
+        "trap": "Freada tardia compromete a aproximação de Clark."
+      },
+      "9": {
+        "name": "Clark Curve (Clearways)",
+        "isPriority": true,
+        "gearGt3": "3ª",
+        "gearF1": "4ª–5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Toque curto de freio na entrada da longa direita.",
+        "kerbAdvice": "Use toda a largura até a zebra esquerda na subida da Brabham Straight.",
+        "drivingTip": "Curva longa à direita que abre a reta principal: paciência para acelerar limpo.",
+        "trap": "Sair de frente e aliviar na subida mata a velocidade na Brabham Straight."
+      }
     }
   },
   "notes": "O way 770743966 é o contorno da área esportiva (leisure=sports_centre), não a pista: por isso o catálogo tinha 5.435 m e sentido errado. Agora: 25 ways highway=raceway do GP (sem o atalho McLaren da Indy, pit lane, kart e rallycross); medido 3.895 m (-0,5%), horário. Extensão oficial: Wikipedia dá 3,916 km (GP desde 2003); airaceengineer dá 3,946 km; o auditor citou 3,908 km do racingcircuits.info (site bloqueou acesso, 403) — usei 3.916. Largada: nó OSM 1825805766 raceway=start-finish na Brabham Straight (precisão ~10 m). Curvas: 9 oficiais (Wikipedia/airaceengineer, 6 dir e 3 esq), nomes na ordem do airaceengineer; Dingle Dell não conta como curva própria desde 2003 (a curva foi renomeada Sheene). Recorde: o 1:09.593 de Mansell (1986) era do traçado GP antigo de 4,206 km; o do traçado atual é 1:12.276, Adam Carroll, A1GP 2009 (Wikipedia)."

@@ -111,6 +111,34 @@
           "lon": -49.189455,
           "lat": -16.722434
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.34
+        ],
+        [
+          0.34,
+          0.68
+        ],
+        [
+          0.68,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta Oposta",
+          "startMarker": 0.225,
+          "endMarker": 0.295,
+          "sector": 1
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.88,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -144,9 +172,13 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Placa de 100 m no fim da reta dos boxes",
         "kerbAdvice": "Aproveite a entrada larga; cuidado para não sair na caixa de brita externa.",
-        "drivingTip": "Curva longa à direita que embala para o contorno externo."
+        "drivingTip": "Curva longa à direita que embala para o contorno externo.",
+        "isPriority": true,
+        "trap": "Frear tarde no fim da reta longa faz perder o apex e toda a aceleração pela T2."
       },
-      "2": null,
+      "2": {
+        "trap": "Entrar muito aberto na T2 tira a velocidade de passagem pela Reta Oposta."
+      },
       "4": {
         "name": "Miolo",
         "gearGt3": "2ª",
@@ -155,15 +187,63 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Frenagem forte saindo da tangência alta",
         "kerbAdvice": "Abrace o miolo interno sem exagerar na zebra.",
-        "drivingTip": "Prepara a sequência técnica do miolo antes de voltar ao contorno externo."
+        "drivingTip": "Prepara a sequência técnica do miolo antes de voltar ao contorno externo.",
+        "trap": "Subesterço no meio da curva longa atrasa o retorno para a esquerda."
       },
-      "6": null,
+      "6": {
+        "isPriority": true,
+        "trap": "Falta de paciência na freada do Bico de Pato destrói o posicionamento para a sequência 7–8."
+      },
       "13": {
         "name": "Curva Zero",
         "kerbAdvice": "Use toda a largura até a saída sem tocar na grama.",
-        "drivingTip": "Curva decisiva para a velocidade final na reta principal."
+        "drivingTip": "Curva decisiva para a velocidade final na reta principal.",
+        "isPriority": true,
+        "trap": "Aliviar no meio da Curva Zero custa velocidade ao longo de toda a reta dos boxes."
+      },
+      "3": {
+        "name": "Mergulho",
+        "gearGt3": "4ª–5ª",
+        "gearF1": "6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve toque de freio ou redução curta após a Reta Oposta.",
+        "kerbAdvice": "Tangencie a zebra interna à direita com suavidade.",
+        "drivingTip": "Curva rápida à direita que embala para o miolo travado.",
+        "trap": "Desestabilizar a traseira na descida antes do Miolo."
+      },
+      "10": {
+        "name": "Esse (T10)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Freada breve antes da mudança rápida esquerda-direita.",
+        "kerbAdvice": "Use as zebras baixas sem desequilibrar a traseira.",
+        "drivingTip": "Prepare a saída limpa da direita (T11–T12) para embalar até a Curva Zero.",
+        "trap": "Atacar forte demais a primeira perna compromete a saída da T11."
+      },
+      "14": {
+        "name": "Curva Zero (Saída)",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Aceleração progressiva abraçando o interno à direita.",
+        "kerbAdvice": "Use toda a largura à esquerda na saída para a reta principal.",
+        "drivingTip": "Segunda parte da curva longa final: mantenha o pé cravado até a bandeirada.",
+        "trap": "Espalhar cedo na saída reduz a velocidade máxima antes da freada da Curva Um."
       }
-    }
+    },
+    "fiaGrade": "Nacional / Clube",
+    "historyTimeline": [
+      {
+        "year": "1974",
+        "title": "Inauguração em Goiânia",
+        "description": "Construído com anel externo veloz e traçado misto técnico, tornando-se casa tradicional da Stock Car e MotoGP no Brasil.",
+        "lengthChange": "3,835 km"
+      }
+    ]
   },
   "notes": "Fatos: 3.835 m, 14 curvas (9 à direita, 5 à esquerda) e longest straight 994 m vêm da página oficial da MotoGP 2026; sentido horário confirmado pela ordem dos nós OSM (oneway) e pelos mapas. A Wikipedia pt diz 13 curvas e a própria descrição da MotoGP diz 12 — usei 9+5=14 da ficha técnica. Geometria: relation OSM 15921950 (ways 288004311 + 288004307) mede 3.829 m (−0,2%). Largada: na reta principal (entre a Curva Zero e a Curva Um), a ~42% da reta a partir da Curva Zero, conforme os mapas da racingcircuits.info e do Commons; ~30 m antes do fim do pit lane OSM 879890871 — precisão estimada ±40 m. A MotoGP usa linha de largada (S) e de chegada (FL) diferentes; aqui é a de chegada. Curvas: NÃO achei mapa numerado. Numeração inferida com a restrição publicada (Curvas 11 a 4 todas à direita; 5 à esquerda entre a 5 e a 10): Curva Um = 1 e 2 (dois ápices), Mergulho = 3, Miolo = 4, Bico de Pato = 6, Esse = 10, Curva Zero = 13 e 14. As curvas 7 e 8 são dobras leves (~10°) no trecho entre o Bico de Pato e o Esse, escolhidas para fechar a conta 9D/5E — são as âncoras menos confiáveis. Nomes vêm do mapa do Commons (dados de 2008) e da racingcircuits.info. Dicas: a antiga \"2\" (Curva do Lago/Miolo) foi movida para 4 (Miolo) e o nome \"Curva do Lago\" removido (sem fonte); a antiga \"6\" (Junção/Curva da Vitória) virou 13 (Curva Zero), sem marcha nem ponto de freada, porque a Curva Zero é fechada (raio ~30 m) e a dica antiga falava em 4ª–5ª. Recorde: F3 2016 (Wikipedia en, f1mania); MotoGP 2026 fez 1:18.654 (Bezzecchi). Elevação (775 m) não conferida. cornersOverride: as chaves antigas 2, 6 do editorial-ptbr.json estão como null de propósito, para que o merge profundo apague as dicas que agora cairiam na curva errada."
 }

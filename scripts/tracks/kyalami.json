@@ -148,6 +148,34 @@
           "lon": 28.068062,
           "lat": -26.000446
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.33
+        ],
+        [
+          0.33,
+          0.66
+        ],
+        [
+          0.66,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta até Sunset",
+          "startMarker": 0.24,
+          "endMarker": 0.365,
+          "sector": 1
+        },
+        {
+          "name": "Reta dos Boxes",
+          "startMarker": 0.95,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -163,6 +191,138 @@
       "driver": "Charl Michael Visser",
       "car": "Nova Proto NP02",
       "year": 2025
+    },
+    "fiaGrade": "FIA Grade 2",
+    "historyTimeline": [
+      {
+        "year": "1961",
+        "title": "Inauguração em Midrand",
+        "description": "Aberto nos arredores de Joanesburgo a 1.500 m de altitude, sediou o GP da África do Sul por décadas.",
+        "lengthChange": "4,104 km"
+      },
+      {
+        "year": "2015",
+        "title": "Reforma completa moderna",
+        "description": "Traçado redesenhado mantendo a essência veloz e as descidas técnicas do complexo.",
+        "lengthChange": "4,522 km"
+      }
+    ],
+    "cornersOverride": {
+      "1": {
+        "name": "The Kink",
+        "gearGt3": "6ª",
+        "gearF1": "8ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Baixo",
+        "brakingPoint": "Pé embaixo antes da freada de Crowthorne.",
+        "kerbAdvice": "Tangencie o lado direito para alinhar a freada.",
+        "drivingTip": "Dobra rápida em descida antes da freada mais forte da volta.",
+        "trap": "Não endireitar o volante antes de frear para Crowthorne."
+      },
+      "2": {
+        "name": "Crowthorne",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100–120 m (lembre que a 1.500 m de altitude o carro gera menos downforce).",
+        "kerbAdvice": "Use a zebra esquerda e evite a brita externa.",
+        "drivingTip": "Principal ponto de ultrapassagem; atrase o apex para acelerar rápido descendo até o Jukskei Sweep.",
+        "trap": "Esquecer da perda de carga aerodinâmica pela altitude e travar na descida."
+      },
+      "3": {
+        "name": "Jukskei Sweep",
+        "gearGt3": "5ª",
+        "gearF1": "7ª",
+        "apexType": "Pé embaixo",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Pé embaixo descendo.",
+        "kerbAdvice": "Linha suave pela direita.",
+        "drivingTip": "Curva veloz que emenda na sequência T4–T5.",
+        "trap": "Desestabilizar o carro antes da freada da T4."
+      },
+      "5": {
+        "name": "Barbeque",
+        "gearGt3": "2ª–3ª",
+        "gearF1": "3ª–4ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem breve na entrada da segunda esquerda.",
+        "kerbAdvice": "Abrace o apex esquerdo para sair com tração máxima na reta até Sunset.",
+        "drivingTip": "Priorize totalmente a saída para aproveitar a reta longa seguinte.",
+        "trap": "Patinação na saída custa décimos até Sunset."
+      },
+      "6": {
+        "name": "Sunset",
+        "isPriority": true,
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Placa de 100 m após a reta.",
+        "kerbAdvice": "Evite a zebra externa na saída rumo a Clubhouse.",
+        "drivingTip": "Curva longa à direita onde o trail braking ajuda a apontar antes da aceleração.",
+        "trap": "Entrar rápido demais causa subesterço prolongado no meio da curva."
+      },
+      "7": {
+        "name": "Clubhouse",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m logo ao sair de Sunset.",
+        "kerbAdvice": "Zebra interna esquerda aceita toque limpo.",
+        "drivingTip": "Hairpin técnico à esquerda em subida.",
+        "trap": "Acelerar cedo demais destraciona na saída em aclive."
+      },
+      "9": {
+        "name": "The Esses",
+        "gearGt3": "4ª",
+        "gearF1": "5ª–6ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Leve redução para controlar o peso na mudança de direção.",
+        "kerbAdvice": "Zebras planas internas.",
+        "drivingTip": "Trecho rápido de transição antes de Leeukop.",
+        "trap": "Perder o ritmo na entrada compromete toda a chegada a Leeukop."
+      },
+      "10": {
+        "name": "Leeukop",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Frenagem em subida leve antes da esquerda.",
+        "kerbAdvice": "Abrace o interno para abrir a saída rumo a Mineshaft.",
+        "drivingTip": "Ponto técnico que abre a descida rápida do último setor.",
+        "trap": "Sair lento demais tira embalo até Mineshaft."
+      },
+      "12": {
+        "name": "Mineshaft",
+        "isPriority": true,
+        "gearGt3": "3ª–4ª",
+        "gearF1": "5ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Alto",
+        "brakingPoint": "Toque firme de freio sobre a crista cega antes da queda.",
+        "kerbAdvice": "Mantenha distância da brita externa.",
+        "drivingTip": "Curva cega com queda acentuada; freie antes da crista para o carro não voar sem direção.",
+        "trap": "Frear tarde sobre o topo faz o carro perder contato e espalhar para fora."
+      },
+      "16": {
+        "name": "Ingwe",
+        "isPriority": true,
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Tardio",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Placa de 75 m na descida após Cheetah.",
+        "kerbAdvice": "Use toda a zebra externa à direita na subida da reta dos boxes.",
+        "drivingTip": "Última curva do traçado: sacrifique a entrada para tracionar forte subindo a reta principal.",
+        "trap": "Errar o apex aqui compromete a velocidade em toda a reta até Crowthorne."
+      }
     }
   },
   "notes": "SENTIDO: o auditor achava horário, mas o site oficial (4,522 km, 16 curvas, 'anti-clockwise', 6 dir/10 esq), o airaceengineer e o oneway dos ways OSM dizem anti-horário — mantive anti-horário. O mapa da Wikimedia (Kyalami.svg, horário, 13 curvas) é do traçado 1989-2014, não serve. Geometria: a bbox antiga cortava o way 1359379877 (Leeukop), que sai da caixa; agora 24 ways listados, medido 4.525 m (+0,1%). Largada: nó OSM 2331688961 raceway=start-finish (precisão ~10 m). Curvas: o site oficial lista na ordem The Kink, Crowthorne, Jukskei Sweep, Turn 4, Barbeque, Sunset, Clubhouse, Turn 8, The Esses, Leeukop, Turn 11, Mineshaft, The Crocodiles, Turn 14, Cheetah, Ingwe (a ordem da página não é linear; montei a sequência casando com a ordem dos ways nomeados no OSM e com 6 dir/10 esq). Incertas: 8/9 (as duas pernas da Esses), 11/12 (uma esquerda longa com dois picos fracos; Mineshaft pode ser a direita logo antes da Crocodiles) e 14 (esquerda suave). Recorde: o editorial tinha 1:40.912 de Kelvin van der Linde (Audi GT3, 2020) sem fonte (não houve 9 Horas em 2020); a Wikipedia dá 1:40.120 de Charl Michael Visser (Nova Proto NP02, protótipo, 2025). Altitude: o site oficial dá 1.532 m (o editorial dizia 1.753 m); tirei o '17% de potência', sem fonte."

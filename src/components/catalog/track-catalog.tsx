@@ -9,6 +9,7 @@ import { Input } from "@/components/ui/input";
 import { useLocalStudyState } from "@/lib/browser-storage";
 import { cn, countryCodeToFlag } from "@/lib/utils";
 import type {
+  CircuitCategoryType,
   DifficultyLevel,
   SimulatorName,
   StudyStatus,
@@ -47,6 +48,15 @@ const DIFFICULTIES: DifficultyLevel[] = [
   "Extremo",
 ];
 
+const CIRCUIT_KINDS: CircuitCategoryType[] = [
+  "Permanente",
+  "Semipermanente",
+  "Rua",
+  "Oval",
+  "Roval",
+  "Aeródromo",
+];
+
 interface TrackCatalogProps {
   baseTracks: TrackSummary[];
   baseCornersCount: number;
@@ -64,6 +74,7 @@ export function TrackCatalog({
   const [difficulty, setDifficulty] = React.useState<DifficultyLevel | "Todas">("Todas");
   const [statusFilter, setStatusFilter] = React.useState<StudyStatus | "Todos">("Todos");
   const [countryFilter, setCountryFilter] = React.useState<string>("Todos");
+  const [kindFilter, setKindFilter] = React.useState<CircuitCategoryType | "Todos">("Todos");
   const [onlyVerified, setOnlyVerified] = React.useState(false);
 
   const tracks = React.useMemo(() => {
@@ -128,6 +139,9 @@ export function TrackCatalog({
         return false;
       }
       if (onlyVerified && track.guideMaturity !== "verificado") return false;
+      if (kindFilter !== "Todos" && track.circuitKind !== kindFilter) {
+        return false;
+      }
       if (category !== "Todas" && !track.categories.includes(category)) {
         return false;
       }
@@ -173,6 +187,7 @@ export function TrackCatalog({
     difficulty,
     statusFilter,
     countryFilter,
+    kindFilter,
     onlyVerified,
     state.studies,
   ]);
@@ -184,6 +199,7 @@ export function TrackCatalog({
     difficulty !== "Todas" ||
     statusFilter !== "Todos" ||
     countryFilter !== "Todos" ||
+    kindFilter !== "Todos" ||
     onlyVerified;
 
   function clearFilters() {
@@ -193,6 +209,7 @@ export function TrackCatalog({
     setDifficulty("Todas");
     setStatusFilter("Todos");
     setCountryFilter("Todos");
+    setKindFilter("Todos");
     setOnlyVerified(false);
   }
 
@@ -209,7 +226,13 @@ export function TrackCatalog({
           </h1>
           <p className="mt-1 text-sm text-[var(--muted)] max-w-2xl">
             Traçados reais de GPS, setores S1/S2/S3, dicas curva a curva para
-            GT3, Stock Car e F1, história e caderno salvo no seu navegador.
+            GT3, Stock Car e F1, história e caderno salvo no seu navegador.{" "}
+            <Link
+              href="/estudos"
+              className="font-medium text-[var(--accent)] hover:underline whitespace-nowrap"
+            >
+              Novo por aqui? Veja o Guia de Estudos →
+            </Link>
           </p>
         </div>
 
@@ -321,6 +344,22 @@ export function TrackCatalog({
               <option value="nao_iniciado">Não iniciadas</option>
               <option value="estudando">Estudando</option>
               <option value="dominado">Dominadas</option>
+            </select>
+
+            <select
+              aria-label="Filtrar por tipo de circuito"
+              value={kindFilter}
+              onChange={(e) =>
+                setKindFilter(e.target.value as CircuitCategoryType | "Todos")
+              }
+              className="h-9 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs font-medium text-[var(--text)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]"
+            >
+              <option value="Todos">Tipo: Todos</option>
+              {CIRCUIT_KINDS.map((kind) => (
+                <option key={kind} value={kind}>
+                  {kind}
+                </option>
+              ))}
             </select>
 
             {hasActiveFilter && (

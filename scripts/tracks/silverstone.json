@@ -3,6 +3,15 @@
     "https://en.wikipedia.org/wiki/Silverstone_Circuit",
     "https://airaceengineer.com/circuits/f1-silverstone-circuit"
   ],
+  "extraOsmLayouts": [
+    {
+      "id": "international",
+      "name": "International Circuit",
+      "kind": "relation",
+      "osm_id": 51162,
+      "resample": 180
+    }
+  ],
   "layouts": {
     "gp": {
       "lengthM": 5891,
@@ -127,7 +136,218 @@
           "lon": -1.0243101,
           "lat": 52.067564
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.314
+        ],
+        [
+          0.314,
+          0.636
+        ],
+        [
+          0.636,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Hamilton Straight",
+          "startMarker": 0.985,
+          "endMarker": 1.0,
+          "sector": 3
+        },
+        {
+          "name": "Wellington Straight",
+          "startMarker": 0.225,
+          "endMarker": 0.335,
+          "sector": 2
+        },
+        {
+          "name": "Hangar Straight",
+          "startMarker": 0.72,
+          "endMarker": 0.845,
+          "sector": 3
+        }
       ]
+    },
+    "international": {
+      "name": "International Circuit",
+      "lengthM": 2979,
+      "corners": 9,
+      "direction": "clockwise",
+      "startFinish": [
+        -1.0234791,
+        52.068267
+      ],
+      "cornerAnchors": [
+        {
+          "number": 1,
+          "name": "Abbey",
+          "lon": -1.0197186,
+          "lat": 52.0712373
+        },
+        {
+          "number": 2,
+          "name": "Farm",
+          "lon": -1.0164771,
+          "lat": 52.0712269
+        },
+        {
+          "number": 3,
+          "name": "Village",
+          "lon": -1.0132929,
+          "lat": 52.0725263
+        },
+        {
+          "number": 4,
+          "name": "The Loop",
+          "lon": -1.0123079,
+          "lat": 52.0713904
+        },
+        {
+          "number": 5,
+          "name": "Aintree Link",
+          "lon": -1.0106007,
+          "lat": 52.0707157
+        },
+        {
+          "number": 6,
+          "name": "Stowe",
+          "lon": -1.0174717,
+          "lat": 52.0635353
+        },
+        {
+          "number": 7,
+          "name": "Vale",
+          "lon": -1.0221704,
+          "lat": 52.0665537
+        },
+        {
+          "number": 8,
+          "name": "Club (Entrada)",
+          "lon": -1.0230094,
+          "lat": 52.0662316
+        },
+        {
+          "number": 9,
+          "name": "Club (Saída)",
+          "lon": -1.0243101,
+          "lat": 52.067564
+        }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.33
+        ],
+        [
+          0.33,
+          0.70
+        ],
+        [
+          0.70,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Hangar Straight",
+          "startMarker": 0.42,
+          "endMarker": 0.70,
+          "sector": 2
+        },
+        {
+          "name": "Hamilton Straight",
+          "startMarker": 0.975,
+          "endMarker": 1.0,
+          "sector": 3
+        }
+      ],
+      "cornersOverride": {
+        "1": {
+          "name": "Abbey",
+          "isPriority": true,
+          "gearGt3": "4ª–5ª",
+          "gearF1": "6ª–7ª",
+          "apexType": "Geométrico",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Toque breve ou alívio leve na entrada da direita.",
+          "kerbAdvice": "Cuidado com limite de pista na saída à esquerda.",
+          "drivingTip": "Entrada de alta velocidade no complexo Arena sul.",
+          "trap": "Subesterço em alta joga o carro para fora da pista."
+        },
+        "3": {
+          "name": "Village",
+          "gearGt3": "2ª–3ª",
+          "gearF1": "3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Placa de 75 m após Farm.",
+          "kerbAdvice": "Mantenha linha curta à direita para atacar bem The Loop.",
+          "drivingTip": "Define o posicionamento de entrada no grampo do Loop.",
+          "trap": "Frear tarde em Village destrói a tomada da T4."
+        },
+        "4": {
+          "name": "The Loop",
+          "gearGt3": "1ª–2ª",
+          "gearF1": "2ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Frenagem breve na transição após Village.",
+          "kerbAdvice": "Abrace o interno esquerdo e prepare a dobra para a Hangar Straight.",
+          "drivingTip": "Grampo mais lento do traçado International.",
+          "trap": "Patinar na saída compromete a entrada na ligação da Hangar Straight."
+        },
+        "5": {
+          "name": "Aintree Link",
+          "isPriority": true,
+          "gearGt3": "3ª–4ª",
+          "gearF1": "4ª–5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Sem frenagem forte; controle de tração contornando à direita.",
+          "kerbAdvice": "Use toda a largura à esquerda ao entrar na Hangar Straight.",
+          "drivingTip": "No traçado International, esta curva liga direto na Hangar Straight rumo a Stowe.",
+          "trap": "Perder tração na saída custa velocidade ao longo de toda a Hangar Straight."
+        },
+        "6": {
+          "name": "Stowe",
+          "isPriority": true,
+          "gearGt3": "3ª",
+          "gearF1": "4ª–5ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Alto",
+          "brakingPoint": "Placa de 100 m no fim da Hangar Straight.",
+          "kerbAdvice": "Respeite os limites de pista na saída à esquerda.",
+          "drivingTip": "Principal ponto de ultrapassagem do circuito International.",
+          "trap": "Subesterçar em alta leva para fora dos limites na saída."
+        },
+        "7": {
+          "name": "Vale",
+          "gearGt3": "2ª",
+          "gearF1": "3ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Placa de 100 m em leve descida.",
+          "kerbAdvice": "Zebra esquerda aceita ataque limpo para preparar Club.",
+          "drivingTip": "Freada forte que antecede o complexo final.",
+          "trap": "Travar as rodas na descida e chegar torto em Club."
+        },
+        "8": {
+          "name": "Club (Entrada)",
+          "isPriority": true,
+          "gearGt3": "2ª–3ª",
+          "gearF1": "3ª–4ª",
+          "apexType": "Tardio",
+          "dangerLevel": "Médio",
+          "brakingPoint": "Modulação contínua após Vale.",
+          "kerbAdvice": "Use toda a pista até o muro dos boxes na saída da T9.",
+          "drivingTip": "Priorize a tração de saída rumo à Hamilton Straight.",
+          "trap": "Acelerar cedo demais provoca saída larga e limite de pista."
+        }
+      }
     }
   },
   "editorial": {
@@ -135,7 +355,73 @@
       "As pistas de pouso e pistas perimetrais da base aérea RAF Silverstone receberam corridas já em 1948 e sediaram o primeiro Grande Prêmio oficial do Mundial de Fórmula 1 em 1950.",
       "Em 2010 ganhou o trecho Arena (Village, The Loop e Aintree, com Abbey virando curva rápida). Em 2011 a largada e os boxes passaram para a nova reta entre Club e Abbey, hoje chamada Hamilton Straight.",
       "É referência mundial de equilíbrio aerodinâmico: um carro com frente imprecisa sofre imediatamente na sequência Maggotts-Becketts-Chapel."
-    ]
+    ],
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "1948",
+        "title": "Base aérea RAF Silverstone",
+        "description": "Primeiras corridas oficiais usando pistas de pouso e estradas perimetrais da Segunda Guerra Mundial.",
+        "lengthChange": "5,905 km"
+      },
+      {
+        "year": "1991",
+        "title": "Reconfiguração moderna",
+        "description": "Criação de Maggotts–Becketts–Chapel e adaptação técnica do setor do estádio.",
+        "lengthChange": "5,226 km"
+      },
+      {
+        "year": "2010",
+        "title": "Layout Arena e novo Pit Complex",
+        "description": "Introdução do setor Arena (Abbey até Loop) e mudança da reta de largada para Hamilton Straight.",
+        "lengthChange": "5,891 km"
+      }
+    ],
+    "cornersOverride": {
+      "1": {
+        "isPriority": true,
+        "trap": "Subesterço em alta velocidade joga o carro para fora do limite de pista na saída à esquerda."
+      },
+      "3": {
+        "trap": "Frear tarde em Village destrói toda a entrada e tração em The Loop."
+      },
+      "4": {
+        "isPriority": true,
+        "trap": "Patinar na saída lenta do Loop prejudica toda a Wellington Straight."
+      },
+      "6": {
+        "trap": "Freada suja no fim da Wellington Straight faz espalhar antes de Luffield."
+      },
+      "7": {
+        "trap": "Acelerar cedo demais no longo raio de Luffield joga o carro para fora antes de Woodcote."
+      },
+      "9": {
+        "isPriority": true,
+        "trap": "Aliviar no meio de Copse ou exceder o limite de pista na saída à esquerda."
+      },
+      "10": {
+        "isPriority": true,
+        "trap": "Entrar com excesso em Maggotts atrasa todas as trocas até Chapel."
+      },
+      "11": {
+        "trap": "Perder a sincronia na direita de Becketts sacrifica a saída de Chapel."
+      },
+      "14": {
+        "isPriority": true,
+        "trap": "Sair lento em Chapel custa décimos preciosos ao longo de toda a Hangar Straight."
+      },
+      "15": {
+        "isPriority": true,
+        "trap": "Freada em alta velocidade com tendência a subesterço e punição de limite de pista na saída."
+      },
+      "16": {
+        "trap": "Travar as rodas na freada de Vale e entrar torto em Club."
+      },
+      "17": {
+        "isPriority": true,
+        "trap": "Saída lenta ou larga em Club compromete toda a aceleração pela Hamilton Straight."
+      }
+    }
   },
   "notes": "Corrigido: os boxes não foram para a reta Hamilton em 2010; o trecho Arena é de 2010 e a largada/boxes mudaram em 2011 (a Wikipedia separa 'Arena GP Circuit (2010)' e '(2011–presente)'). O nome Hamilton Straight é posterior. Não verificados: '5G' em Maggotts-Becketts e o efeito do vento citado no trivia. O airaceengineer mostra 17 curvas (contagem do jogo); usei 18, da FIA/Wikipedia. Reparo de curvas (dez/2026): os pontos de curva do track-atlas ficavam ~60 m antes do ápice e a largada do atlas ~85 m antes da linha real (perto da saída de Club). Largada: nó OSM raceway=start-finish 14443672507 na Hamilton Straight (precisão ~±15 m; coincide com o mapa do airaceengineer). Âncoras nos picos de curvatura da linha do atlas, casadas na ordem e no lado com a lista da Wikipedia (Abbey 1 … Club 17-18) e com o mapa numerado do airaceengineer (que conta 17: junta uma curva de Maggotts-Becketts). A divisão Maggotts (10) / Becketts (11-13) segue os nomes do atlas; a Wikipedia agrupa 10-13 como Maggotts e Becketts. Woodcote (8) e Club (18) são curvas leves: ápice aproximado (±30 m)."
 }

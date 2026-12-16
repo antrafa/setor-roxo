@@ -89,6 +89,34 @@
           "lon": -49.198427,
           "lat": -25.445322
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.35
+        ],
+        [
+          0.35,
+          0.68
+        ],
+        [
+          0.68,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta Oposta",
+          "startMarker": 0.27,
+          "endMarker": 0.45,
+          "sector": 2
+        },
+        {
+          "name": "Reta Principal",
+          "startMarker": 0.89,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -153,7 +181,9 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Freada mais forte da volta, em linha reta no fim da reta de quase 1 km.",
         "kerbAdvice": "Use a zebra interna à direita sem exagero para não desequilibrar o carro antes da T2.",
-        "drivingTip": "Primeira perna do S de Baixa. Termine a freada com o carro reto e aponte cedo o suficiente para estar posicionado para a T2 à esquerda."
+        "drivingTip": "Primeira perna do S de Baixa. Termine a freada com o carro reto e aponte cedo o suficiente para estar posicionado para a T2 à esquerda.",
+        "isPriority": true,
+        "trap": "Frear tarde no fim da reta de 1 km faz passar reto e perder toda a sequência T2–T4."
       },
       "3": {
         "apexType": "Tardio",
@@ -162,7 +192,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Sem nova freada forte: ajuste de velocidade herdado da T1–T2.",
         "kerbAdvice": "Zebra de saída ajuda a abrir para a T4.",
-        "drivingTip": "Saída do S de Baixa. A T3 e a T4 formam uma curva longa à direita: priorize a saída para a reta que leva à Junção."
+        "drivingTip": "Saída do S de Baixa. A T3 e a T4 formam uma curva longa à direita: priorize a saída para a reta que leva à Junção.",
+        "trap": "Entrar rápido demais abre a trajetória na T4 e prejudica a aceleração para a Junção."
       },
       "5": {
         "name": "Junção",
@@ -172,7 +203,9 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Freada forte no fim da reta de cerca de 700 m que vem do S de Baixa.",
         "kerbAdvice": "Evite a zebra interna alta na entrada do miolo.",
-        "drivingTip": "Entrada do miolo, feita em dois tempos à direita. Ponto clássico de ultrapassagem por dentro; atrase o ápice para sair bem para a T6."
+        "drivingTip": "Entrada do miolo, feita em dois tempos à direita. Ponto clássico de ultrapassagem por dentro; atrase o ápice para sair bem para a T6.",
+        "isPriority": true,
+        "trap": "Travar as rodas na freada forte após 700 m e perder a linha da T6."
       },
       "8": {
         "name": "Pinheirinho",
@@ -182,7 +215,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Freada curta no fim da descida do miolo.",
         "kerbAdvice": "Abrace a zebra interna à esquerda no segundo ápice, sem pular nela.",
-        "drivingTip": "Curva mais técnica da pista, à esquerda e de raio duplo (T8–T9). Faça o primeiro ápice com paciência e só acelere de verdade depois do segundo."
+        "drivingTip": "Curva mais técnica da pista, à esquerda e de raio duplo (T8–T9). Faça o primeiro ápice com paciência e só acelere de verdade depois do segundo.",
+        "isPriority": true,
+        "trap": "Acelerar antes do segundo ápice joga o carro na grama externa da saída."
       },
       "12": {
         "name": "Vitória",
@@ -192,9 +227,56 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Freada moderada antes do grampo que antecede a reta principal.",
         "kerbAdvice": "Use toda a zebra de saída para alongar a reta.",
-        "drivingTip": "Curva mais importante da volta: tudo o que você ganhar na saída é carregado pelos quase 1 km da reta principal."
+        "drivingTip": "Curva mais importante da volta: tudo o que você ganhar na saída é carregado pelos quase 1 km da reta principal.",
+        "isPriority": true,
+        "trap": "Saída fraca ou espalhada na Vitória custa tempo ao longo dos quase 1.000 m da reta principal."
+      },
+      "2": {
+        "name": "S de Baixa (Esquerda)",
+        "gearGt3": "2ª",
+        "gearF1": "3ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Transição direta da T1 sem nova freada forte.",
+        "kerbAdvice": "Toque suave na zebra esquerda para não jogar o carro na T3.",
+        "drivingTip": "Perna intermediária do S de Baixa; posicione o carro para a saída na T3.",
+        "trap": "Subir alto na zebra joga a traseira para fora na entrada da T3."
+      },
+      "6": {
+        "name": "Curva 6 (Miolo)",
+        "gearGt3": "3ª",
+        "gearF1": "4ª",
+        "apexType": "Geométrico",
+        "dangerLevel": "Médio",
+        "brakingPoint": "Aceleração controlada após a Junção.",
+        "kerbAdvice": "Mantenha o carro compacto à direita para alinhar a freada seguinte.",
+        "drivingTip": "Prepara a descida rápida do miolo em direção ao Pinheirinho.",
+        "trap": "Sair muito aberto compromete a aproximação da T7."
       }
-    }
+    },
+    "circuitStatus": "historico",
+    "circuitKind": "Permanente",
+    "fiaGrade": "Histórico",
+    "historyTimeline": [
+      {
+        "year": "1966",
+        "title": "Abertura como oval em Pinhais",
+        "description": "Inaugurado com traçado oval anti-horário de 2,7 km e posteriormente ampliado para o circuito misto.",
+        "lengthChange": "3,695 km"
+      },
+      {
+        "year": "2006",
+        "title": "Era Mundial (WTCC)",
+        "description": "Recebeu etapas do Campeonato Mundial de Carros de Turismo da FIA até 2012, além de décadas de Stock Car.",
+        "lengthChange": "3,695 km"
+      },
+      {
+        "year": "2022",
+        "title": "Encerramento e demolição",
+        "description": "Área vendida para empreendimento imobiliário encerrou o autódromo físico; segue preservado no AMS2.",
+        "lengthChange": "Desativado"
+      }
+    ]
   },
   "notes": "Autódromo fechado em jan/2022 e em demolição (imagem de satélite recente mostra o terreno em obras). O way OSM 32346628 ainda está marcado highway=raceway com o traçado histórico e mede 3.684 m (−0,3%); se for apagado do OSM, o gerador perde a geometria — vale manter o cache do way. Extensão: 3.695 m (Wikipédia pt e mapa do Commons); a Wikipédia en dá 3.707 m. Curvas: 12 pelo mapa do Commons e pela Wikipédia pt (a en dá 11). Sentido horário pela seta do mapa do Commons (a fonte não diz em texto). Numeração das curvas casada com o mapa do Commons, que não mostra a T7: a T7 foi posta na curva longa à esquerda entre a T6 e o Pinheirinho e a T8/T9 nos dois ápices do Pinheirinho (raio duplo). Nomes: S de Baixa, Junção, Pinheirinho e Vitória vêm da Wikipédia pt; a posição de cada nome é inferida da descrição. Largada estimada no meio do prédio dos boxes visto no satélite (precisão ~±100 m); o mapa do Commons sugere a seta mais perto da T1. Recorde de volta omitido: as fontes divergem (1:09.772 André Couto, 2002; 1:10.182 Bas Leinders, 2002; 1:09.575 Beto Ribeiro, 2020). Marchas de GT3 e F1 nas dicas são estimativas pelo raio medido na geometria (nenhum F1 correu aqui); pontos de frenagem descrevem a posição na volta, sem placa de distância."
 }

@@ -118,6 +118,9 @@ export function TrackMap({
   const baseNodeR = isDense ? 8.5 : 11;
   const activeNodeR = isDense ? 12 : 14;
   const baseFontSize = isDense ? "8.5" : "9.5";
+  const hasPriorityCorners = layout.corners.some((c) => c.isPriority);
+  const bounds = layout.sectorBounds;
+  const fmtPct = (v: number) => `${Math.round(v * 100)}%`;
 
   return (
     <div className="flex flex-col rounded-lg border border-[var(--border)] bg-[var(--surface)] overflow-hidden">
@@ -339,6 +342,18 @@ export function TrackMap({
                     />
                   )}
 
+                  {!isSelected && corner.isPriority && (
+                    <circle
+                      cx={corner.x}
+                      cy={corner.y}
+                      r={baseNodeR + 4.5}
+                      fill="none"
+                      stroke="var(--accent)"
+                      strokeWidth="1.8"
+                      strokeDasharray="3 2"
+                    />
+                  )}
+
                   {/* Área de clique ampliada transparente */}
                   <circle cx={corner.x} cy={corner.y} r="20" fill="transparent" />
 
@@ -426,16 +441,22 @@ export function TrackMap({
           <div className="pointer-events-auto flex flex-wrap items-center gap-3 rounded-md border border-[var(--border)] bg-[var(--surface)]/90 px-2.5 py-1 backdrop-blur-xs">
             <span className="inline-flex items-center gap-1.5">
               <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-1)]" />
-              S1
+              {bounds ? `S1 ${fmtPct(bounds[0][0])}–${fmtPct(bounds[0][1])}` : "S1"}
             </span>
             <span className="inline-flex items-center gap-1.5">
               <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-2)]" />
-              S2
+              {bounds ? `S2 ${fmtPct(bounds[1][0])}–${fmtPct(bounds[1][1])}` : "S2"}
             </span>
             <span className="inline-flex items-center gap-1.5">
               <span className="h-2.5 w-2.5 rounded-full bg-[var(--sector-3)]" />
-              S3
+              {bounds ? `S3 ${fmtPct(bounds[2][0])}–${fmtPct(bounds[2][1])}` : "S3"}
             </span>
+            {hasPriorityCorners && (
+              <span className="inline-flex items-center gap-1 text-[var(--muted)]">
+                <span className="h-2.5 w-2.5 rounded-full border border-dashed border-[var(--accent)]" />
+                Chave
+              </span>
+            )}
             <span className="inline-flex items-center gap-1 text-[var(--muted)]">
               <span className="h-2 w-2 rounded-full bg-red-500" />
               Treinar
@@ -446,6 +467,29 @@ export function TrackMap({
           </div>
         </div>
       </div>
+
+      {layout.straights && layout.straights.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 border-t border-[var(--border)] bg-[var(--surface-elevated)]/40 px-3 py-2 text-[11px]">
+          <span className="font-mono-telemetry text-[10px] font-semibold uppercase tracking-wider text-[var(--muted)]">
+            Retas principais:
+          </span>
+          {layout.straights.map((st) => (
+            <span
+              key={st.name}
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 text-[11px]"
+            >
+              <span
+                className="h-2 w-2 rounded-full"
+                style={{ backgroundColor: sectorColor(st.sector) }}
+              />
+              <span className="font-medium text-[var(--text)]">{st.name}</span>
+              <span className="font-mono-telemetry text-[10px] text-[var(--muted)]">
+                {fmtPct(st.startMarker)}–{fmtPct(st.endMarker)}
+              </span>
+            </span>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

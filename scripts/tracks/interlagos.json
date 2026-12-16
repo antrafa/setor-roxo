@@ -109,6 +109,34 @@
           "lon": -46.7006059,
           "lat": -23.7010993
         }
+      ],
+      "sectorBounds": [
+        [
+          0.0,
+          0.24
+        ],
+        [
+          0.24,
+          0.6
+        ],
+        [
+          0.6,
+          1.0
+        ]
+      ],
+      "straights": [
+        {
+          "name": "Reta Oposta",
+          "startMarker": 0.165,
+          "endMarker": 0.325,
+          "sector": 2
+        },
+        {
+          "name": "Subida dos Boxes",
+          "startMarker": 0.81,
+          "endMarker": 1.0,
+          "sector": 3
+        }
       ]
     }
   },
@@ -127,7 +155,9 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Placa de 100 m (F1 ~85 m, GT3 ~115 m) em forte descida",
         "kerbAdvice": "Morda a zebra interna da esquerda sem pular demais para não desestabilizar a mudança de direção.",
-        "drivingTip": "A frenagem acontece enquanto o carro cai na descida — alivie o freio (trail braking) ao apontar para não travar a roda interna dianteira."
+        "drivingTip": "A frenagem acontece enquanto o carro cai na descida — alivie o freio (trail braking) ao apontar para não travar a roda interna dianteira.",
+        "isPriority": true,
+        "trap": "Frear tarde na descida trava a roda interna e arruína a tomada da T2 e da Curva do Sol."
       },
       "2": {
         "name": "S do Senna (Saída)",
@@ -137,7 +167,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Sem frenagem adicional; modulação de acelerador",
         "kerbAdvice": "Aproveite a zebra de saída à esquerda com moderação para abrir o raio.",
-        "drivingTip": "Sacrifique um pouco a T1 se necessário para entrar reto na T2 e carregar velocidade por toda a Curva do Sol."
+        "drivingTip": "Sacrifique um pouco a T1 se necessário para entrar reto na T2 e carregar velocidade por toda a Curva do Sol.",
+        "trap": "Entrar apertado demais na T2 força a tirar o pé no meio da Curva do Sol."
       },
       "3": {
         "name": "Curva do Sol",
@@ -147,7 +178,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Pé embaixo em F1; leve alívio/toque curto em GT3 dependendo do pneu",
         "kerbAdvice": "Tangencie a zebra interna à esquerda mantendo o volante suave.",
-        "drivingTip": "Construa velocidade até a Reta Oposta; qualquer correção de volante aqui custa tempo até a T4."
+        "drivingTip": "Construa velocidade até a Reta Oposta; qualquer correção de volante aqui custa tempo até a T4.",
+        "isPriority": true,
+        "trap": "Qualquer correção de volante na saída custa velocidade ao longo de toda a Reta Oposta."
       },
       "4": {
         "name": "Descida do Lago (Entrada)",
@@ -157,7 +190,9 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Entre as placas de 100 m e 50 m (GT3 ~95 m)",
         "kerbAdvice": "Zebra interna curta; cuidado com a saliência na saída à direita.",
-        "drivingTip": "Freada em leve descida com ponto de ultrapassagem clássico por dentro. Atrase o apex para sair alinhado rumo à Ferradura."
+        "drivingTip": "Freada em leve descida com ponto de ultrapassagem clássico por dentro. Atrase o apex para sair alinhado rumo à Ferradura.",
+        "isPriority": true,
+        "trap": "Apex precoce empurra o carro para a grama sintética externa na saída."
       },
       "6": {
         "name": "Ferradura",
@@ -167,7 +202,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Leve toque de freio / redução logo após a saída da T5",
         "kerbAdvice": "Evite a zebra externa na entrada e abrace o miolo à direita.",
-        "drivingTip": "Curva cega em descida com inclinação positiva no meio; espere o carro assentar antes de pisar fundo."
+        "drivingTip": "Curva cega em descida com inclinação positiva no meio; espere o carro assentar antes de pisar fundo.",
+        "trap": "Acelerar cedo antes de o carro assentar na inclinação da Ferradura provoca rodada."
       },
       "7": null,
       "8": {
@@ -178,7 +214,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Frenagem leve com o carro ainda apoiado para a esquerda",
         "kerbAdvice": "Evite a zebra interna alta.",
-        "drivingTip": "Mantenha o carro compacto à esquerda para preparar a freada do Pinheirinho."
+        "drivingTip": "Mantenha o carro compacto à esquerda para preparar a freada do Pinheirinho.",
+        "trap": "Subir forte na zebra interna alta desequilibra para a freada do Pinheirinho."
       },
       "9": {
         "name": "Pinheirinho",
@@ -188,7 +225,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Logo ao alinhar o volante após a Laranjinha",
         "kerbAdvice": "Toque limpo na zebra interna esquerda.",
-        "drivingTip": "Curva de baixa onde é fácil sair de frente (understeer). Tenha paciência para acelerar."
+        "drivingTip": "Curva de baixa onde é fácil sair de frente (understeer). Tenha paciência para acelerar.",
+        "trap": "Sair de frente no Pinheirinho atrasa toda a chegada ao Bico de Pato."
       },
       "10": {
         "name": "Bico de Pato",
@@ -198,7 +236,9 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Na descida curta antes do cotovelo à direita",
         "kerbAdvice": "Use o apex direito e prepare o retorno imediato para o Mergulho.",
-        "drivingTip": "Hairpin mais lento da pista. Não exagere na entrada para não ficar sem ângulo na saída para o Mergulho."
+        "drivingTip": "Hairpin mais lento da pista. Não exagere na entrada para não ficar sem ângulo na saída para o Mergulho.",
+        "isPriority": true,
+        "trap": "Passar do ponto na freada deixa o carro sem ângulo para o Mergulho."
       },
       "11": {
         "name": "Mergulho",
@@ -208,7 +248,8 @@
         "dangerLevel": "Médio",
         "brakingPoint": "Sem frenagem em F1; leve alívio/redução suave em GT3",
         "kerbAdvice": "Zebra esquerda ajuda a manter o carro na pista rumo à Junção.",
-        "drivingTip": "Quanto mais à esquerda você terminar o Mergulho, melhor o ângulo reto de frenagem para a Junção."
+        "drivingTip": "Quanto mais à esquerda você terminar o Mergulho, melhor o ângulo reto de frenagem para a Junção.",
+        "trap": "Ficar preso pelo meio da pista fecha o ângulo de entrada da Junção."
       },
       "12": {
         "name": "Junção",
@@ -218,7 +259,9 @@
         "dangerLevel": "Alto",
         "brakingPoint": "Placa de 50–75 m com o carro ligeiramente em diagonal",
         "kerbAdvice": "Evite morder fundo a zebra interna esquerda (desestabiliza a traseira na subida).",
-        "drivingTip": "A curva mais importante da volta: priorize 100% a tração de saída para toda a Subida dos Boxes."
+        "drivingTip": "A curva mais importante da volta: priorize 100% a tração de saída para toda a Subida dos Boxes.",
+        "isPriority": true,
+        "trap": "Patinação ou mordida forte na zebra interna custa 2 a 3 décimos em toda a Subida dos Boxes."
       },
       "14": {
         "name": "Subida dos Boxes",
@@ -228,9 +271,37 @@
         "dangerLevel": "Baixo",
         "brakingPoint": "Pé embaixo",
         "kerbAdvice": "Corte o caminho abraçando o muro interno à esquerda.",
-        "drivingTip": "Mantenha o volante o mais imóvel possível para minimizar arrasto dos pneus até a linha."
+        "drivingTip": "Mantenha o volante o mais imóvel possível para minimizar arrasto dos pneus até a linha.",
+        "trap": "Movimentos bruscos de volante na subida criam arrasto desnecessário."
       }
-    }
+    },
+    "fiaGrade": "FIA Grade 1",
+    "historyTimeline": [
+      {
+        "year": "1940",
+        "title": "Inauguração do traçado original",
+        "description": "Aberto entre as represas Guarapiranga e Billings com quase 8 km de extensão e curvas de altíssima velocidade.",
+        "lengthChange": "7,960 km"
+      },
+      {
+        "year": "1973",
+        "title": "Primeiro GP do Brasil de F1",
+        "description": "Estreia oficial no calendário da Fórmula 1 com vitória de Emerson Fittipaldi.",
+        "lengthChange": "7,960 km"
+      },
+      {
+        "year": "1990",
+        "title": "Reforma moderna e S do Senna",
+        "description": "Traçado encurtado para receber a F1 moderna, criando o S do Senna e invertendo a ligação dos boxes.",
+        "lengthChange": "4,325 km"
+      },
+      {
+        "year": "1999",
+        "title": "Ajuste fino do traçado atual",
+        "description": "Pequeno ajuste na entrada do S do Senna consolidou a medição oficial usada até hoje.",
+        "lengthChange": "4,309 km"
+      }
+    ]
   },
   "notes": "Corrigido: a reforma de 1990 deixou o traçado com 4,325 km, não 4,309 km (esta é a medida da variação usada desde 1999, segundo a Wikipedia). Não verificados: a redução de ~8% de arrasto pela altitude e as afirmações de pilotagem do trivia. Âncoras das curvas (reparo de dez/2026): os pontos do track-atlas tinham Laranjinha e Pinheirinho deslocados (7 e 8 marcadas como esquerdas sobre trechos à direita). Refeitas na numeração da Wikipedia: 1–2 S do Senna, 3 Curva do Sol, 4–5 Descida do Lago, 6–7 Ferradura, 8 Laranjinha, 9 Pinheirinho, 10 Bico de Pato, 11 Mergulho, 12 Junção, 13 Café, 14 Subida dos Boxes, 15 Arquibancadas. Dicas curadas movidas: Laranjinha 7→8 e Pinheirinho 8→9 (a 7 passa a ser a segunda perna da Ferradura, sem dica). Largada: ponto start_finish do track-atlas, precisão ~50 m."
 }

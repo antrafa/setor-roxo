@@ -2,12 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Compass, Flag, Gauge, GitCompareArrows, Trophy, Upload } from "lucide-react";
+import { BookOpen, Compass, Gauge, GitCompareArrows, GraduationCap, Trophy, Upload } from "lucide-react";
 import { ModeToggle } from "@/components/mode-toggle";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
   { href: "/", label: "Catálogo", icon: Compass },
+  { href: "/estudos", label: "Guia de Estudos", icon: BookOpen },
+  { href: "/tecnica", label: "Técnica", icon: GraduationCap },
   { href: "/events", label: "Grandes Provas", icon: Trophy },
   { href: "/compare", label: "Comparar", icon: GitCompareArrows },
   { href: "/progress", label: "Meu Progresso", icon: Gauge },
@@ -25,11 +27,32 @@ export function Navbar() {
             href="/"
             className="flex items-center gap-2 font-display text-base font-bold tracking-tight"
           >
+<<<<<<< Updated upstream
             <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--accent)] text-[var(--accent-foreground)]">
               <Flag className="h-4 w-4" />
             </span>
             <span>
               SETOR<span className="text-[var(--accent)]">//</span>ROXO
+=======
+            <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--sector-3)] text-white shadow-xs">
+              <svg
+                viewBox="0 0 24 24"
+                className="h-4 w-4"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M 5 19 C 5 9.5 9.5 5 19 5"
+                  stroke="currentColor"
+                  strokeWidth="3.2"
+                  strokeLinecap="round"
+                />
+                <circle cx="9.2" cy="9.2" r="2.3" fill="#0b0e14" stroke="currentColor" strokeWidth="1.5" />
+              </svg>
+            </span>
+            <span>
+              SETOR<span className="text-[var(--sector-3)]">//</span>ROXO
+>>>>>>> Stashed changes
             </span>
           </Link>
 
@@ -46,7 +69,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+                    "inline-flex items-center gap-1.5 whitespace-nowrap rounded-md px-2.5 py-1.5 text-xs lg:text-sm font-medium transition-colors",
                     active
                       ? "bg-[var(--accent-soft)] text-[var(--accent)]"
                       : "text-[var(--muted)] hover:bg-[var(--surface-elevated)] hover:text-[var(--text)]"

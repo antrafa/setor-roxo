@@ -72,10 +72,39 @@ def test_validate_length_and_more():
 
 def test_curated_flag():
     corners = [{"number": 1, "id": "t1"}, {"number": 2, "id": "t2"}, {"number": 3, "id": "t3"}]
-    ed = {"cornersOverride": {"1": {"name": "S do Senna", "drivingTip": "..."}, "2": {"name": "só nome"}}}
-    out = bc.apply_editorial_corners(corners, ed)
+    ed = {"cornersOverride": {"1": {"name": "S do Senna", "drivingTip": "...", "isPriority": True, "trap": "Perder o apex da T2"}, "2": {"name": "só nome"}}}
+    out = bc.apply_editorial_corners([dict(c) for c in corners], ed)
     assert [c["curated"] for c in out] == [True, False, False]
+    assert out[0].get("isPriority") is True and out[0].get("trap") == "Perder o apex da T2"
     assert out[1]["name"] == "só nome"
+
+    # Traçado secundário não herda overrides do traçado principal
+    sec_out = bc.apply_editorial_corners([dict(c) for c in corners], ed, is_primary=False)
+    assert all(not c["curated"] and "isPriority" not in c for c in sec_out)
+
+    # Override explícito do layout secundário funciona isolado
+    lay_ov = {"2": {"name": "McLaren", "drivingTip": "Freada curta", "isPriority": True}}
+    sec_custom = bc.apply_editorial_corners([dict(c) for c in corners], ed, layout_overrides=lay_ov, is_primary=False)
+    assert [c["curated"] for c in sec_custom] == [False, True, False]
+    assert sec_custom[1]["name"] == "McLaren" and sec_custom[1]["isPriority"] is True
+
+
+def test_sector_bounds_and_classification():
+    bounds = bc.parse_sector_bounds([[0.0, 0.32], [0.32, 0.72], [0.72, 1.0]], "test/gp")
+    assert bounds == [(0.0, 0.32), (0.32, 0.72), (0.72, 1.0)]
+    assert bc.sector_of(0.31, bounds) == 1
+    assert bc.sector_of(0.35, bounds) == 2  # sem bounds seria setor 2 também, mas 0.70 muda!
+    assert bc.sector_of(0.70, bounds) == 2
+    assert bc.sector_of(0.70, None) == 3
+    assert bc.sector_of(0.75, bounds) == 3
+
+    assert bc.infer_circuit_status("Autódromo permanente (desativado em 2022)") == "historico"
+    assert bc.infer_circuit_status("Circuito de rua") == "temporario"
+    assert bc.infer_circuit_status("Autódromo permanente") == "ativo"
+    assert bc.infer_circuit_kind("Roval (Oval + Infield)") == "Roval"
+    assert bc.infer_circuit_kind("Autódromo permanente em antigo aeródromo") == "Aeródromo"
+    assert bc.infer_circuit_kind("Circuito semipermanente em parque") == "Semipermanente"
+    assert bc.infer_circuit_kind("Autódromo permanente") == "Permanente"
 
 
 if __name__ == "__main__":
